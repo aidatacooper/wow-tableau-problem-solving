@@ -6,17 +6,28 @@
 
 - 文章归档时间：2026-10-09T03:11:52.229499+00:00
 - 目录文章总数：349
-- 已复现 case：121
-- 尚未解决的文章：228
-- 其中带 Tableau Public 链接：223
-- 其中没有工作簿链接：5
+- 归档中已解决的文章：132
+- 已排除的扩展题：5
+- 尚未解决的文章：212
+- 其中带 Tableau Public 链接：208
+- 其中没有工作簿链接：4
 
 有链接不保证工作簿仍可下载；没有链接也不代表文章一定不是挑战。以上为本地归档口径，未检查新发布文章。
 
-## 2026（23）
+## 扩展题排除清单
+
+按 `usage/extension-exclusions.json` 中的文章地址排除，保留原工作簿和历史验收记录。
+2025-W13 只推荐使用扩展，允许原生实现，仍按实际验收状态统计。
+
+- [2024-W39](https://www.workout-wednesday.com/2024w39tab/) — Tableau Sankey
+- [2024-W42](https://www.workout-wednesday.com/2024w42tab/) — Tableau Table
+- [2026-W03](https://www.workout-wednesday.com/2026w03tab/) — LaDataViz KPI Card + Drill-Down Filter
+- [2026-W12](https://www.workout-wednesday.com/2026w12tab/) — Tableau Radial
+- [2026-W17](https://www.workout-wednesday.com/2026w17tab/) — Radar Viz Extension
+
+## 2026（19）
 
 - 2026-09-26 — [Can you create an embedded / categorised dashboard portal?](https://donnacoles.home.blog/2026/09/26/can-you-create-an-embedded-categorised-dashboard-portal/)
-- 2026-09-18 — [Can you format your numbers to the right scale?](https://donnacoles.home.blog/2026/09/18/can-you-format-your-numbers-to-the-right-scale/)
 - 2026-09-11 — [Let’s tell a story with map layers!](https://donnacoles.home.blog/2026/09/11/lets-tell-a-story-with-map-layers/)
 - 2026-09-04 — [Can you use a published data source and web edit to create a Cyclone Path Map?](https://donnacoles.home.blog/2026/09/04/can-you-use-a-published-data-source-and-web-edit-to-create-a-cyclone-path-map/)
 - 2026-08-21 — [Can you visualise a common starting point?](https://donnacoles.home.blog/2026/08/21/can-you-visualise-a-common-starting-point/)
@@ -30,16 +41,13 @@
 - 2026-06-07 — [Fun with Gantt Charts](https://donnacoles.home.blog/2026/06/07/fun-with-gantt-charts/)
 - 2026-05-16 — [Can you visualise customer spend insights?](https://donnacoles.home.blog/2026/05/16/can-you-visualise-customer-spend-insights/)
 - 2026-05-11 — [Let’s Visualise TC25! (#TC26 Live Edition)](https://donnacoles.home.blog/2026/05/11/lets-visualise-tc25-tc26-live-edition/)
-- 2026-05-04 — [Can you build a radar chart with viz extensions?](https://donnacoles.home.blog/2026/05/04/can-you-build-a-radar-chart-with-viz-extensions/)
 - 2026-04-27 — [Can you build a radar chart with map layers?](https://donnacoles.home.blog/2026/04/27/can-you-build-a-radar-chart-with-map-layers/)
 - 2026-04-20 — [Mekko charts & Offset Labels](https://donnacoles.home.blog/2026/04/20/mekko-charts-offset-labels/)
 - 2026-04-04 — [Let’s Viz Tsukurima Show!](https://donnacoles.home.blog/2026/04/04/lets-viz-tsukurima-show/)
-- 2026-03-30 — [Can you create a Gauge Chart with Tableau Extensions?](https://donnacoles.home.blog/2026/03/30/can-you-create-a-gauge-chart-with-tableau-extensions/)
-- 2026-01-26 — [Can you create KPI cards with viz extensions?](https://donnacoles.home.blog/2026/01/26/can-you-create-kpi-cards-with-viz-extensions/)
 - 2026-01-16 — [Can you create a fake Viz in Tooltip?](https://donnacoles.home.blog/2026/01/16/can-you-create-a-fake-viz-in-tooltip/)
 - 2026-01-14 — [Can you create breadcrumbs for filters?](https://donnacoles.home.blog/2026/01/14/can-you-create-breadcrumbs-for-filters/)
 
-## 2025（46）
+## 2025（45）
 
 - 2025-11-24 — [Can you make a bar chart race?](https://donnacoles.home.blog/2025/11/24/can-you-make-a-bar-chart-race/)
 - 2025-11-17 — [Can you create a dynamically zooming map?](https://donnacoles.home.blog/2025/11/17/can-you-create-a-dynamically-zooming-map/)
@@ -85,10 +93,9 @@
 - 2025-01-31 — [Can you use spatial parameters?](https://donnacoles.home.blog/2025/01/31/can-you-use-spatial-parameters/)
 - 2025-01-24 — [Can you compare to a selected months value?](https://donnacoles.home.blog/2025/01/24/can-you-compare-to-a-selected-months-value/)
 - 2025-01-17 — [How are EPL Football Teams performing this season compared to previous seasons?](https://donnacoles.home.blog/2025/01/17/how-are-epl-football-teams-performing-this-season-compared-to-previous-seasons/)
-- 2025-01-14 — [Visualising Ranges](https://donnacoles.home.blog/2025/01/14/visualising-ranges/)
 - 2025-01-03 — [Can you replicate quick table calcs?](https://donnacoles.home.blog/2025/01/03/can-you-replicate-quick-table-calcs/)
 
-## 2024（47）
+## 2024（44）
 
 - 2024-12-19 — [Filter for One Value OR All Others](https://donnacoles.home.blog/2024/12/19/filter-for-one-value-or-all-others/)
 - 2024-12-12 — [Can you build a Christmas Tree?](https://donnacoles.home.blog/2024/12/12/can-you-build-a-christmas-tree/)
@@ -99,10 +106,8 @@
 - 2024-11-08 — [Can you switch a dashboard theme?](https://donnacoles.home.blog/2024/11/08/can-you-switch-a-dashboard-theme/)
 - 2024-11-04 — [Can you join two spatial files to find the intersection?](https://donnacoles.home.blog/2024/11/04/can-you-join-two-spatial-files-to-find-the-intersection/)
 - 2024-10-27 — [Can you show total sales and filtered sales in the same view?](https://donnacoles.home.blog/2024/10/27/can-you-show-total-sales-and-filtered-sales-in-the-same-view/)
-- 2024-10-21 — [Let’s play with Table(au) Extensions!](https://donnacoles.home.blog/2024/10/21/lets-play-with-tableau-extensions/)（无工作簿链接）
 - 2024-10-12 — [People Resource Planning](https://donnacoles.home.blog/2024/10/12/people-resource-planning/)
 - 2024-10-07 — [Can you create a brush filter?](https://donnacoles.home.blog/2024/10/07/can-you-create-a-brush-filter/)
-- 2024-09-27 — [Can you use the Sankey Viz Extension?](https://donnacoles.home.blog/2024/09/27/can-you-use-the-sankey-viz-extension/)
 - 2024-09-20 — [Can you create multi-select parameters?](https://donnacoles.home.blog/2024/09/20/can-you-create-multi-select-parameters/)
 - 2024-09-14 — [Paris Olympics 2024 – What medals did each country win each day?](https://donnacoles.home.blog/2024/09/14/paris-olympics-2024-what-medals-did-each-country-win-each-day/)
 - 2024-09-08 — [Can you build a Measure Names Waterfall?](https://donnacoles.home.blog/2024/09/08/can-you-build-a-measure-names-waterfall/)
@@ -124,7 +129,6 @@
 - 2024-04-25 — [How far would total steps from TC23 respondents take you?](https://donnacoles.home.blog/2024/04/25/how-far-would-total-steps-from-tc23-respondents-take-you/)
 - 2024-04-19 — [Can you create a sales dashboard by effectively utilising headers?](https://donnacoles.home.blog/2024/04/19/can-you-create-a-sales-dashboard-by-effectively-utilising-headers/)
 - 2024-04-04 — [Can you build a trellis of Profit Ratio Gauges?](https://donnacoles.home.blog/2024/04/04/can-you-build-a-trellis-of-profit-ratio-gauges/)
-- 2024-03-28 — [Can you build this segmented bar chart?](https://donnacoles.home.blog/2024/03/28/can-you-build-this-segmented-bar-chart/)
 - 2024-03-21 — [Playing with Stacks](https://donnacoles.home.blog/2024/03/21/playing-with-stacks/)
 - 2024-03-14 — [Can you filter a small multiples chart?](https://donnacoles.home.blog/2024/03/14/can-you-filter-a-small-multiples-chart/)
 - 2024-03-07 — [Can you visualise when it gets busy?](https://donnacoles.home.blog/2024/03/07/can-you-visualise-when-it-gets-busy/)
@@ -138,7 +142,7 @@
 - 2024-01-12 — [Can you create a time-focused Gantt chart?](https://donnacoles.home.blog/2024/01/12/can-you-create-a-time-focused-gantt-chart/)
 - 2024-01-04 — [Can you compare salaries to the median?](https://donnacoles.home.blog/2024/01/04/can-you-compare-salaries-to-the-median/)
 
-## 2023（47）
+## 2023（46）
 
 - 2023-12-22 — [Elf Economics](https://donnacoles.home.blog/2023/12/22/elf-economics/)
 - 2023-12-15 — [Can you build this simple KPI card?](https://donnacoles.home.blog/2023/12/15/can-you-build-this-simple-kpi-card/)
@@ -179,7 +183,6 @@
 - 2023-03-16 — [Can You Compare State Sales? Part 1](https://donnacoles.home.blog/2023/03/16/can-you-compare-state-sales-part-1/)
 - 2023-03-10 — [Let’s practice using the Device Designer](https://donnacoles.home.blog/2023/03/10/lets-practice-using-the-device-designer/)
 - 2023-03-02 — [A tricky filter](https://donnacoles.home.blog/2023/03/02/a-tricky-filter/)
-- 2023-02-23 — [Can you build a comet chart as an alternative to a side by side bar chart?](https://donnacoles.home.blog/2023/02/23/can-you-build-a-comet-chart-as-an-alternative-to-a-side-by-side-bar-chart/)
 - 2023-02-16 — [Can you create a jittered bar chart?](https://donnacoles.home.blog/2023/02/16/can-you-create-a-jittered-bar-chart/)
 - 2023-02-09 — [Can you create a normalised jitter plot?](https://donnacoles.home.blog/2023/02/09/can-you-create-a-normalised-jitter-plot/)
 - 2023-02-02 — [Can you build a funnel chart?](https://donnacoles.home.blog/2023/02/02/can-you-build-a-funnel-chart/)
@@ -188,7 +191,7 @@
 - 2023-01-12 — [Can you visualise orders?](https://donnacoles.home.blog/2023/01/12/can-you-visualise-orders/)
 - 2023-01-06 — [Can you use Image Role & Dynamic Zone Visibility?](https://donnacoles.home.blog/2023/01/06/can-you-use-image-role-dynamic-zone-visibility/)
 
-## 2022（52）
+## 2022（49）
 
 - 2022-12-30 — [Can you create a waffle chart?](https://donnacoles.home.blog/2022/12/30/can-you-create-a-waffle-chart/)
 - 2022-12-23 — [Let’s show quarterly sales with end-user flexibility](https://donnacoles.home.blog/2022/12/23/lets-show-quarterly-sales-with-end-user-flexibility/)
@@ -239,16 +242,9 @@
 - 2022-02-03 — [Can you build a reference box?](https://donnacoles.home.blog/2022/02/03/can-you-build-a-reference-box/)
 - 2022-01-27 — [How have successful products performed?](https://donnacoles.home.blog/2022/01/27/how-have-successful-products-performed/)
 - 2022-01-20 — [Can you visualise percent difference from a selected date?](https://donnacoles.home.blog/2022/01/20/can-you-visualise-percent-difference-from-a-selected-date/)
-- 2022-01-14 — [Can you build a weekly year-over-year line chart?](https://donnacoles.home.blog/2022/01/14/can-you-build-a-weekly-year-over-year-line-chart/)
-- 2022-01-06 — [Let’s analyse wildlife strikes](https://donnacoles.home.blog/2022/01/06/lets-analyse-wildlife-strikes/)
-- 2022-01-01 — [Can you build a table with one measure?](https://donnacoles.home.blog/2022/01/01/can-you-build-a-table-with-one-measure/)
 
-## 2021（12）
+## 2021（8）
 
-- 2021-12-24 — [Let’s visualise #WorkoutWednesday submissions](https://donnacoles.home.blog/2021/12/24/lets-visualise-workoutwednesday-submissions/)
-- 2021-12-16 — [Can you recreate this drill down?](https://donnacoles.home.blog/2021/12/16/can-you-recreate-this-drill-down/)
-- 2021-12-12 — [Which Sub-Categories are frequently ordered together?](https://donnacoles.home.blog/2021/12/12/which-sub-categories-are-frequently-ordered-together/)
-- 2021-12-02 — [Tableau Coaches’ Favourite Challenges Advent Calendar](https://donnacoles.home.blog/2021/12/02/tableau-coaches-favourite-challenges-advent-calendar/)
 - 2021-11-25 — [Thanksgiving Day NFL Games](https://donnacoles.home.blog/2021/11/25/thanksgiving-day-nfl-games/)
 - 2021-11-18 — [Can you recreate this difference chart?](https://donnacoles.home.blog/2021/11/18/can-you-recreate-this-difference-chart/)
 - 2021-11-11 — [Customer Purchasing Habits (RFM Analysis)](https://donnacoles.home.blog/2021/11/11/customer-purchasing-habits-rfm-analysis/)
