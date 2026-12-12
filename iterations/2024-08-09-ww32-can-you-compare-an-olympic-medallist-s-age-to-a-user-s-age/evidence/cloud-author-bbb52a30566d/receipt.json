@@ -1,0 +1,100 @@
+{
+  "role": "author",
+  "year": 2024,
+  "week": 32,
+  "key": "2024-W32",
+  "sha256": "bbb52a30566df12f52a8b775f7d30fadd5b44c70d2bd8784335e243b479cb75a",
+  "captured_at": "2026-12-01T17:44:11.179563+00:00",
+  "browser_interaction_executed": false,
+  "tables": {
+    "sheet-1": {
+      "name": "Data",
+      "id": "84fafeb2-b637-41a7-8a07-03cc09d56d52",
+      "columns": [
+        "Sport",
+        "度量名称",
+        "度量值",
+        "Row"
+      ],
+      "rows": 210,
+      "bytes": 8218,
+      "sha256": "af94dd0710323444e117e07e70eab7fb4ad6f23fc8c9aa06d1d1ac47c476cab1",
+      "path": "evidence/cloud-author-bbb52a30566d/sheet-1.csv"
+    },
+    "dashboard-summary": {
+      "name": "2024_08_07_WW32_Olympic_Medal_Ages",
+      "id": "9a58d4e1-ee03-47d8-9af3-ac84c5e78db4",
+      "columns": [
+        "Age",
+        "Event",
+        "Heading - Medal Age",
+        "Heading - Young | Old",
+        "Heading: Age per Medal",
+        "Medal",
+        "Name",
+        "Sport",
+        "Year",
+        "Summer Olympic Medalists 计数",
+        "pAge",
+        "Tooltip: Bronze",
+        "Tooltip: Gold",
+        "Tooltip: Silver",
+        "Ref Line - Oldest Age",
+        "Total Medals at Age+",
+        "Row"
+      ],
+      "rows": 5906,
+      "bytes": 976436,
+      "sha256": "b5335565a801083a0f2848415c45eafd0c78c2a25807bb32883632182d5c72bf",
+      "path": "evidence/cloud-author-bbb52a30566d/dashboard-summary.csv"
+    },
+    "sport-age-statistics": {
+      "name": "Data",
+      "id": "84fafeb2-b637-41a7-8a07-03cc09d56d52",
+      "columns": [
+        "Sport",
+        "度量名称",
+        "度量值",
+        "Row"
+      ],
+      "rows": 210,
+      "bytes": 8218,
+      "sha256": "af94dd0710323444e117e07e70eab7fb4ad6f23fc8c9aa06d1d1ac47c476cab1",
+      "path": "evidence/cloud-author-bbb52a30566d/sheet-1.csv"
+    }
+  },
+  "workbook_id": "13363463-35ef-45ef-9de5-cbfe66971eb1",
+  "workbook_name": "wow-batch-20261201-2024-W32-author-bbb52a30566df12f52a8b775f7d30fadd5b44c70d2bd8784335e243b479cb75a",
+  "workbook_url": "https://10ax.online.tableau.com/#/site/cooperwh/workbooks/3301326",
+  "project": "default",
+  "views": [
+    {
+      "name": "2024_08_07_WW32_Olympic_Medal_Ages",
+      "id": "9a58d4e1-ee03-47d8-9af3-ac84c5e78db4",
+      "content_url": "wow-batch-20261201-2024-W32-author-bbb52a30566df12f52a8b775f7d30fadd5b44c70d2bd8784335e243b479cb75a/sheets/2024_08_07_WW32_Olympic_Medal_Ages"
+    },
+    {
+      "name": "Data",
+      "id": "84fafeb2-b637-41a7-8a07-03cc09d56d52",
+      "content_url": "wow-batch-20261201-2024-W32-author-bbb52a30566df12f52a8b775f7d30fadd5b44c70d2bd8784335e243b479cb75a/sheets/Data"
+    }
+  ],
+  "image": {
+    "name": "2024_08_07_WW32_Olympic_Medal_Ages",
+    "id": "9a58d4e1-ee03-47d8-9af3-ac84c5e78db4",
+    "size": [
+      2400,
+      4000
+    ],
+    "path": "evidence/cloud-author-bbb52a30566d/default.png",
+    "sha256": "3e7df14fb9d9c1eb5f1e56184b4f0dce37d934a43b6cf8f8205d3358c579b1dd",
+    "bytes": 500392,
+    "thumbnail_colors": 549,
+    "near_blank": false
+  },
+  "requested_view": "2024_08_07_WW32_Olympic_Medal_Ages",
+  "missing_requested_data_views": [],
+  "result": "default_image_and_csv_captured",
+  "updated_at": "2026-12-01T23:32:21.809513+00:00",
+  "additional_images": {}
+}

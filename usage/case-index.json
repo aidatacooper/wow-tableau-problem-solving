@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "generated_from": "iterations/*/case.yaml",
-  "active_case_count": 148,
+  "active_case_count": 153,
   "legacy_case_ids": {
     "donna-2019-07-18-63877b35d19a": "wow-2019-ww29-high-orders",
     "donna-2019-07-25-59a0a144b25b": "wow-2019-ww30-navigation-kpi",
@@ -8234,6 +8234,120 @@
       "tested_sdk_version": "0.27.1"
     },
     {
+      "case_id": "wow-2024-ww09-can-you-create-these-kpi-cards",
+      "legacy_case_ids": {},
+      "iteration_id": "2024-02-29-ww09-can-you-create-these-kpi-cards",
+      "article_date": "2024-02-29",
+      "challenge_year": 2024,
+      "challenge_week": 9,
+      "challenge_date": "2024-02-27",
+      "date_evidence": {
+        "article_date": "Declared article publication date in iteration_id",
+        "challenge": "Explicit challenge_year; week declared in iteration_id",
+        "challenge_date": "Workout Wednesday 官方文章 15883，https://www.workout-wednesday.com/2024w9tab/"
+      },
+      "source": {
+        "challenge": {
+          "url": "https://www.workout-wednesday.com/2024w9tab/"
+        },
+        "article": {
+          "url": "https://donnacoles.home.blog/2024/02/29/can-you-create-these-kpi-cards/",
+          "path": "posts/2024-02-29-Can_you_create_these_KPI_Cards.html",
+          "sha256": "9e5cb151d3e4b023cd2f3448ef5d4e7954f8f734fe0a71fbd86797e26ee247ee"
+        },
+        "workbook": {
+          "url": "https://public.tableau.com/views/2024_02_28_WW09_KPI_Cards_Table_Calcs/2024_02_28_WW09_KPI_Cards_Table_Calcs",
+          "filename": "2024_02_28_WW09_KPI_Cards_Table_Calcs.twbx",
+          "sha256": "531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7",
+          "view": "2024_02_28_WW09_KPI_Cards_Table_Calcs"
+        }
+      },
+      "functional_status": "partial",
+      "visual_status": "acceptable_delta",
+      "verification_status": "pending",
+      "cwtwb_result": "pass",
+      "artifacts": {
+        "primary_workbook": "outputs/replicated-workbook.twbx",
+        "cloud_author": "outputs/cloud-author.png",
+        "cloud_replica": "outputs/cloud-replica.png"
+      },
+      "artifact_aliases": {},
+      "historical_artifacts": [],
+      "evidence": [
+        "inputs/source-lock.json",
+        "evidence/stable-1d82586adcbe.json",
+        "evidence/comparison-spec.json",
+        "evidence/cloud-author-531b5dd38b07/receipt.json",
+        "evidence/cloud-replica-1d82586adcbe/receipt.json",
+        "evidence/api-comparison-1d82586adcbe/pair.json",
+        "evidence/api-review-1d82586adcbe.json",
+        "evidence/desktop-open-1d82586adcbe.json"
+      ],
+      "notes": [
+        "既有作者 Cloud CSV 与锁定 Hyper 已完成数据对账。"
+      ],
+      "metadata": "iterations/2024-02-29-ww09-can-you-create-these-kpi-cards/case.yaml",
+      "metadata_contract": "1.1.0",
+      "tested_sdk_version": "0.28.0"
+    },
+    {
+      "case_id": "wow-2024-ww11-can-you-filter-a-small-multiples-chart",
+      "legacy_case_ids": {},
+      "iteration_id": "2024-03-14-ww11-can-you-filter-a-small-multiples-chart",
+      "article_date": "2024-03-14",
+      "challenge_year": 2024,
+      "challenge_week": 11,
+      "challenge_date": "2024-03-12",
+      "date_evidence": {
+        "article_date": "Declared article publication date in iteration_id",
+        "challenge": "Explicit challenge_year; week declared in iteration_id",
+        "challenge_date": "Workout Wednesday 官方文章 16091，https://www.workout-wednesday.com/2024w11tab/"
+      },
+      "source": {
+        "challenge": {
+          "url": "https://www.workout-wednesday.com/2024w11tab/"
+        },
+        "article": {
+          "url": "https://donnacoles.home.blog/2024/03/14/can-you-filter-a-small-multiples-chart/",
+          "path": "posts/2024-03-14-Can_you_filter_a_small_multiples_chart.html",
+          "sha256": "6ea57c47d83c21fc47202785bc63a48bd799675a63508c8aeace08b8312fc4b7"
+        },
+        "workbook": {
+          "url": "https://public.tableau.com/views/2024_03_13_WW11_Filter_Small_Multiples/2024_03_13_WW11_Sales_By_State_Trellis_Advanced",
+          "filename": "2024_03_13_WW11_Filter_Small_Multiples.twbx",
+          "sha256": "5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959",
+          "view": "2024_03_13_WW11_Sales_By_State_Trellis_Advanced"
+        }
+      },
+      "functional_status": "partial",
+      "visual_status": "acceptable_delta",
+      "verification_status": "pending",
+      "cwtwb_result": "pass",
+      "artifacts": {
+        "primary_workbook": "outputs/replicated-workbook.twbx",
+        "cloud_author": "outputs/cloud-author.png",
+        "cloud_replica": "outputs/cloud-replica.png"
+      },
+      "artifact_aliases": {},
+      "historical_artifacts": [],
+      "evidence": [
+        "inputs/source-lock.json",
+        "evidence/run-2026-12-02-pypi-0.28.0.json",
+        "evidence/comparison-spec.json",
+        "evidence/cloud-author-5febbb65e6a6/receipt.json",
+        "evidence/cloud-replica-ba40593dceaa/receipt.json",
+        "evidence/api-comparison-ba40593dceaa/pair.json",
+        "evidence/api-review-ba40593dceaa.json",
+        "evidence/desktop-open-ba40593dceaa.json"
+      ],
+      "notes": [
+        "固定稳定版 0.28.0 构建。作者 Advanced 默认视图与 Beginner 导出各有独立对账口径。"
+      ],
+      "metadata": "iterations/2024-03-14-ww11-can-you-filter-a-small-multiples-chart/case.yaml",
+      "metadata_contract": "1.1.0",
+      "tested_sdk_version": "0.28.0"
+    },
+    {
       "case_id": "wow-2024-ww13-can-you-build-this-segmented-bar-chart",
       "legacy_case_ids": {},
       "iteration_id": "2024-03-28-ww13-can-you-build-this-segmented-bar-chart",
@@ -8313,6 +8427,188 @@
       "metadata": "iterations/2024-03-28-ww13-can-you-build-this-segmented-bar-chart/case.yaml",
       "metadata_contract": "1.1.0",
       "tested_sdk_version": "0.29.0a4"
+    },
+    {
+      "case_id": "wow-2024-ww32-can-you-compare-an-olympic-medallist-s-age-to-a-user-s-age",
+      "legacy_case_ids": {},
+      "iteration_id": "2024-08-09-ww32-can-you-compare-an-olympic-medallist-s-age-to-a-user-s-age",
+      "article_date": "2024-08-09",
+      "challenge_year": 2024,
+      "challenge_week": 32,
+      "challenge_date": "2024-08-06",
+      "date_evidence": {
+        "article_date": "Declared article publication date in iteration_id",
+        "challenge": "Explicit challenge_year; week declared in iteration_id",
+        "challenge_date": "Workout Wednesday 官方文章 17404，https://www.workout-wednesday.com/2024w32tab/"
+      },
+      "source": {
+        "challenge": {
+          "url": "https://www.workout-wednesday.com/2024w32tab/"
+        },
+        "article": {
+          "url": "https://donnacoles.home.blog/2024/08/09/can-you-compare-an-olympic-medallists-age-to-a-users-age/",
+          "path": "posts/2024-08-09-Can_you_compare_an_Olympic_medallist’s_age_to_a_user’s_age.html",
+          "sha256": "b17777c755d23d56743318a366abaf732bcb9820472230b6e9cdd254596044a7"
+        },
+        "workbook": {
+          "url": "https://public.tableau.com/views/2024_08_07_WW32_Olympic_Medal_Ages/2024_08_07_WW32_Olympic_Medal_Ages",
+          "filename": "2024_08_07_WW32_Olympic_Medal_Ages.twbx",
+          "sha256": "bbb52a30566df12f52a8b775f7d30fadd5b44c70d2bd8784335e243b479cb75a",
+          "view": "2024_08_07_WW32_Olympic_Medal_Ages"
+        }
+      },
+      "functional_status": "partial",
+      "visual_status": "acceptable_delta",
+      "verification_status": "pending",
+      "cwtwb_result": "pass",
+      "artifacts": {
+        "primary_workbook": "outputs/replicated-workbook.twbx",
+        "cloud_author": "outputs/cloud-author.png",
+        "cloud_replica": "outputs/cloud-replica.png"
+      },
+      "artifact_aliases": {},
+      "historical_artifacts": [],
+      "evidence": [
+        "inputs/source-lock.json",
+        "evidence/stable-c6ecfab5f15d.json",
+        "evidence/comparison-spec.json",
+        "evidence/pending-acceptance.md",
+        "evidence/cloud-author-bbb52a30566d/receipt.json",
+        "evidence/cloud-replica-c6ecfab5f15d/receipt.json",
+        "evidence/api-comparison-c6ecfab5f15d/pair.json",
+        "evidence/api-review-c6ecfab5f15d.json",
+        "evidence/desktop-open-c6ecfab5f15d.json"
+      ],
+      "notes": [
+        "历史 0.26.0 条目为准备脚本生成的占位记录。已执行的稳定版回执另行追加。",
+        "使用锁定输入的 Sport 字母排序生成每五项一组的固定行号。"
+      ],
+      "metadata": "iterations/2024-08-09-ww32-can-you-compare-an-olympic-medallist-s-age-to-a-user-s-age/case.yaml",
+      "metadata_contract": "1.1.0",
+      "tested_sdk_version": "0.28.0"
+    },
+    {
+      "case_id": "wow-2024-ww35-advanced-parameter-set-action",
+      "legacy_case_ids": {},
+      "iteration_id": "2024-08-27-ww35-advanced-parameter-set-action",
+      "article_date": "2024-08-27",
+      "challenge_year": 2024,
+      "challenge_week": 35,
+      "challenge_date": "2024-08-27",
+      "date_evidence": {
+        "article_date": "Declared article publication date in iteration_id",
+        "challenge": "Explicit challenge_year; week declared in iteration_id",
+        "challenge_date": "Workout Wednesday 官方文章 17614，https://www.workout-wednesday.com/2024w35tab/"
+      },
+      "source": {
+        "challenge": {
+          "url": "https://www.workout-wednesday.com/2024w35tab/"
+        },
+        "article": {
+          "url": "https://www.workout-wednesday.com/2024w35tab/",
+          "path": "posts/2024-08-27-official-2024-w35.html",
+          "sha256": "84e0e462646cc22f18c445c5afc58d20da285e18c7cb15b0f88d9d53be73dd95"
+        },
+        "workbook": {
+          "url": "https://public.tableau.com/views/WOW2024W35/WOW2024W35?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link",
+          "filename": "WOW2024W35.twbx",
+          "sha256": "f567623837af3354976bf4664ccca7a8a27ee48d9b582402df83428165b1b380",
+          "view": "WOW2024 W35"
+        }
+      },
+      "functional_status": "partial",
+      "visual_status": "acceptable_delta",
+      "verification_status": "pending",
+      "cwtwb_result": "pass",
+      "artifacts": {
+        "primary_workbook": "outputs/replicated-workbook.twbx",
+        "cloud_author": "outputs/cloud-author.png",
+        "cloud_replica": "outputs/cloud-replica.png"
+      },
+      "artifact_aliases": {},
+      "historical_artifacts": [
+        {
+          "path": "outputs/baseline-14e0a21b4e3e.twbx",
+          "role": "probe",
+          "note": "上一轮 Cloud 默认截图和数值审阅所用的工作簿，SHA-256 14e0a21b4e3e8882b0c0d37620450021e7327a1aea0078ffa2ebb8cc0b602638。"
+        }
+      ],
+      "evidence": [
+        "inputs/source-lock.json",
+        "evidence/stable-c79526ac3600.json",
+        "evidence/stable-14e0a21b4e3e.json",
+        "evidence/comparison-spec.json",
+        "evidence/stable-revision-5e23c8618da4.json",
+        "evidence/baseline-14e0a21b4e3e-comparison-spec.json",
+        "evidence/cloud-author-f567623837af/receipt.json",
+        "evidence/cloud-replica-5e23c8618da4/receipt.json",
+        "evidence/api-comparison-5e23c8618da4/pair.json",
+        "evidence/api-review-5e23c8618da4.json",
+        "evidence/desktop-open-5e23c8618da4.json"
+      ],
+      "notes": [
+        "0.26.0 记录是未执行的 intake 模板，原样保存在本周工作区。",
+        "作者 CSV 已与锁定的原始订单独立核对。"
+      ],
+      "metadata": "iterations/2024-08-27-ww35-advanced-parameter-set-action/case.yaml",
+      "metadata_contract": "1.1.0",
+      "tested_sdk_version": "0.28.0"
+    },
+    {
+      "case_id": "wow-2024-ww37-paris-olympics-2024-what-medals-did-each-country-win-each-day",
+      "legacy_case_ids": {},
+      "iteration_id": "2024-09-14-ww37-paris-olympics-2024-what-medals-did-each-country-win-each-day",
+      "article_date": "2024-09-14",
+      "challenge_year": 2024,
+      "challenge_week": 37,
+      "challenge_date": "2024-09-10",
+      "date_evidence": {
+        "article_date": "Declared article publication date in iteration_id",
+        "challenge": "Explicit challenge_year; week declared in iteration_id",
+        "challenge_date": "Workout Wednesday 官方文章 17656，https://www.workout-wednesday.com/2024w37tab/"
+      },
+      "source": {
+        "challenge": {
+          "url": "https://www.workout-wednesday.com/2024w37tab/"
+        },
+        "article": {
+          "url": "https://donnacoles.home.blog/2024/09/14/paris-olympics-2024-what-medals-did-each-country-win-each-day/",
+          "path": "posts/2024-09-14-Paris_Olympics_2024_–_What_medals_did_each_country_win_each_day.html",
+          "sha256": "169636c79e501aeaf12ecec76d09affe2df290d5a4b66cfc70d47d96b7f53063"
+        },
+        "workbook": {
+          "url": "https://public.tableau.com/views/2024_09_11_WW37_Medal_Unit_Chart/2024_09_11_Medal_Unit_Chart",
+          "filename": "2024_09_11_WW37_Medal_Unit_Chart.twbx",
+          "sha256": "06aa83947b9a8af81f25df39fb42b5b27489b2fc5c7294550b1e08cebb81495e",
+          "view": "2024_09_11_Medal_Unit_Chart"
+        }
+      },
+      "functional_status": "partial",
+      "visual_status": "acceptable_delta",
+      "verification_status": "pending",
+      "cwtwb_result": "workaround",
+      "artifacts": {
+        "primary_workbook": "outputs/replicated-workbook.twbx",
+        "cloud_author": "outputs/cloud-author.png",
+        "cloud_replica": "outputs/cloud-replica.png"
+      },
+      "artifact_aliases": {},
+      "historical_artifacts": [],
+      "evidence": [
+        "inputs/source-lock.json",
+        "evidence/author-data-reconciliation.json",
+        "evidence/pending-interactions.json",
+        "evidence/cwtwb-run-05.json",
+        "evidence/cloud-author-06aa83947b9a/receipt.json",
+        "evidence/cloud-replica-b5a9503fbdc7/receipt.json",
+        "evidence/api-comparison-b5a9503fbdc7/pair.json",
+        "evidence/api-review-b5a9503fbdc7.json",
+        "evidence/desktop-open-b5a9503fbdc7.json"
+      ],
+      "notes": null,
+      "metadata": "iterations/2024-09-14-ww37-paris-olympics-2024-what-medals-did-each-country-win-each-day/case.yaml",
+      "metadata_contract": "1.1.0",
+      "tested_sdk_version": "0.28.0"
     },
     {
       "case_id": "wow-2025-ww02-visualising-ranges",

@@ -1,0 +1,116 @@
+{
+  "role": "replica",
+  "year": 2024,
+  "week": 9,
+  "key": "2024-W09",
+  "sha256": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+  "captured_at": "2026-12-01T18:32:00.113952+00:00",
+  "browser_interaction_executed": false,
+  "tables": {
+    "dashboard-summary": {
+      "name": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+      "id": "842fc6f9-aeb3-49a4-ac90-24b44359eb81",
+      "columns": [
+        "Curr Profit",
+        "Curr Quantity",
+        "Curr Sales",
+        "Diff Profit %",
+        "Diff Quantity %",
+        "Diff Sales %",
+        "Prev Profit",
+        "Prev Quantity",
+        "Prev Sales",
+        "Previous Period",
+        "Profit Comparison",
+        "Profit Down",
+        "Profit Up",
+        "Selected Period"
+      ],
+      "rows": 1,
+      "bytes": 295,
+      "sha256": "7259d1d0ba8f57f75207f9613d89f6404d39b08a0a679331811beb29335c59b8",
+      "path": "evidence/cloud-replica-1d82586adcbe/dashboard-summary.csv"
+    },
+    "period-totals": {
+      "name": "Data",
+      "id": "12b423ef-465a-46e7-9aba-505f4f67e4f4",
+      "columns": [
+        "Period",
+        "度量名称",
+        "度量值"
+      ],
+      "rows": 36,
+      "bytes": 1114,
+      "sha256": "4e5a2b570a5a3640096228254d7e0e87c3ed85d55a932293535c832fa256aa80",
+      "path": "evidence/cloud-replica-1d82586adcbe/period-totals.csv"
+    },
+    "selected-kpis": {
+      "name": "Data - Filtered",
+      "id": "f6abe174-7fd1-4c94-8f5d-8ab62089128c",
+      "columns": [
+        "度量名称",
+        "度量值",
+        "Previous Period",
+        "Selected Period"
+      ],
+      "rows": 9,
+      "bytes": 515,
+      "sha256": "30754fda1a068e4e1bf613b30f2b0ab4b1cc4fe2a9f51e6dbdb73aa3d53343d6",
+      "path": "evidence/cloud-replica-1d82586adcbe/selected-kpis.csv"
+    }
+  },
+  "workbook_id": "e33a657d-567d-4ddf-ac1d-16484bac000c",
+  "workbook_name": "wow-batch-20261201-2024-W09-replica-1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+  "workbook_url": "https://10ax.online.tableau.com/#/site/cooperwh/workbooks/3301583",
+  "project": "default",
+  "views": [
+    {
+      "name": "Sales",
+      "id": "d75d142f-1f31-4894-ab39-1bb0ef23f6d7",
+      "content_url": "wow-batch-20261201-2024-W09-replica-1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd/sheets/Sales"
+    },
+    {
+      "name": "Profit",
+      "id": "43d76e0c-50eb-485c-8827-66b9d5102c40",
+      "content_url": "wow-batch-20261201-2024-W09-replica-1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd/sheets/Profit"
+    },
+    {
+      "name": "Quantity",
+      "id": "cd23d587-cf07-4b10-98b6-73b086ee811a",
+      "content_url": "wow-batch-20261201-2024-W09-replica-1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd/sheets/Quantity"
+    },
+    {
+      "name": "Data",
+      "id": "12b423ef-465a-46e7-9aba-505f4f67e4f4",
+      "content_url": "wow-batch-20261201-2024-W09-replica-1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd/sheets/Data"
+    },
+    {
+      "name": "Data - Filtered",
+      "id": "f6abe174-7fd1-4c94-8f5d-8ab62089128c",
+      "content_url": "wow-batch-20261201-2024-W09-replica-1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd/sheets/Data-Filtered"
+    },
+    {
+      "name": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+      "id": "842fc6f9-aeb3-49a4-ac90-24b44359eb81",
+      "content_url": "wow-batch-20261201-2024-W09-replica-1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd/sheets/2024_02_28_WW09_KPI_Cards_Table_Calcs"
+    }
+  ],
+  "image": {
+    "name": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+    "id": "842fc6f9-aeb3-49a4-ac90-24b44359eb81",
+    "size": [
+      1200,
+      600
+    ],
+    "path": "evidence/cloud-replica-1d82586adcbe/default.png",
+    "sha256": "81826eaea193e1303dee633d62d784e2223a42a53e639915473fbae03a63cd28",
+    "bytes": 81343,
+    "thumbnail_colors": 251,
+    "near_blank": false
+  },
+  "requested_view": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+  "additional_images": {},
+  "missing_requested_data_views": [],
+  "result": "default_image_and_csv_captured",
+  "updated_at": "2026-12-01T18:32:06.558212+00:00"
+}

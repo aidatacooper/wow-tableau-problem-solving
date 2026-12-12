@@ -1,0 +1,39 @@
+{
+  "key": "2024-W11",
+  "year": 2024,
+  "week": 11,
+  "replica_sha256": "ba40593dceaa74991769f7021f6275d20ecbbafc957150a0adecabd94d0941cb",
+  "author_sha256": "5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959",
+  "scope": "Tableau Cloud API 默认画面与可取得的数据",
+  "reviewed_at": "2026-12-01T23:32:06.618899+00:00",
+  "summary": "两张原图的九州面板顺序、折线走势、阈值线、越线红点和末季色带一致。复刻改用单项参数、连续日期轴及美元分位，并加州名。",
+  "default_visual_result": "acceptable_delta",
+  "source_receipts": [
+    "evidence/cloud-author-5febbb65e6a6/receipt.json",
+    "evidence/cloud-replica-ba40593dceaa/receipt.json"
+  ],
+  "image_sha256": [
+    "cebf5c2835da87a9fba67acb393e5340de1feb5078a54505807ab0b9afbbfa21",
+    "5c18a3ce5c9846c82e135a9de6504efe9b721ae2ec8424fcd93219e4664c83e6"
+  ],
+  "pair": "evidence/api-comparison-ba40593dceaa/pair.json",
+  "data": {
+    "summary": "默认两侧各覆盖 144 个州季度。作者 Advanced 每键四行，复刻默认每键两行。作者 Beginner 提供 598 个有订单的键，复刻审计提供含 186 个补零的 784 键。 作者 Advanced 的补零行阈值和色带字段留空，其他记录提供同一面板的阈值和带日期。可比销售、阈值、红点、参考带与面板位置均在导出精度内吻合。",
+    "files": [
+      "evidence/cloud-data-check-ba40593dceaa.json",
+      "evidence/cloud-author-5febbb65e6a6/sheet-2.csv",
+      "evidence/cloud-author-5febbb65e6a6/dashboard-summary.csv",
+      "evidence/cloud-replica-ba40593dceaa/dashboard-summary.csv",
+      "evidence/cloud-replica-ba40593dceaa/state-quarter.csv"
+    ],
+    "file_sha256": {
+      "evidence/cloud-data-check-ba40593dceaa.json": "dc7a114d5a18bf378054e9c96c7f255f516207debc599b5b5653ca51626d39d6",
+      "evidence/cloud-author-5febbb65e6a6/sheet-2.csv": "4e299b9181d94624c2eda76f0c78c18cd496676b22b884b3e810dc37753f068b",
+      "evidence/cloud-author-5febbb65e6a6/dashboard-summary.csv": "d68924cc6d69451fa07d56bcbcff5edc7dda3edb505aaca2c23f5b78d89f79ec",
+      "evidence/cloud-replica-ba40593dceaa/dashboard-summary.csv": "3edf3cc59eb9e0dc209fb69822d321763ac911b614ba8fa74afc37e4d22c3b24",
+      "evidence/cloud-replica-ba40593dceaa/state-quarter.csv": "31dbac06d6b9db1443ab0dac7601b99623887d28e2d7449c1b5ad3108e49769c"
+    }
+  },
+  "browser_actions_tested": false,
+  "source_note_sha256": "f3fd7ccdf4a608f629c816853c5bdf6fb239af9cedad82b10ebd3b2ffdff95a9"
+}

@@ -1,0 +1,120 @@
+{
+  "key": "2024-W32",
+  "recorded_at": "2026-12-01T19:30:07.318005+00:00",
+  "sdk": {
+    "channel": "pypi-stable",
+    "version": "0.28.0",
+    "import_path": "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Lib\\site-packages\\cwtwb\\__init__.py",
+    "wheel_sha256": "dd8fb1c4a7a1828ba6c102afa5bc13f90dc7c959c58cde608d2de0a830a05225",
+    "release_git_sha": "421c2eb1ed5a8819d7dc4a041f56df14537ce5bd",
+    "dirty": false,
+    "wheel_members_compared": 83
+  },
+  "commands": {
+    "build": [
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe",
+      "-I",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\iterations\\2024-08-09-ww32-can-you-compare-an-olympic-medallist-s-age-to-a-user-s-age\\build_replication.py"
+    ],
+    "verify": [
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe",
+      "-I",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\iterations\\2024-08-09-ww32-can-you-compare-an-olympic-medallist-s-age-to-a-user-s-age\\verify_replication.py"
+    ],
+    "author_csv_reconciliation": [
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe",
+      "-I",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\scratch\\after-2024-ww08-fifty\\work\\2024-W32\\reconcile_cloud_exports.py",
+      "--author",
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\iterations\\2024-08-09-ww32-can-you-compare-an-olympic-medallist-s-age-to-a-user-s-age\\evidence\\cloud-author-bbb52a30566d\\sheet-1.csv"
+    ],
+    "xlsx_format_test": [
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe",
+      "-I",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\scratch\\after-2024-ww08-fifty\\work\\2024-W32\\reconcile_cloud_exports.py",
+      "--author",
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\iterations\\2024-08-09-ww32-can-you-compare-an-olympic-medallist-s-age-to-a-user-s-age\\evidence\\cloud-author-bbb52a30566d\\sheet-1.csv",
+      "--replica",
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\scratch\\after-2024-ww08-fifty\\work\\2024-W32\\wide-XLSX-test-fixture.xlsx",
+      "--threshold",
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\scratch\\after-2024-ww08-fifty\\work\\2024-W32\\threshold-XLSX-test-fixture.xlsx"
+    ]
+  },
+  "build_output": "C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\iterations\\2024-08-09-ww32-can-you-compare-an-olympic-medallist-s-age-to-a-user-s-age\\outputs\\replicated-workbook.twbx",
+  "result": {
+    "sha256": "c6ecfab5f15db48e98d0918906d74931860839941296597bdbd5a8cbd3cb8d6b",
+    "schema": {
+      "available": true,
+      "version": "2026.1",
+      "strict_errors": [],
+      "compatibility_warnings": [
+        "<string>:2:0:ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'workbook': Missing child element(s). Expected is one of ( referenced-extensions, explain-data )."
+      ]
+    },
+    "sport_statistics": 210,
+    "threshold_counts": {
+      "10": 23489,
+      "25": 13125,
+      "41": 623,
+      "42": 542,
+      "43": 461,
+      "72": 1,
+      "73": 0
+    },
+    "acceptance": {
+      "locked-medal-math": "passed",
+      "native-workbook-contract": "passed",
+      "desktop-open": "pending",
+      "cloud-default": "pending",
+      "age-control-and-reset": "pending",
+      "medallist-tooltip": "pending"
+    }
+  },
+  "author_data_reconciliation": {
+    "author": {
+      "file": "C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\iterations\\2024-08-09-ww32-can-you-compare-an-olympic-medallist-s-age-to-a-user-s-age\\evidence\\cloud-author-bbb52a30566d\\sheet-1.csv",
+      "sports": 35,
+      "statistics": 210,
+      "blank_values": 1
+    },
+    "replica": "pending",
+    "threshold_audit": "pending",
+    "age": 42,
+    "expected_distinct_athletes": 542
+  },
+  "xlsx_format_test": {
+    "fixture_only": true,
+    "result": {
+      "author": {
+        "file": "C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\iterations\\2024-08-09-ww32-can-you-compare-an-olympic-medallist-s-age-to-a-user-s-age\\evidence\\cloud-author-bbb52a30566d\\sheet-1.csv",
+        "sports": 35,
+        "statistics": 210,
+        "blank_values": 1
+      },
+      "replica": {
+        "file": "C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\scratch\\after-2024-ww08-fifty\\work\\2024-W32\\wide-XLSX-test-fixture.xlsx",
+        "sports": 35,
+        "statistics": 210,
+        "blank_values": 1
+      },
+      "threshold_audit": {
+        "file": "C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\scratch\\after-2024-ww08-fifty\\work\\2024-W32\\threshold-XLSX-test-fixture.xlsx",
+        "athletes": 542
+      },
+      "age": 42,
+      "expected_distinct_athletes": 542
+    }
+  }
+}

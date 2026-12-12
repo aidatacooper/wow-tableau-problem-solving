@@ -1,0 +1,80 @@
+{
+  "role": "replica",
+  "year": 2024,
+  "week": 11,
+  "key": "2024-W11",
+  "sha256": "ba40593dceaa74991769f7021f6275d20ecbbafc957150a0adecabd94d0941cb",
+  "captured_at": "2026-12-01T18:32:09.824802+00:00",
+  "browser_interaction_executed": false,
+  "tables": {
+    "dashboard-summary": {
+      "name": "Sales by State - Advanced",
+      "id": "cdef4c2e-1b38-46a7-85fc-5e75a8e4c933",
+      "columns": [
+        "Panel Column",
+        "Panel Row",
+        "State",
+        "Quarter 所在季度",
+        "最大值 Band End",
+        "最小值 Band Start",
+        "最小值 Threshold",
+        "Panel Caption",
+        "Above Threshold Sales",
+        "Sales Modified"
+      ],
+      "rows": 288,
+      "bytes": 19795,
+      "sha256": "3edf3cc59eb9e0dc209fb69822d321763ac911b614ba8fa74afc37e4d22c3b24",
+      "path": "evidence/cloud-replica-ba40593dceaa/dashboard-summary.csv"
+    },
+    "state-quarter": {
+      "name": "State Quarter Audit",
+      "id": "b27de231-02b1-4f76-8861-2505a2f361e8",
+      "columns": [
+        "Quarter Key",
+        "State",
+        "Urgency",
+        "度量名称",
+        "度量值"
+      ],
+      "rows": 4704,
+      "bytes": 236817,
+      "sha256": "31dbac06d6b9db1443ab0dac7601b99623887d28e2d7449c1b5ad3108e49769c",
+      "path": "evidence/cloud-replica-ba40593dceaa/state-quarter.csv"
+    }
+  },
+  "workbook_id": "949268a4-af21-459e-a377-141f01b49c83",
+  "workbook_name": "wow-batch-20261201-2024-W11-replica-ba40593dceaa74991769f7021f6275d20ecbbafc957150a0adecabd94d0941cb",
+  "workbook_url": "https://10ax.online.tableau.com/#/site/cooperwh/workbooks/3301585",
+  "project": "default",
+  "views": [
+    {
+      "name": "State Quarter Audit",
+      "id": "b27de231-02b1-4f76-8861-2505a2f361e8",
+      "content_url": "wow-batch-20261201-2024-W11-replica-ba40593dceaa74991769f7021f6275d20ecbbafc957150a0adecabd94d0941cb/sheets/StateQuarterAudit"
+    },
+    {
+      "name": "Sales by State - Advanced",
+      "id": "cdef4c2e-1b38-46a7-85fc-5e75a8e4c933",
+      "content_url": "wow-batch-20261201-2024-W11-replica-ba40593dceaa74991769f7021f6275d20ecbbafc957150a0adecabd94d0941cb/sheets/SalesbyState-Advanced"
+    }
+  ],
+  "image": {
+    "name": "Sales by State - Advanced",
+    "id": "cdef4c2e-1b38-46a7-85fc-5e75a8e4c933",
+    "size": [
+      2000,
+      2000
+    ],
+    "path": "evidence/cloud-replica-ba40593dceaa/default.png",
+    "sha256": "5c18a3ce5c9846c82e135a9de6504efe9b721ae2ec8424fcd93219e4664c83e6",
+    "bytes": 320917,
+    "thumbnail_colors": 294,
+    "near_blank": false
+  },
+  "requested_view": "Sales by State - Advanced",
+  "additional_images": {},
+  "missing_requested_data_views": [],
+  "result": "default_image_and_csv_captured",
+  "updated_at": "2026-12-01T18:32:17.142474+00:00"
+}

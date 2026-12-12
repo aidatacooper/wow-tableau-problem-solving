@@ -1,0 +1,31 @@
+{
+  "key": "2024-W37",
+  "year": 2024,
+  "week": 37,
+  "replica_sha256": "b5a9503fbdc73a1647c36adcc1280f7bf57994a42a6cbe9e39d7278afc678ef1",
+  "author_sha256": "06aa83947b9a8af81f25df39fb42b5b27489b2fc5c7294550b1e08cebb81495e",
+  "scope": "Tableau Cloud API 默认画面与可取得的数据",
+  "reviewed_at": "2026-12-01T23:32:30.421747+00:00",
+  "summary": "两张 2000×1600 原图均默认显示 Great Britain。第 1 至 16 天、铜银金次序、项目图标和每日合计均可见。复刻调整了标题、提示、国家控件和页脚版式，图标及标签的位置仍能清楚对应到每一天。",
+  "default_visual_result": "acceptable_delta",
+  "source_receipts": [
+    "evidence/cloud-author-06aa83947b9a/receipt.json",
+    "evidence/cloud-replica-b5a9503fbdc7/receipt.json"
+  ],
+  "image_sha256": [
+    "1bc4395a1579999a8959e26ea6b93beb6e5a8e34932ccc5686a0250f0c27f9c1",
+    "f8694890c571fc05f2478f420bc27e557e784540ff5bbe9e9049f45b60b77049"
+  ],
+  "pair": "evidence/api-comparison-b5a9503fbdc7/pair.json",
+  "data": {
+    "summary": "从锁定 Hyper 的 1,044 枚奖牌按代表队和天数独立复算。双方 CSV 各 130 条图层记录，按代表队×ID 各有 65 枚，每枚恰两行。逐键核对日期、项目、具体赛事、奖牌、选手、备注、当日枚数、位置、合计标签及参考值 19，均一致。计数和位置以整数精确比较。配对中只有 CSV。",
+    "files": [
+      "evidence/cloud-data-check-b5a9503fbdc7.json"
+    ],
+    "file_sha256": {
+      "evidence/cloud-data-check-b5a9503fbdc7.json": "a0864bf9db64b877d312e90ab37919630ba823846430de4ffffb1c80ef754302"
+    }
+  },
+  "browser_actions_tested": false,
+  "source_note_sha256": "bdbfc129e81bee918cf042d01a23aa0ab6999ee08918cd1bf97b4fc2fbf20ec8"
+}

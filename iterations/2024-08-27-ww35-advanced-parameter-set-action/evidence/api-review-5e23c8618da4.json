@@ -1,0 +1,31 @@
+{
+  "key": "2024-W35",
+  "year": 2024,
+  "week": 35,
+  "replica_sha256": "5e23c8618da46ba7fea2d649de8fbd4fe1d910292d575ac4285ad96ad73a9b07",
+  "author_sha256": "f567623837af3354976bf4664ccca7a8a27ee48d9b582402df83428165b1b380",
+  "scope": "Tableau Cloud API 默认画面与可取得的数据",
+  "reviewed_at": "2026-12-02T08:05:37.760367+00:00",
+  "summary": "默认画面 18 行均显示完整子类别和整美元标签，顶部与第 11 名的 Furnishings 同为橙色且金额相同，Phones 居首。标题、条形厚度、选中圆点及顶部底色有样式差异。",
+  "default_visual_result": "acceptable_delta",
+  "source_receipts": [
+    "evidence/cloud-author-f567623837af/receipt.json",
+    "evidence/cloud-replica-5e23c8618da4/receipt.json"
+  ],
+  "image_sha256": [
+    "e26c0920bfcf0942b2443b11c9af5612a05dbbfc7dd18d53823c90e22cdfc739",
+    "8ede1631c963afed010c78dd5c765165e5a6fc46c34f152457e6725e84d268d3"
+  ],
+  "pair": "evidence/api-comparison-5e23c8618da4/pair.json",
+  "data": {
+    "summary": "10,194 条锁定订单独立复算得到 68 个年份与子类别键，衍生表 136 键一致。作者 38 条 CSV 行包含 34 条具体类别标记及 4 条集合小计。复刻 CSV 的 18 个区段与子类别键全部匹配锁定金额的整美元显示。双方 PNG 的名称、排名与币值逐行一致。",
+    "files": [
+      "evidence/cloud-data-check-5e23c8618da4.json"
+    ],
+    "file_sha256": {
+      "evidence/cloud-data-check-5e23c8618da4.json": "7587f1bbe11e3585b9279ad1c0dad79e7106022fc2a3e5a661a7236f54196ba0"
+    }
+  },
+  "browser_actions_tested": false,
+  "source_note_sha256": "56ae8cbf24994ee0b20c99b560131995764d2dfdf2bd42262fe4a72ff16dae0d"
+}

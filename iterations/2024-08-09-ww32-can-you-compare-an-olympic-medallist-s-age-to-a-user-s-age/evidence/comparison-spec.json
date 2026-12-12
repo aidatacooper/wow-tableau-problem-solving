@@ -1,0 +1,26 @@
+{
+  "key": "2024-W32",
+  "year": 2024,
+  "week": 32,
+  "author_sha256": "bbb52a30566df12f52a8b775f7d30fadd5b44c70d2bd8784335e243b479cb75a",
+  "author_view": "2024_08_07_WW32_Olympic_Medal_Ages",
+  "sha256": "c6ecfab5f15db48e98d0918906d74931860839941296597bdbd5a8cbd3cb8d6b",
+  "replica_view": "Olympic Medallist Ages",
+  "data_views": [
+    {
+      "name": "dashboard-summary",
+      "author": "2024_08_07_WW32_Olympic_Medal_Ages",
+      "replica": "Olympic Medallist Ages"
+    },
+    {
+      "name": "sport-age-statistics",
+      "author": "Data",
+      "replica": "Data"
+    },
+    {
+      "name": "threshold-audit",
+      "author": null,
+      "replica": "Threshold Audit"
+    }
+  ]
+}

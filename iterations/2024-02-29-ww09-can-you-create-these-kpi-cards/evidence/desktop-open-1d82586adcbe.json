@@ -1,0 +1,33 @@
+{
+  "key": "2024-W09",
+  "sha256": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+  "frozen_after": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+  "workbook": "outputs/replicated-workbook.twbx",
+  "application": "Tableau Desktop 2026.3",
+  "scope": "实际打开此文件并从相同进程的日志核对工作簿路径和加载结果。",
+  "started_local": "2026-12-02T02:31:52.350",
+  "checked_utc": "2026-12-01T18:32:02.226312+00:00",
+  "pid": 12956,
+  "open_command_result": "LOADED",
+  "events": [
+    {
+      "time": "2026-12-02T02:31:52.883",
+      "pid": 12956,
+      "event": "workbook_argument",
+      "record_sha256": "c74ff03a04c2eee8e0fbd0345241ef3e646d5e03d403daaa37367b2271b0ad3e"
+    },
+    {
+      "time": "2026-12-02T02:31:58.727",
+      "pid": 12956,
+      "event": "begin-workspace.load-workbook",
+      "record_sha256": "53688a9eae5e83e0d7dca3c265dfa1cb66c1cbfddea7e75c7b484774b3434ecc"
+    },
+    {
+      "time": "2026-12-02T02:32:00.332",
+      "pid": 12956,
+      "event": "end-workspace.load-workbook",
+      "record_sha256": "51f2ce9cb71223775afe658bc542dbc1afc114c5927335ea434ab4c40d063818"
+    }
+  ],
+  "result": "LOADED"
+}

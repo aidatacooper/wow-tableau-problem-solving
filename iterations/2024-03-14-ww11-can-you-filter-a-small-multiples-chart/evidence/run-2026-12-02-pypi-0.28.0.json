@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-02",
+  "key": "2024-W11",
+  "result": "pass",
+  "source": {
+    "version": "0.28.0",
+    "source": "PyPI stable wheel for pinned version",
+    "wheel_filename": "cwtwb-0.28.0-py3-none-any.whl",
+    "wheel_sha256": "dd8fb1c4a7a1828ba6c102afa5bc13f90dc7c959c58cde608d2de0a830a05225",
+    "verified_installed_package_files": 83,
+    "record_sha256": "062468bc9a0782fa2277984c279758f8c5d8a9dc0cb5f9969d21bf13b395ca68",
+    "import_path": "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Lib\\site-packages\\cwtwb\\__init__.py",
+    "python": "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe",
+    "git_sha": null,
+    "dirty": null
+  },
+  "commands": [
+    [
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe",
+      "-I",
+      "-B",
+      "-X",
+      "utf8",
+      "build_replication.py"
+    ],
+    [
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe",
+      "-I",
+      "-B",
+      "-X",
+      "utf8",
+      "verify_replication.py"
+    ],
+    [
+      "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe",
+      "-I",
+      "-B",
+      "-X",
+      "utf8",
+      "scratch/after-2024-ww08-fifty/work/2024-W11/preflight.py"
+    ]
+  ],
+  "author_package_sha256": "5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959",
+  "article_sha256": "6ea57c47d83c21fc47202785bc63a48bd799675a63508c8aeace08b8312fc4b7",
+  "official_html_sha256": "e4f185b1be6de6cb7fdc4979fe1003097498bca3c06bbe857ef5846f484c02d3",
+  "source_lock_sha256": "1ac6bb1c133429407e80c4f4e68f3a76d8229a1196e446cf7ce53d514b530a77",
+  "input_sha256": {
+    "TEMP_17tuy841at6g7t1b1jj7w0c0k14p.hyper": "3a9599b231451b0731b67d61f3b883fd71672e02f7dda7355566a46932f607c6"
+  },
+  "output": {
+    "sha256": "ba40593dceaa74991769f7021f6275d20ecbbafc957150a0adecabd94d0941cb",
+    "bytes": 15372,
+    "members_sha256": {
+      "replicated-workbook.twb": "02f2bc39c6d5ae8ef74eda219cb55f9ebe90b780173fd463753a26e4abc43926",
+      "State Quarters.hyper": "55fc522f20ffac05aa4f72ad7098da42e849b0738771453b04c89018d9d5809c"
+    }
+  },
+  "independent_verification": {
+    "sha256": "ba40593dceaa74991769f7021f6275d20ecbbafc957150a0adecabd94d0941cb",
+    "quarters": 16,
+    "observed_rows": 598,
+    "padded_rows": 186,
+    "states": {
+      "Urgent": 9,
+      "Non-Urgent": 40
+    },
+    "urgent_ranked": [
+      "Colorado",
+      "Minnesota",
+      "New Jersey",
+      "Maryland",
+      "Nebraska",
+      "New Mexico",
+      "Rhode Island",
+      "Louisiana",
+      "New York"
+    ]
+  },
+  "strict_schema": {
+    "result": "pass",
+    "diagnostics": []
+  },
+  "isolated_rebuild": {
+    "result": "pass",
+    "output": {
+      "sha256": "64613e19ffa2763a00ce5e203640a62fdf558b3a05eaded9564d35c3c027c499",
+      "bytes": 15369,
+      "members_sha256": {
+        "replicated-workbook.twb": "828959839f19528f9e66e4767b03da4699e59b2a8ebee5eeda9bddce0d96f4d1",
+        "State Quarters.hyper": "beb1aa366fb86dfab1a8f6fb5b95caaaac24e04d6d397622cd08b6c2d1d7b339"
+      }
+    },
+    "independent_verification": {
+      "sha256": "64613e19ffa2763a00ce5e203640a62fdf558b3a05eaded9564d35c3c027c499",
+      "quarters": 16,
+      "observed_rows": 598,
+      "padded_rows": 186,
+      "states": {
+        "Urgent": 9,
+        "Non-Urgent": 40
+      },
+      "urgent_ranked": [
+        "Colorado",
+        "Minnesota",
+        "New Jersey",
+        "Maryland",
+        "Nebraska",
+        "New Mexico",
+        "Rhode Island",
+        "Louisiana",
+        "New York"
+      ]
+    }
+  },
+  "acceptance": {
+    "quarter-values": "pass",
+    "missing-quarters": "pass",
+    "urgency-order": "pass",
+    "thresholds-band": "pass",
+    "native-structure": "pass",
+    "shipped-default": "pass",
+    "desktop-open": "pending",
+    "default-render": "pending",
+    "scope-switch-reset": "pending",
+    "hover-and-zero-display": "pending"
+  },
+  "earlier_attempt": "第一次 Hyper 建表传入列元组，触发 AttributeError。修正列定义后成功构建。",
+  "author_beginner_csv": {
+    "file": "iterations\\2024-03-14-ww11-can-you-filter-a-small-multiples-chart\\evidence\\cloud-author-5febbb65e6a6\\sheet-2.csv",
+    "sha256": "4e299b9181d94624c2eda76f0c78c18cd496676b22b884b3e810dc37753f068b",
+    "mode": "author-observed",
+    "rows": 1196,
+    "unique_keys": 598,
+    "required_keys": 598,
+    "optional_keys": 0,
+    "duplicates": 598,
+    "checked_fields": [
+      "sales"
+    ],
+    "max_absolute_sales_delta": 3.637978807091713e-11,
+    "error_count": 0,
+    "errors": [],
+    "passed": true
+  },
+  "synthetic_xlsx": {
+    "scope": "synthetic XLSX, no Cloud validation",
+    "passed_rows": 784,
+    "checked_fields": [
+      "above",
+      "count",
+      "observed",
+      "rank",
+      "sales",
+      "threshold",
+      "urgency"
+    ],
+    "altered_row_failure": "State Quarter Audit: ('Colorado', '2020-Q1'): sales is 7196.76, expected 7195.760000000001"
+  }
+}

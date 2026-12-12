@@ -1,0 +1,117 @@
+{
+  "role": "author",
+  "year": 2024,
+  "week": 11,
+  "key": "2024-W11",
+  "sha256": "5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959",
+  "captured_at": "2026-12-01T17:42:13.046089+00:00",
+  "browser_interaction_executed": false,
+  "tables": {
+    "sheet-2": {
+      "name": "Beginner",
+      "id": "a75d2bcf-8ef1-4a90-929f-141544d3a1ec",
+      "columns": [
+        "Quarter Date",
+        "State/Province",
+        "Quarter Date",
+        "Cols",
+        "Rows",
+        "Sales Modified"
+      ],
+      "rows": 1196,
+      "bytes": 51478,
+      "sha256": "4e299b9181d94624c2eda76f0c78c18cd496676b22b884b3e810dc37753f068b",
+      "path": "evidence/cloud-author-5febbb65e6a6/sheet-2.csv"
+    },
+    "dashboard-summary": {
+      "name": "2024_03_13_WW11_Sales_By_State_Trellis_Advanced",
+      "id": "0bdcbd34-7237-43ea-8a6f-007e3f6d621d",
+      "columns": [
+        "State/Province",
+        "Order Date 所在季度",
+        "Ref Band Max",
+        "Ref Band Min",
+        "Sort",
+        "Threshold",
+        "Above Threshold Sales",
+        "Cols",
+        "Rows",
+        "Sales Modified With 0"
+      ],
+      "rows": 576,
+      "bytes": 41502,
+      "sha256": "d68924cc6d69451fa07d56bcbcff5edc7dda3edb505aaca2c23f5b78d89f79ec",
+      "path": "evidence/cloud-author-5febbb65e6a6/dashboard-summary.csv"
+    },
+    "state-quarter": {
+      "name": "Beginner",
+      "id": "a75d2bcf-8ef1-4a90-929f-141544d3a1ec",
+      "columns": [
+        "Quarter Date",
+        "State/Province",
+        "Quarter Date",
+        "Cols",
+        "Rows",
+        "Sales Modified"
+      ],
+      "rows": 1196,
+      "bytes": 51478,
+      "sha256": "4e299b9181d94624c2eda76f0c78c18cd496676b22b884b3e810dc37753f068b",
+      "path": "evidence/cloud-author-5febbb65e6a6/sheet-2.csv"
+    }
+  },
+  "workbook_id": "51164feb-bf63-43cd-a317-d6df7d741205",
+  "workbook_name": "wow-batch-20261201-2024-W11-author-5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959",
+  "workbook_url": "https://10ax.online.tableau.com/#/site/cooperwh/workbooks/3301296",
+  "project": "default",
+  "views": [
+    {
+      "name": "2024_03_13_WW11_Sales_By_State_Trellis_Advanced",
+      "id": "0bdcbd34-7237-43ea-8a6f-007e3f6d621d",
+      "content_url": "wow-batch-20261201-2024-W11-author-5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959/sheets/2024_03_13_WW11_Sales_By_State_Trellis_Advanced"
+    },
+    {
+      "name": "2024_03_13_WW11_Sales_By_State_Trellis_Intermediate",
+      "id": "8a2f87d1-f529-4a78-b96c-33290c69652d",
+      "content_url": "wow-batch-20261201-2024-W11-author-5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959/sheets/2024_03_13_WW11_Sales_By_State_Trellis_Intermediate"
+    },
+    {
+      "name": "2024_03_13_WW11_Sales_By_State_Trellis_Beginner",
+      "id": "c0015830-a671-436b-aebd-44cbe9b7dc9e",
+      "content_url": "wow-batch-20261201-2024-W11-author-5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959/sheets/2024_03_13_WW11_Sales_By_State_Trellis_Beginner"
+    },
+    {
+      "name": "Beginner",
+      "id": "a75d2bcf-8ef1-4a90-929f-141544d3a1ec",
+      "content_url": "wow-batch-20261201-2024-W11-author-5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959/sheets/Beginner"
+    },
+    {
+      "name": "Data (Int)",
+      "id": "521f3e53-bb2c-440a-9471-72d61256dc07",
+      "content_url": "wow-batch-20261201-2024-W11-author-5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959/sheets/DataInt"
+    },
+    {
+      "name": "Data (Advanced)",
+      "id": "2b380d39-3dd9-4c65-b661-24d39ecb0753",
+      "content_url": "wow-batch-20261201-2024-W11-author-5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959/sheets/DataAdvanced"
+    }
+  ],
+  "image": {
+    "name": "2024_03_13_WW11_Sales_By_State_Trellis_Advanced",
+    "id": "0bdcbd34-7237-43ea-8a6f-007e3f6d621d",
+    "size": [
+      2000,
+      2000
+    ],
+    "path": "evidence/cloud-author-5febbb65e6a6/default.png",
+    "sha256": "cebf5c2835da87a9fba67acb393e5340de1feb5078a54505807ab0b9afbbfa21",
+    "bytes": 303051,
+    "thumbnail_colors": 333,
+    "near_blank": false
+  },
+  "requested_view": "2024_03_13_WW11_Sales_By_State_Trellis_Advanced",
+  "missing_requested_data_views": [],
+  "result": "default_image_and_csv_captured",
+  "updated_at": "2026-12-01T18:32:19.464660+00:00",
+  "additional_images": {}
+}

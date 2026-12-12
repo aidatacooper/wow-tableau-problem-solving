@@ -1,0 +1,63 @@
+{
+  "role": "replica",
+  "year": 2024,
+  "week": 37,
+  "key": "2024-W37",
+  "sha256": "b5a9503fbdc73a1647c36adcc1280f7bf57994a42a6cbe9e39d7278afc678ef1",
+  "captured_at": "2026-12-01T19:26:04.583132+00:00",
+  "browser_interaction_executed": false,
+  "tables": {
+    "dashboard-summary": {
+      "name": "Paris Olympics 2024",
+      "id": "dcfdf997-e00d-4b0a-9547-9777ffa6a8ee",
+      "columns": [
+        "Country",
+        "Event",
+        "ID",
+        "Medal",
+        "平均值 Day",
+        "最小值 Count Medals By Country Per Day",
+        "最小值 Frame End",
+        "最小值 Label : Medal per Day",
+        "最小值 Medal Position",
+        "Athlete",
+        "Country",
+        "Event Detail",
+        "Notes"
+      ],
+      "rows": 130,
+      "bytes": 12053,
+      "sha256": "0d8fa21143469c30a786a49b493b7c0b3946b9110a96144fbdceb5042e4466a0",
+      "path": "evidence/cloud-replica-b5a9503fbdc7/dashboard-summary.csv"
+    }
+  },
+  "workbook_id": "8b0782cc-e2be-4240-a266-de4c9852576c",
+  "workbook_name": "wow-batch-20261201-2024-W37-replica-b5a9503fbdc73a1647c36adcc1280f7bf57994a42a6cbe9e39d7278afc678ef1",
+  "workbook_url": "https://10ax.online.tableau.com/#/site/cooperwh/workbooks/3301831",
+  "project": "default",
+  "views": [
+    {
+      "name": "Paris Olympics 2024",
+      "id": "dcfdf997-e00d-4b0a-9547-9777ffa6a8ee",
+      "content_url": "wow-batch-20261201-2024-W37-replica-b5a9503fbdc73a1647c36adcc1280f7bf57994a42a6cbe9e39d7278afc678ef1/sheets/ParisOlympics2024"
+    }
+  ],
+  "image": {
+    "name": "Paris Olympics 2024",
+    "id": "dcfdf997-e00d-4b0a-9547-9777ffa6a8ee",
+    "size": [
+      2000,
+      1600
+    ],
+    "path": "evidence/cloud-replica-b5a9503fbdc7/default.png",
+    "sha256": "f8694890c571fc05f2478f420bc27e557e784540ff5bbe9e9049f45b60b77049",
+    "bytes": 209675,
+    "thumbnail_colors": 301,
+    "near_blank": false
+  },
+  "requested_view": "Paris Olympics 2024",
+  "additional_images": {},
+  "missing_requested_data_views": [],
+  "result": "default_image_and_csv_captured",
+  "updated_at": "2026-12-01T19:26:09.853234+00:00"
+}

@@ -1,0 +1,74 @@
+{
+  "key": "2024-W35",
+  "sha256": "5e23c8618da46ba7fea2d649de8fbd4fe1d910292d575ac4285ad96ad73a9b07",
+  "author_sha256": "f567623837af3354976bf4664ccca7a8a27ee48d9b582402df83428165b1b380",
+  "author_view": "WOW2024 W35",
+  "replica_view": "WOW2024 W35",
+  "data_views": [
+    {
+      "name": "dashboard-summary",
+      "author": "WOW2024 W35",
+      "replica": "WOW2024 W35"
+    }
+  ],
+  "year": 2024,
+  "week": 35,
+  "artifacts": {
+    "analysis.md": {
+      "sha256": "e4e1c318c61ea2b2b04026bca97630230830ea74bbe155a115a595f2e39d1d31",
+      "bytes": 3749
+    },
+    "build_replication.py": {
+      "sha256": "55a6f721a48d5fed42c039cb3f733515f97b09cc55f2506d1a6680ab5e4420aa",
+      "bytes": 4446
+    },
+    "case.yaml": {
+      "sha256": "8eb170083a40d49769064f8c0a19c50c3ee1dea2177f8b1a0ba391605c4811ea",
+      "bytes": 4869
+    },
+    "evidence/comparison-spec.json": {
+      "sha256": "91311621b2567cdee1e2e7db4ca5ac59cce3b2a0d23e3c7f3480deaac1fb0489",
+      "bytes": 434
+    },
+    "evidence/stable-14e0a21b4e3e.json": {
+      "sha256": "a9e501429587393eefe958b7c2f23db3489de156de021ef3f914ea0cfdeb5600",
+      "bytes": 6315
+    },
+    "evidence/stable-c79526ac3600.json": {
+      "sha256": "312c2a05fee1baf5aee6642a89a5a108ed18ae11df3bb58c2b6207ce0fc958dd",
+      "bytes": 1048
+    },
+    "inputs/TEMP_19m9di80b8plck13ldfop0710x91.hyper": {
+      "sha256": "35d71fda4c964d7c6c28cedf66cc62d1a14393667b41719eb4083023de60ae5c",
+      "bytes": 262144
+    },
+    "inputs/source-lock.json": {
+      "sha256": "332f76caddd50db6fa24dfc3a6ee6de51b0344d1e9c7f3c48833e3969da508fc",
+      "bytes": 1112
+    },
+    "inputs/year-subcategory-display.hyper": {
+      "sha256": "e16c620dbf183c0d794dfee40f8877380a872d10de1f3326583e51bec868701f",
+      "bytes": 65536
+    },
+    "outputs/replicated-workbook.twbx": {
+      "sha256": "5e23c8618da46ba7fea2d649de8fbd4fe1d910292d575ac4285ad96ad73a9b07",
+      "bytes": 7053
+    },
+    "verify_replication.py": {
+      "sha256": "e5e9a66187cc821fac4284582ff40fa38d274b0ed2020bab1ede860e22834b3b",
+      "bytes": 7542
+    },
+    "evidence/stable-revision-5e23c8618da4.json": {
+      "sha256": "2f6b2907b1ad4ca965a076a2a13bf0c4bdae7b59965d231b38fce575e2dd92e9",
+      "bytes": 5727
+    }
+  },
+  "comparison_spec": "evidence/comparison-spec.json",
+  "remaining_work": [
+    "实测条形选择、清除后保留、恢复默认、四年切换及切换后的条形起点。"
+  ],
+  "supersedes_sha256": "14e0a21b4e3e8882b0c0d37620450021e7327a1aea0078ffa2ebb8cc0b602638",
+  "revision_directory": "2024-W35-r2",
+  "default_view_review": "evidence/api-review-5e23c8618da4.json",
+  "desktop_open": "evidence/desktop-open-5e23c8618da4.json"
+}

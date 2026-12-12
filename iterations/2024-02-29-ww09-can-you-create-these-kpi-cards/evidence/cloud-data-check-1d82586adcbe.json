@@ -1,0 +1,244 @@
+{
+  "key": "2024-W09",
+  "sha256": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+  "author_sha256": "531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7",
+  "image_sha256": [
+    "1d105e0b3a02a0ecf070470e8edfad49de9ed5657760cbd7eca14edd1730468f",
+    "81826eaea193e1303dee633d62d784e2223a42a53e639915473fbae03a63cd28"
+  ],
+  "result": "acceptable_delta",
+  "summary": "两张 1200×600 原图均显示 P12、三张完整卡片、紫色下箭头及相同的本期、上期和变化率。复刻标题更粗且下移，页脚略低，卡片与标题的层次仍清晰。",
+  "data": {
+    "summary": "锁定 Hyper 的 12 期 × 3 指标与双方 CSV 的 36 个基础键全等。默认期 9 个 KPI 键及三张卡片的显示舍入一致。作者期间表额外导出 108 行表计算，作者默认仪表板的 3 行重复同一个期间键。",
+    "files": [
+      "evidence/cloud-data-check-1d82586adcbe.json"
+    ]
+  },
+  "remaining": [
+    "实测 P12 切换到 P10、P1 后恢复，核对 P1 无上期",
+    "悬停三张卡片并核对提示中的两期和三个指标"
+  ],
+  "cloud_only_acceptance": [
+    "cloud-pair"
+  ],
+  "desktop": "evidence/desktop-open-1d82586adcbe.json",
+  "pair": "evidence/api-comparison-1d82586adcbe/pair.json",
+  "locked_inputs": [
+    {
+      "archive_path": "Data/Datasources/FY Orders (FY Orders).hyper",
+      "file": "inputs/FY Orders (FY Orders).hyper",
+      "bytes": 65536,
+      "sha256": "fb9f31bb1d5ff70833accf4d83e6d7db5bed9a32e0a09e58013b4aacc128e951"
+    }
+  ],
+  "captures": {
+    "author": {
+      "workbook_id": "efef037f-d757-43fa-a248-f186082edc0a",
+      "image": {
+        "name": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+        "id": "3b4ef9d8-72d7-44ec-844c-b85d6ad580aa",
+        "size": [
+          1200,
+          600
+        ],
+        "path": "evidence/cloud-author-531b5dd38b07/default.png",
+        "sha256": "1d105e0b3a02a0ecf070470e8edfad49de9ed5657760cbd7eca14edd1730468f",
+        "bytes": 82054,
+        "thumbnail_colors": 237,
+        "near_blank": false
+      },
+      "tables": {
+        "sheet-1": {
+          "name": "Data",
+          "id": "cca6305c-4d2b-4fc6-b1a8-87f95ce8f771",
+          "columns": [
+            "Period",
+            "度量名称",
+            "度量值",
+            "Diff Profit Indicator -ve",
+            "Diff Qty Indicator -ve",
+            "Diff Sales Indicator -ve",
+            "Previous Period"
+          ],
+          "rows": 144,
+          "bytes": 11143,
+          "sha256": "4beab9df96c2b5a5426b37cf6097550347cba24daea93d17a2125c1d59962b4c",
+          "path": "evidence/cloud-author-531b5dd38b07/sheet-1.csv"
+        },
+        "dashboard-summary": {
+          "name": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+          "id": "3b4ef9d8-72d7-44ec-844c-b85d6ad580aa",
+          "columns": [
+            "Period",
+            "Curr Profit",
+            "Curr Qty",
+            "Curr Sales",
+            "Diff Profit %",
+            "Diff Profit Indicator +ve",
+            "Diff Profit Indicator -ve",
+            "Diff Qty %",
+            "Diff Qty Indicator +ve",
+            "Diff Qty Indicator -ve",
+            "Diff Sales %",
+            "Diff Sales Indicator +ve",
+            "Diff Sales Indicator -ve",
+            "MIN(0)",
+            "MIN(0)",
+            "MIN(0)",
+            "Prev Profit",
+            "Prev Qty",
+            "Prev Sales",
+            "Previous Period"
+          ],
+          "rows": 3,
+          "bytes": 705,
+          "sha256": "156dce798c7053ad8fdc40e0e7959abee1ed8647afb886d242348b96a3bf0108",
+          "path": "evidence/cloud-author-531b5dd38b07/dashboard-summary.csv"
+        },
+        "period-totals": {
+          "name": "Data",
+          "id": "cca6305c-4d2b-4fc6-b1a8-87f95ce8f771",
+          "columns": [
+            "Period",
+            "度量名称",
+            "度量值",
+            "Diff Profit Indicator -ve",
+            "Diff Qty Indicator -ve",
+            "Diff Sales Indicator -ve",
+            "Previous Period"
+          ],
+          "rows": 144,
+          "bytes": 11143,
+          "sha256": "4beab9df96c2b5a5426b37cf6097550347cba24daea93d17a2125c1d59962b4c",
+          "path": "evidence/cloud-author-531b5dd38b07/sheet-1.csv"
+        },
+        "selected-kpis": {
+          "name": "Data - Filtered",
+          "id": "765917f4-f586-43ac-9fbd-47ea90181f33",
+          "columns": [
+            "Period",
+            "度量名称",
+            "度量值",
+            "Diff Profit Indicator -ve",
+            "Diff Qty Indicator -ve",
+            "Diff Sales Indicator -ve",
+            "Previous Period"
+          ],
+          "rows": 12,
+          "bytes": 1051,
+          "sha256": "e6e3b4e375a98eecc61a74bf696e410c59b72c81b33697bfada033acccbae915",
+          "path": "evidence/cloud-author-531b5dd38b07/selected-kpis.csv"
+        }
+      }
+    },
+    "replica": {
+      "workbook_id": "e33a657d-567d-4ddf-ac1d-16484bac000c",
+      "image": {
+        "name": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+        "id": "842fc6f9-aeb3-49a4-ac90-24b44359eb81",
+        "size": [
+          1200,
+          600
+        ],
+        "path": "evidence/cloud-replica-1d82586adcbe/default.png",
+        "sha256": "81826eaea193e1303dee633d62d784e2223a42a53e639915473fbae03a63cd28",
+        "bytes": 81343,
+        "thumbnail_colors": 251,
+        "near_blank": false
+      },
+      "tables": {
+        "dashboard-summary": {
+          "name": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+          "id": "842fc6f9-aeb3-49a4-ac90-24b44359eb81",
+          "columns": [
+            "Curr Profit",
+            "Curr Quantity",
+            "Curr Sales",
+            "Diff Profit %",
+            "Diff Quantity %",
+            "Diff Sales %",
+            "Prev Profit",
+            "Prev Quantity",
+            "Prev Sales",
+            "Previous Period",
+            "Profit Comparison",
+            "Profit Down",
+            "Profit Up",
+            "Selected Period"
+          ],
+          "rows": 1,
+          "bytes": 295,
+          "sha256": "7259d1d0ba8f57f75207f9613d89f6404d39b08a0a679331811beb29335c59b8",
+          "path": "evidence/cloud-replica-1d82586adcbe/dashboard-summary.csv"
+        },
+        "period-totals": {
+          "name": "Data",
+          "id": "12b423ef-465a-46e7-9aba-505f4f67e4f4",
+          "columns": [
+            "Period",
+            "度量名称",
+            "度量值"
+          ],
+          "rows": 36,
+          "bytes": 1114,
+          "sha256": "4e5a2b570a5a3640096228254d7e0e87c3ed85d55a932293535c832fa256aa80",
+          "path": "evidence/cloud-replica-1d82586adcbe/period-totals.csv"
+        },
+        "selected-kpis": {
+          "name": "Data - Filtered",
+          "id": "f6abe174-7fd1-4c94-8f5d-8ab62089128c",
+          "columns": [
+            "度量名称",
+            "度量值",
+            "Previous Period",
+            "Selected Period"
+          ],
+          "rows": 9,
+          "bytes": 515,
+          "sha256": "30754fda1a068e4e1bf613b30f2b0ab4b1cc4fe2a9f51e6dbdb73aa3d53343d6",
+          "path": "evidence/cloud-replica-1d82586adcbe/selected-kpis.csv"
+        }
+      }
+    }
+  },
+  "reconciliation": {
+    "coverage": {
+      "author": {
+        "period_export_rows": 144,
+        "period_metric_keys": 36,
+        "selected_export_rows": 12,
+        "selected_kpi_keys": 9,
+        "dashboard_rows": 3,
+        "dashboard_business_keys": 1
+      },
+      "replica": {
+        "period_export_rows": 36,
+        "period_metric_keys": 36,
+        "selected_export_rows": 9,
+        "selected_kpi_keys": 9,
+        "dashboard_rows": 1,
+        "dashboard_business_keys": 1
+      }
+    },
+    "period": "P12 Y2022/23",
+    "previous_period": "P11 Y2022/23",
+    "default_kpis_unrounded": {
+      "Curr Sales": "85175.0328",
+      "Prev Sales": "118454.505",
+      "Diff Sales %": "-0.2809472902697959862311695110",
+      "Curr Profit": "8655.8269",
+      "Prev Profit": "9692.1037",
+      "Diff Profit %": "-0.1069196979392616279992959630",
+      "Curr Quantity": "1820",
+      "Prev Quantity": "1842",
+      "Diff Quantity %": "-0.0119435396308360477741585233"
+    },
+    "rounding": "精确金额及数量；变化率明细按 9 位小数，默认图金额按整数、变化率百分数按 1 位小数。",
+    "visual_values": [
+      "85,175 / 118,455 / -28.1%",
+      "8,656 / 9,692 / -10.7%",
+      "1,820 / 1,842 / -1.2%"
+    ],
+    "export_grain_impact": "仅基础指标参与全期对账。作者辅助表计算行含在默认参数下重复的计算，不视为各期独立的 KPI 实测。"
+  }
+}

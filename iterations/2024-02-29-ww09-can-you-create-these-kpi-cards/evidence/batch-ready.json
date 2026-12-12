@@ -1,0 +1,71 @@
+{
+  "key": "2024-W09",
+  "sha256": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+  "author_sha256": "531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7",
+  "author_view": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+  "replica_view": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+  "data_views": [
+    {
+      "name": "dashboard-summary",
+      "author": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+      "replica": "2024_02_28_WW09_KPI_Cards_Table_Calcs"
+    },
+    {
+      "name": "period-totals",
+      "author": "Data",
+      "replica": "Data"
+    },
+    {
+      "name": "selected-kpis",
+      "author": "Data - Filtered",
+      "replica": "Data - Filtered"
+    }
+  ],
+  "year": 2024,
+  "week": 9,
+  "artifacts": {
+    "analysis.md": {
+      "sha256": "517498db6547ea129cd0eae6e35311cee174da84158b632729197d7a5b1caa71",
+      "bytes": 3417
+    },
+    "build_replication.py": {
+      "sha256": "37cb63516d18856fa5b217c4041d2f4044511084fd200e3f56e3bdc036cebda0",
+      "bytes": 8056
+    },
+    "case.yaml": {
+      "sha256": "3fabdc020097e262e89ed17c6aacb375548d0bdfc6cc3f93ab4be659c4acc190",
+      "bytes": 3959
+    },
+    "evidence/comparison-spec.json": {
+      "sha256": "a062366c4dd42f8a0d87210056177f0bdacb81763421eeb2b8d97acfde9dc6ac",
+      "bytes": 753
+    },
+    "evidence/stable-1d82586adcbe.json": {
+      "sha256": "af013072c7b23efe7f4faa6673c42497bec6d56ebdb09f578fc5610e8eae8058",
+      "bytes": 13113
+    },
+    "inputs/FY Orders (FY Orders).hyper": {
+      "sha256": "fb9f31bb1d5ff70833accf4d83e6d7db5bed9a32e0a09e58013b4aacc128e951",
+      "bytes": 65536
+    },
+    "inputs/source-lock.json": {
+      "sha256": "8f958728d38b89a650abf7ef1a537f621e04d9bc8ce81aa5819db20f0c7d8130",
+      "bytes": 707
+    },
+    "outputs/replicated-workbook.twbx": {
+      "sha256": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+      "bytes": 9063
+    },
+    "verify_replication.py": {
+      "sha256": "d846e37f7aba3e743c064f769968cc63350f108f9863782497080d9ce05fdda3",
+      "bytes": 8825
+    }
+  },
+  "comparison_spec": "evidence/comparison-spec.json",
+  "remaining_work": [
+    "实测 P12 切换到 P10、P1 后恢复，核对 P1 无上期",
+    "悬停三张卡片并核对提示中的两期和三个指标"
+  ],
+  "default_view_review": "evidence/api-review-1d82586adcbe.json",
+  "desktop_open": "evidence/desktop-open-1d82586adcbe.json"
+}

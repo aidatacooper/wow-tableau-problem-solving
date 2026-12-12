@@ -1,0 +1,103 @@
+schema_version: 1.1.0
+case_id: wow-2024-ww11-can-you-filter-a-small-multiples-chart
+iteration_id: 2024-03-14-ww11-can-you-filter-a-small-multiples-chart
+post: posts/2024-03-14-Can_you_filter_a_small_multiples_chart.html
+legacy_case_ids: {}
+article_date: '2024-03-14'
+challenge_year: 2024
+challenge_week: 11
+challenge_date: '2024-03-12'
+date_evidence:
+  article_date: Declared article publication date in iteration_id
+  challenge: Explicit challenge_year; week declared in iteration_id
+  challenge_date: Workout Wednesday 官方文章 16091，https://www.workout-wednesday.com/2024w11tab/
+source:
+  challenge:
+    url: https://www.workout-wednesday.com/2024w11tab/
+  article:
+    url: https://donnacoles.home.blog/2024/03/14/can-you-filter-a-small-multiples-chart/
+    path: posts/2024-03-14-Can_you_filter_a_small_multiples_chart.html
+    sha256: 6ea57c47d83c21fc47202785bc63a48bd799675a63508c8aeace08b8312fc4b7
+  workbook:
+    url: https://public.tableau.com/views/2024_03_13_WW11_Filter_Small_Multiples/2024_03_13_WW11_Sales_By_State_Trellis_Advanced
+    filename: 2024_03_13_WW11_Filter_Small_Multiples.twbx
+    sha256: 5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959
+    view: 2024_03_13_WW11_Sales_By_State_Trellis_Advanced
+verification_status: pending
+artifacts:
+  primary_workbook: outputs/replicated-workbook.twbx
+  cloud_author: outputs/cloud-author.png
+  cloud_replica: outputs/cloud-replica.png
+artifact_aliases: {}
+historical_artifacts: []
+evidence:
+- inputs/source-lock.json
+- evidence/run-2026-12-02-pypi-0.28.0.json
+- evidence/comparison-spec.json
+- evidence/cloud-author-5febbb65e6a6/receipt.json
+- evidence/cloud-replica-ba40593dceaa/receipt.json
+- evidence/api-comparison-ba40593dceaa/pair.json
+- evidence/api-review-ba40593dceaa.json
+- evidence/desktop-open-ba40593dceaa.json
+notes:
+- 固定稳定版 0.28.0 构建。作者 Advanced 默认视图与 Beginner 导出各有独立对账口径。
+cwtwb:
+  tested_version: 0.28.0
+  runs:
+  - version: 0.28.0
+    result: pass
+    evidence: evidence/run-2026-12-02-pypi-0.28.0.json
+analysis_status: completed
+functional_status: partial
+visual_status: acceptable_delta
+cwtwb_result: pass
+inputs:
+  source_lock: inputs/source-lock.json
+  data_files:
+  - inputs/TEMP_17tuy841at6g7t1b1jj7w0c0k14p.hyper
+acceptance:
+- id: quarter-values
+  description: 独立重算并逐行核对 49 州×16 季度的调整销售额。
+  mode: automated
+- id: missing-quarters
+  description: 186 个无订单州季度显示为 0，观测记录参与阈值计算。
+  mode: automated
+- id: urgency-order
+  description: 核对最近观测季度及越线次数，三种范围按预期顺排。
+  mode: automated
+- id: thresholds-band
+  description: 核对逐州阈值、严格越线标识及 Urgent 参考带日期。
+  mode: automated
+- id: native-structure
+  description: 核对 1000×1000 单图表仪表板、三列网格、连续日期轴、两种标记、每面板参考线与带。
+  mode: automated
+- id: shipped-default
+  description: 保存的控件值为 Urgent，对应 9 个州及 144 个州季度。
+  mode: automated
+- id: desktop-open
+  description: 打开最终 SHA 对应的 TWBX，确认 Desktop LOADED。
+  mode: manual
+  evidence: evidence/run-2026-12-02-pypi-0.28.0.json
+- id: default-render
+  description: 核对 Cloud 默认三列三行、颜色、阈值线及参考带和可导出的州季度数据。
+  mode: manual
+  evidence: evidence/api-review-ba40593dceaa.json
+  status: passed
+- id: scope-switch-reset
+  description: Urgent 9 州切换 All 49 州，再切换 Non-Urgent 40 州，最后回到 Urgent 恢复原顺序。
+  mode: manual
+  evidence: evidence/run-2026-12-02-pypi-0.28.0.json
+- id: hover-and-zero-display
+  description: 悬停红点和零点核对州、季度、销售和阈值，检查缺季连接与带的显示。
+  mode: manual
+  evidence: evidence/run-2026-12-02-pypi-0.28.0.json
+- id: desktop-file-open
+  mode: manual
+  description: 在 Tableau Desktop 打开冻结 TWBX，并取得同一进程的加载完成日志。
+  status: passed
+  evidence: evidence/desktop-open-ba40593dceaa.json
+remaining_work:
+- 实测 Urgent、All、Non-Urgent 切换及复位，检查红点和零点悬停。
+workarounds: []
+capability_gaps: []
+related_cwtwb_issues: []

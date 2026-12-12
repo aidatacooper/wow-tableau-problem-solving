@@ -1,0 +1,26 @@
+{
+  "key": "2024-W09",
+  "year": 2024,
+  "week": 9,
+  "author_sha256": "531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7",
+  "author_view": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+  "sha256": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+  "replica_view": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+  "data_views": [
+    {
+      "name": "dashboard-summary",
+      "author": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+      "replica": "2024_02_28_WW09_KPI_Cards_Table_Calcs"
+    },
+    {
+      "name": "period-totals",
+      "author": "Data",
+      "replica": "Data"
+    },
+    {
+      "name": "selected-kpis",
+      "author": "Data - Filtered",
+      "replica": "Data - Filtered"
+    }
+  ]
+}

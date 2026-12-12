@@ -1,0 +1,77 @@
+{
+  "week": 32,
+  "replica_sha256": "c6ecfab5f15db48e98d0918906d74931860839941296597bdbd5a8cbd3cb8d6b",
+  "author_sha256": "bbb52a30566df12f52a8b775f7d30fadd5b44c70d2bd8784335e243b479cb75a",
+  "source_receipts": [
+    "evidence/cloud-author-bbb52a30566d/receipt.json",
+    "evidence/cloud-replica-c6ecfab5f15d/receipt.json"
+  ],
+  "png_dimensions": [
+    [
+      2400,
+      4000
+    ],
+    [
+      2400,
+      4000
+    ]
+  ],
+  "all_pixels_identical": false,
+  "data": [
+    {
+      "export_key": "dashboard-summary",
+      "author_view": "2024_08_07_WW32_Olympic_Medal_Ages",
+      "replica_view": "Olympic Medallist Ages",
+      "author_rows": 5906,
+      "replica_rows": 5906,
+      "shared_columns": [
+        "Event",
+        "Medal",
+        "Name",
+        "Sport"
+      ],
+      "shared_column_rows_equal_with_multiplicity": true,
+      "matching_rows_on_shared_columns": 5906,
+      "sample_author": {
+        "Event": "1,500 metres Walk",
+        "Medal": "Bronze",
+        "Name": "Konstantinos Spetsiotis",
+        "Sport": "Athletics"
+      },
+      "sample_replica": {
+        "Event": "Discus Throw",
+        "Medal": "Gold",
+        "Name": "Robert \"Bob\" Garrett",
+        "Sport": "Athletics"
+      }
+    },
+    {
+      "export_key": "sport-age-statistics",
+      "author_view": "Data",
+      "replica_view": "Data",
+      "author_rows": 210,
+      "replica_rows": 210,
+      "shared_columns": [
+        "Row",
+        "Sport",
+        "度量值",
+        "度量名称"
+      ],
+      "shared_column_rows_equal_with_multiplicity": true,
+      "matching_rows_on_shared_columns": 210,
+      "sample_author": {
+        "Sport": "Archery",
+        "度量名称": "Avg Age Per Sport",
+        "度量值": "30",
+        "Row": "0"
+      },
+      "sample_replica": {
+        "Row": "0",
+        "Sport": "Archery",
+        "度量名称": "Avg Age Per Sport",
+        "度量值": "30"
+      }
+    }
+  ],
+  "browser_actions_tested": false
+}

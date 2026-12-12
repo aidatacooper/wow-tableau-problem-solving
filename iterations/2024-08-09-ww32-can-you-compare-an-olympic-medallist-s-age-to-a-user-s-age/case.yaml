@@ -1,0 +1,104 @@
+schema_version: 1.1.0
+case_id: wow-2024-ww32-can-you-compare-an-olympic-medallist-s-age-to-a-user-s-age
+iteration_id: 2024-08-09-ww32-can-you-compare-an-olympic-medallist-s-age-to-a-user-s-age
+post: posts/2024-08-09-Can_you_compare_an_Olympic_medallist’s_age_to_a_user’s_age.html
+legacy_case_ids: {}
+article_date: '2024-08-09'
+challenge_year: 2024
+challenge_week: 32
+challenge_date: '2024-08-06'
+date_evidence:
+  article_date: Declared article publication date in iteration_id
+  challenge: Explicit challenge_year; week declared in iteration_id
+  challenge_date: Workout Wednesday 官方文章 17404，https://www.workout-wednesday.com/2024w32tab/
+source:
+  challenge:
+    url: https://www.workout-wednesday.com/2024w32tab/
+  article:
+    url: https://donnacoles.home.blog/2024/08/09/can-you-compare-an-olympic-medallists-age-to-a-users-age/
+    path: posts/2024-08-09-Can_you_compare_an_Olympic_medallist’s_age_to_a_user’s_age.html
+    sha256: b17777c755d23d56743318a366abaf732bcb9820472230b6e9cdd254596044a7
+  workbook:
+    url: https://public.tableau.com/views/2024_08_07_WW32_Olympic_Medal_Ages/2024_08_07_WW32_Olympic_Medal_Ages
+    filename: 2024_08_07_WW32_Olympic_Medal_Ages.twbx
+    sha256: bbb52a30566df12f52a8b775f7d30fadd5b44c70d2bd8784335e243b479cb75a
+    view: 2024_08_07_WW32_Olympic_Medal_Ages
+verification_status: pending
+artifacts:
+  primary_workbook: outputs/replicated-workbook.twbx
+  cloud_author: outputs/cloud-author.png
+  cloud_replica: outputs/cloud-replica.png
+artifact_aliases: {}
+historical_artifacts: []
+evidence:
+- inputs/source-lock.json
+- evidence/stable-c6ecfab5f15d.json
+- evidence/comparison-spec.json
+- evidence/pending-acceptance.md
+- evidence/cloud-author-bbb52a30566d/receipt.json
+- evidence/cloud-replica-c6ecfab5f15d/receipt.json
+- evidence/api-comparison-c6ecfab5f15d/pair.json
+- evidence/api-review-c6ecfab5f15d.json
+- evidence/desktop-open-c6ecfab5f15d.json
+notes:
+- 历史 0.26.0 条目为准备脚本生成的占位记录。已执行的稳定版回执另行追加。
+- 使用锁定输入的 Sport 字母排序生成每五项一组的固定行号。
+cwtwb:
+  tested_version: 0.28.0
+  runs:
+  - version: 0.26.0
+    result: blocked
+    evidence: verify_replication.py
+  - version: 0.28.0
+    result: pass
+    evidence: evidence/stable-c6ecfab5f15d.json
+    artifact_sha256: c6ecfab5f15db48e98d0918906d74931860839941296597bdbd5a8cbd3cb8d6b
+    sdk_release_sha: 421c2eb1ed5a8819d7dc4a041f56df14537ce5bd
+analysis_status: completed
+functional_status: partial
+visual_status: acceptable_delta
+cwtwb_result: pass
+inputs:
+  source_lock: inputs/source-lock.json
+  data_files:
+  - inputs/federated_057fa551arnodm1b1u10o0.hyper
+acceptance:
+- id: locked-medal-math
+  description: 由锁定 Hyper 独立复算 35 项运动、210 个统计单元格及 42 岁起的 542 名运动员。
+  status: passed
+  mode: automated
+- id: native-workbook-contract
+  description: 检查原生图表、七行筛选、顶部年龄输入、参考线、工具提示和 TWB XSD。
+  status: passed
+  mode: automated
+- id: desktop-open
+  description: Tableau Desktop 打开冻结包并取得 LOADED 日志。
+  status: pending
+  mode: manual
+  evidence: evidence/pending-acceptance.md
+- id: cloud-default
+  description: 核对默认项目顺序、542 人及年龄 42 的灰区，比较两端可导出数据。
+  status: passed
+  mode: manual
+  evidence: evidence/api-review-c6ecfab5f15d.json
+- id: age-control-and-reset
+  description: 依次输入 41、43、73、42，人数为 623、461、0、542，灰区同步。
+  status: pending
+  mode: manual
+  evidence: evidence/pending-acceptance.md
+- id: medallist-tooltip
+  description: 悬停金、银、铜标记，显示对应运动员和赛事信息。
+  status: pending
+  mode: manual
+  evidence: evidence/pending-acceptance.md
+- id: desktop-file-open
+  mode: manual
+  description: 在 Tableau Desktop 打开冻结 TWBX，并取得同一进程的加载完成日志。
+  status: passed
+  evidence: evidence/desktop-open-c6ecfab5f15d.json
+remaining_work:
+- 实测年龄 41、43、73、42 的人数与灰区同步。
+- 悬停金、银、铜标记，核对运动员、年龄、年份和赛事。
+workarounds: []
+capability_gaps: []
+related_cwtwb_issues: []

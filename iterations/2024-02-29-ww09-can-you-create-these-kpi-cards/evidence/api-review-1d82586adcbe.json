@@ -1,0 +1,31 @@
+{
+  "key": "2024-W09",
+  "year": 2024,
+  "week": 9,
+  "replica_sha256": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+  "author_sha256": "531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7",
+  "scope": "Tableau Cloud API 默认画面与可取得的数据",
+  "reviewed_at": "2026-12-01T23:31:53.423474+00:00",
+  "summary": "两张 1200×600 原图均显示 P12、三张完整卡片、紫色下箭头及相同的本期、上期和变化率。复刻标题更粗且下移，页脚略低，卡片与标题的层次仍清晰。",
+  "default_visual_result": "acceptable_delta",
+  "source_receipts": [
+    "evidence/cloud-author-531b5dd38b07/receipt.json",
+    "evidence/cloud-replica-1d82586adcbe/receipt.json"
+  ],
+  "image_sha256": [
+    "1d105e0b3a02a0ecf070470e8edfad49de9ed5657760cbd7eca14edd1730468f",
+    "81826eaea193e1303dee633d62d784e2223a42a53e639915473fbae03a63cd28"
+  ],
+  "pair": "evidence/api-comparison-1d82586adcbe/pair.json",
+  "data": {
+    "summary": "锁定 Hyper 的 12 期 × 3 指标与双方 CSV 的 36 个基础键全等。默认期 9 个 KPI 键及三张卡片的显示舍入一致。作者期间表额外导出 108 行表计算，作者默认仪表板的 3 行重复同一个期间键。",
+    "files": [
+      "evidence/cloud-data-check-1d82586adcbe.json"
+    ],
+    "file_sha256": {
+      "evidence/cloud-data-check-1d82586adcbe.json": "300f3c46abc04e3a23c764c7c1b11ce37460bdc5d9edf501bba56104456ec821"
+    }
+  },
+  "browser_actions_tested": false,
+  "source_note_sha256": "23e8905f3a089cc1fdd10da490c14caaa3def1c21cad2e2c91bf8433abca5b9c"
+}

@@ -1,0 +1,55 @@
+{
+  "role": "replica",
+  "year": 2024,
+  "week": 35,
+  "key": "2024-W35",
+  "sha256": "14e0a21b4e3e8882b0c0d37620450021e7327a1aea0078ffa2ebb8cc0b602638",
+  "captured_at": "2026-12-01T23:32:22.563889+00:00",
+  "browser_interaction_executed": false,
+  "tables": {
+    "dashboard-summary": {
+      "name": "WOW2024 W35",
+      "id": "6da0fb23-8a76-4f68-8a0f-5f89a7174284",
+      "columns": [
+        "Highlight",
+        "Row Label",
+        "Row Section",
+        "Sub-Category",
+        "Sales"
+      ],
+      "rows": 18,
+      "bytes": 883,
+      "sha256": "06ebab94a63807d60c6fb2aad18a80a1b72775ac39eaa053a2f52f25edb300ad",
+      "path": "evidence/cloud-replica-14e0a21b4e3e/dashboard-summary.csv"
+    }
+  },
+  "workbook_id": "96aa2187-97b7-4b02-b542-4e4057696d21",
+  "workbook_name": "wow-batch-20261201-2024-W35-replica-14e0a21b4e3e8882b0c0d37620450021e7327a1aea0078ffa2ebb8cc0b602638",
+  "workbook_url": "https://10ax.online.tableau.com/#/site/cooperwh/workbooks/3302872",
+  "project": "default",
+  "views": [
+    {
+      "name": "WOW2024 W35",
+      "id": "6da0fb23-8a76-4f68-8a0f-5f89a7174284",
+      "content_url": "wow-batch-20261201-2024-W35-replica-14e0a21b4e3e8882b0c0d37620450021e7327a1aea0078ffa2ebb8cc0b602638/sheets/WOW2024W35"
+    }
+  ],
+  "image": {
+    "name": "WOW2024 W35",
+    "id": "6da0fb23-8a76-4f68-8a0f-5f89a7174284",
+    "size": [
+      1800,
+      1400
+    ],
+    "path": "evidence/cloud-replica-14e0a21b4e3e/default.png",
+    "sha256": "83d3720c0e63fe1cff0b90a8d38b2dd72585c39e4b32a8d531149e3203b42f11",
+    "bytes": 150749,
+    "thumbnail_colors": 277,
+    "near_blank": false
+  },
+  "requested_view": "WOW2024 W35",
+  "additional_images": {},
+  "missing_requested_data_views": [],
+  "result": "default_image_and_csv_captured",
+  "updated_at": "2026-12-01T23:32:27.214556+00:00"
+}

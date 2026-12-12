@@ -1,0 +1,131 @@
+{
+  "role": "author",
+  "year": 2024,
+  "week": 9,
+  "key": "2024-W09",
+  "sha256": "531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7",
+  "captured_at": "2026-12-01T17:41:58.442416+00:00",
+  "browser_interaction_executed": false,
+  "tables": {
+    "sheet-1": {
+      "name": "Data",
+      "id": "cca6305c-4d2b-4fc6-b1a8-87f95ce8f771",
+      "columns": [
+        "Period",
+        "度量名称",
+        "度量值",
+        "Diff Profit Indicator -ve",
+        "Diff Qty Indicator -ve",
+        "Diff Sales Indicator -ve",
+        "Previous Period"
+      ],
+      "rows": 144,
+      "bytes": 11143,
+      "sha256": "4beab9df96c2b5a5426b37cf6097550347cba24daea93d17a2125c1d59962b4c",
+      "path": "evidence/cloud-author-531b5dd38b07/sheet-1.csv"
+    },
+    "dashboard-summary": {
+      "name": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+      "id": "3b4ef9d8-72d7-44ec-844c-b85d6ad580aa",
+      "columns": [
+        "Period",
+        "Curr Profit",
+        "Curr Qty",
+        "Curr Sales",
+        "Diff Profit %",
+        "Diff Profit Indicator +ve",
+        "Diff Profit Indicator -ve",
+        "Diff Qty %",
+        "Diff Qty Indicator +ve",
+        "Diff Qty Indicator -ve",
+        "Diff Sales %",
+        "Diff Sales Indicator +ve",
+        "Diff Sales Indicator -ve",
+        "MIN(0)",
+        "MIN(0)",
+        "MIN(0)",
+        "Prev Profit",
+        "Prev Qty",
+        "Prev Sales",
+        "Previous Period"
+      ],
+      "rows": 3,
+      "bytes": 705,
+      "sha256": "156dce798c7053ad8fdc40e0e7959abee1ed8647afb886d242348b96a3bf0108",
+      "path": "evidence/cloud-author-531b5dd38b07/dashboard-summary.csv"
+    },
+    "period-totals": {
+      "name": "Data",
+      "id": "cca6305c-4d2b-4fc6-b1a8-87f95ce8f771",
+      "columns": [
+        "Period",
+        "度量名称",
+        "度量值",
+        "Diff Profit Indicator -ve",
+        "Diff Qty Indicator -ve",
+        "Diff Sales Indicator -ve",
+        "Previous Period"
+      ],
+      "rows": 144,
+      "bytes": 11143,
+      "sha256": "4beab9df96c2b5a5426b37cf6097550347cba24daea93d17a2125c1d59962b4c",
+      "path": "evidence/cloud-author-531b5dd38b07/sheet-1.csv"
+    },
+    "selected-kpis": {
+      "name": "Data - Filtered",
+      "id": "765917f4-f586-43ac-9fbd-47ea90181f33",
+      "columns": [
+        "Period",
+        "度量名称",
+        "度量值",
+        "Diff Profit Indicator -ve",
+        "Diff Qty Indicator -ve",
+        "Diff Sales Indicator -ve",
+        "Previous Period"
+      ],
+      "rows": 12,
+      "bytes": 1051,
+      "sha256": "e6e3b4e375a98eecc61a74bf696e410c59b72c81b33697bfada033acccbae915",
+      "path": "evidence/cloud-author-531b5dd38b07/selected-kpis.csv"
+    }
+  },
+  "workbook_id": "efef037f-d757-43fa-a248-f186082edc0a",
+  "workbook_name": "wow-batch-20261201-2024-W09-author-531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7",
+  "workbook_url": "https://10ax.online.tableau.com/#/site/cooperwh/workbooks/3301294",
+  "project": "default",
+  "views": [
+    {
+      "name": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+      "id": "3b4ef9d8-72d7-44ec-844c-b85d6ad580aa",
+      "content_url": "wow-batch-20261201-2024-W09-author-531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7/sheets/2024_02_28_WW09_KPI_Cards_Table_Calcs"
+    },
+    {
+      "name": "Data",
+      "id": "cca6305c-4d2b-4fc6-b1a8-87f95ce8f771",
+      "content_url": "wow-batch-20261201-2024-W09-author-531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7/sheets/Data"
+    },
+    {
+      "name": "Data - Filtered",
+      "id": "765917f4-f586-43ac-9fbd-47ea90181f33",
+      "content_url": "wow-batch-20261201-2024-W09-author-531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7/sheets/Data-Filtered"
+    }
+  ],
+  "image": {
+    "name": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+    "id": "3b4ef9d8-72d7-44ec-844c-b85d6ad580aa",
+    "size": [
+      1200,
+      600
+    ],
+    "path": "evidence/cloud-author-531b5dd38b07/default.png",
+    "sha256": "1d105e0b3a02a0ecf070470e8edfad49de9ed5657760cbd7eca14edd1730468f",
+    "bytes": 82054,
+    "thumbnail_colors": 237,
+    "near_blank": false
+  },
+  "requested_view": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+  "missing_requested_data_views": [],
+  "result": "default_image_and_csv_captured",
+  "updated_at": "2026-12-01T18:32:09.554172+00:00",
+  "additional_images": {}
+}

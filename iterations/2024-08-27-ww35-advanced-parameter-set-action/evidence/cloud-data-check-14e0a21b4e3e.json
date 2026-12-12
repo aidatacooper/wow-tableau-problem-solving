@@ -1,0 +1,303 @@
+{
+  "key": "2024-W35",
+  "sha256": "14e0a21b4e3e8882b0c0d37620450021e7327a1aea0078ffa2ebb8cc0b602638",
+  "author_sha256": "f567623837af3354976bf4664ccca7a8a27ee48d9b582402df83428165b1b380",
+  "image_sha256": [
+    "e26c0920bfcf0942b2443b11c9af5612a05dbbfc7dd18d53823c90e22cdfc739",
+    "83d3720c0e63fe1cff0b90a8d38b2dd72585c39e4b32a8d531149e3203b42f11"
+  ],
+  "image_dimensions": [
+    [
+      1800,
+      1400
+    ],
+    [
+      1800,
+      1400
+    ]
+  ],
+  "desktop": "LOADED",
+  "cloud_missing": {
+    "author": [],
+    "replica": []
+  },
+  "files": [
+    "evidence/api-comparison-14e0a21b4e3e/pair.json",
+    "evidence/cloud-author-f567623837af/receipt.json",
+    "evidence/cloud-author-f567623837af/default.png",
+    "evidence/cloud-author-f567623837af/dashboard-summary.csv",
+    "evidence/cloud-replica-14e0a21b4e3e/receipt.json",
+    "evidence/cloud-replica-14e0a21b4e3e/default.png",
+    "evidence/cloud-replica-14e0a21b4e3e/dashboard-summary.csv",
+    "evidence/desktop-open-14e0a21b4e3e.json",
+    "inputs/TEMP_19m9di80b8plck13ldfop0710x91.hyper",
+    "inputs/year-subcategory-display.hyper"
+  ],
+  "raw_orders": 10194,
+  "distinct_year_subcategory": 68,
+  "derived_keys": 136,
+  "max_derived_absolute_delta": "9.0825E-11",
+  "year_counts": {
+    "2021": 17,
+    "2022": 17,
+    "2023": 17,
+    "2024": 17
+  },
+  "year_sales": {
+    "2021": "494040.2121000000015636",
+    "2022": "472993.0310000000068632",
+    "2023": "613933.5800000000066788",
+    "2024": "745567.53120000000983825"
+  },
+  "export_rows": {
+    "author": 38,
+    "replica": 18
+  },
+  "author_auxiliary": {
+    "unselected_subtotal": [
+      "715640.255200002",
+      "715640.255200002"
+    ]
+  },
+  "max_business_key_absolute_delta": {
+    "author": "3.0475E-12",
+    "replica": "3.0475E-12"
+  },
+  "rows": [
+    {
+      "section": 0,
+      "category": "Furnishings",
+      "source": "29927.2760000000006640",
+      "author": [
+        "29927.276",
+        "29927.276"
+      ],
+      "replica": [
+        "29927.276"
+      ],
+      "displayed_integer": "29927"
+    },
+    {
+      "section": 1,
+      "category": "Phones",
+      "source": "105668.3920000000030475",
+      "author": [
+        "105668.392",
+        "105668.392"
+      ],
+      "replica": [
+        "105668.392"
+      ],
+      "displayed_integer": "105668"
+    },
+    {
+      "section": 1,
+      "category": "Chairs",
+      "source": "98032.37700000000084",
+      "author": [
+        "98032.377",
+        "98032.377"
+      ],
+      "replica": [
+        "98032.377"
+      ],
+      "displayed_integer": "98032"
+    },
+    {
+      "section": 1,
+      "category": "Binders",
+      "source": "73651.2690000000028978",
+      "author": [
+        "73651.269000000",
+        "73651.269000000"
+      ],
+      "replica": [
+        "73651.269000000"
+      ],
+      "displayed_integer": "73651"
+    },
+    {
+      "section": 1,
+      "category": "Storage",
+      "source": "70273.810000000001532",
+      "author": [
+        "70273.81",
+        "70273.81"
+      ],
+      "replica": [
+        "70273.81"
+      ],
+      "displayed_integer": "70274"
+    },
+    {
+      "section": 1,
+      "category": "Copiers",
+      "source": "62916.66800000000016",
+      "author": [
+        "62916.668",
+        "62916.668"
+      ],
+      "replica": [
+        "62916.668"
+      ],
+      "displayed_integer": "62917"
+    },
+    {
+      "section": 1,
+      "category": "Tables",
+      "source": "60999.202499999999052",
+      "author": [
+        "60999.2025",
+        "60999.2025"
+      ],
+      "replica": [
+        "60999.2025"
+      ],
+      "displayed_integer": "60999"
+    },
+    {
+      "section": 1,
+      "category": "Accessories",
+      "source": "59946.2320000000011011",
+      "author": [
+        "59946.232",
+        "59946.232"
+      ],
+      "replica": [
+        "59946.232"
+      ],
+      "displayed_integer": "59946"
+    },
+    {
+      "section": 1,
+      "category": "Machines",
+      "source": "43887.875000000001013",
+      "author": [
+        "43887.875",
+        "43887.875"
+      ],
+      "replica": [
+        "43887.875"
+      ],
+      "displayed_integer": "43888"
+    },
+    {
+      "section": 1,
+      "category": "Appliances",
+      "source": "43111.15599999999945665",
+      "author": [
+        "43111.156",
+        "43111.156"
+      ],
+      "replica": [
+        "43111.156"
+      ],
+      "displayed_integer": "43111"
+    },
+    {
+      "section": 1,
+      "category": "Bookcases",
+      "source": "30354.07369999999966",
+      "author": [
+        "30354.0737",
+        "30354.0737"
+      ],
+      "replica": [
+        "30354.0737"
+      ],
+      "displayed_integer": "30354"
+    },
+    {
+      "section": 1,
+      "category": "Furnishings",
+      "source": "29927.2760000000006640",
+      "author": [
+        "29927.276",
+        "29927.276"
+      ],
+      "replica": [
+        "29927.276"
+      ],
+      "displayed_integer": "29927"
+    },
+    {
+      "section": 1,
+      "category": "Paper",
+      "source": "28173.5300000000001904",
+      "author": [
+        "28173.53",
+        "28173.53"
+      ],
+      "replica": [
+        "28173.53"
+      ],
+      "displayed_integer": "28174"
+    },
+    {
+      "section": 1,
+      "category": "Supplies",
+      "source": "16075.6600000000000874",
+      "author": [
+        "16075.66",
+        "16075.66"
+      ],
+      "replica": [
+        "16075.66"
+      ],
+      "displayed_integer": "16076"
+    },
+    {
+      "section": 1,
+      "category": "Art",
+      "source": "9022.6960000000000090",
+      "author": [
+        "9022.696000000",
+        "9022.696000000"
+      ],
+      "replica": [
+        "9022.696000000"
+      ],
+      "displayed_integer": "9023"
+    },
+    {
+      "section": 1,
+      "category": "Fasteners",
+      "source": "6161.7140000000000133",
+      "author": [
+        "6161.714",
+        "6161.714"
+      ],
+      "replica": [
+        "6161.714"
+      ],
+      "displayed_integer": "6162"
+    },
+    {
+      "section": 1,
+      "category": "Labels",
+      "source": "3987.0260000000000787",
+      "author": [
+        "3987.026",
+        "3987.026"
+      ],
+      "replica": [
+        "3987.026"
+      ],
+      "displayed_integer": "3987"
+    },
+    {
+      "section": 1,
+      "category": "Envelopes",
+      "source": "3378.5740000000000354",
+      "author": [
+        "3378.574",
+        "3378.574"
+      ],
+      "replica": [
+        "3378.574"
+      ],
+      "displayed_integer": "3379"
+    }
+  ],
+  "image_observations": "双方原尺寸首屏 2024，顶部和第11名均保留同额橙色 Furnishings 条，排名及左端对齐一致。复刻7个不同子类别名称被截断，选中项两处均显示 Furnish..。复刻金额标签缺 $，且全宽绘图区占用了两端留白。"
+}

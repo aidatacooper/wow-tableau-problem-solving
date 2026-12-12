@@ -1,0 +1,71 @@
+{
+  "key": "2024-W32",
+  "sha256": "c6ecfab5f15db48e98d0918906d74931860839941296597bdbd5a8cbd3cb8d6b",
+  "author_sha256": "bbb52a30566df12f52a8b775f7d30fadd5b44c70d2bd8784335e243b479cb75a",
+  "author_view": "2024_08_07_WW32_Olympic_Medal_Ages",
+  "replica_view": "Olympic Medallist Ages",
+  "data_views": [
+    {
+      "name": "dashboard-summary",
+      "author": "2024_08_07_WW32_Olympic_Medal_Ages",
+      "replica": "Olympic Medallist Ages"
+    },
+    {
+      "name": "sport-age-statistics",
+      "author": "Data",
+      "replica": "Data"
+    },
+    {
+      "name": "threshold-audit",
+      "author": null,
+      "replica": "Threshold Audit"
+    }
+  ],
+  "year": 2024,
+  "week": 32,
+  "artifacts": {
+    "analysis.md": {
+      "sha256": "98b93de618546d60e6ee4fad05ecb66f02c48b39c37f5f8635299f1088155179",
+      "bytes": 2801
+    },
+    "build_replication.py": {
+      "sha256": "02465e83cfd0271fb7bbf3028d228a3cd0bf0ad46349673e6b72b862d1f8b239",
+      "bytes": 8787
+    },
+    "case.yaml": {
+      "sha256": "0f4e4dbfe01541f2ed649fc316030a993562da8592b568ec919649b865438102",
+      "bytes": 4219
+    },
+    "evidence/comparison-spec.json": {
+      "sha256": "9f648ba598c23f6886e845ef71301b173f77f17c4db5551ee45f083212b6202d",
+      "bytes": 714
+    },
+    "evidence/stable-c6ecfab5f15d.json": {
+      "sha256": "037f4a97c50fe057251974bf3a91199e53c609649273e802ddf8f7fa84e734aa",
+      "bytes": 5201
+    },
+    "inputs/federated_057fa551arnodm1b1u10o0.hyper": {
+      "sha256": "b2bd6c8369a0445d3d8b263544c7883685517ec9fed5701d40777f3e5e85bbe1",
+      "bytes": 917504
+    },
+    "inputs/source-lock.json": {
+      "sha256": "888b31ab28f1ee52be5ccdc21e5c300bb877387e7458a89776fb6ec39d50e6ef",
+      "bytes": 718
+    },
+    "outputs/replicated-workbook.twbx": {
+      "sha256": "c6ecfab5f15db48e98d0918906d74931860839941296597bdbd5a8cbd3cb8d6b",
+      "bytes": 413146
+    },
+    "verify_replication.py": {
+      "sha256": "9a463e2a721b85e4455304a84c4d5fdecba60afe208c50c2ed86ac7bb4d4e11d",
+      "bytes": 7459
+    }
+  },
+  "comparison_spec": "evidence/comparison-spec.json",
+  "remaining_work": [
+    "实测年龄 41、43、73、42 的人数与灰区同步。",
+    "悬停金、银、铜标记，核对运动员、年龄、年份和赛事。"
+  ],
+  "default_view_review": "evidence/api-review-c6ecfab5f15d.json",
+  "desktop_open": "evidence/desktop-open-c6ecfab5f15d.json"
+}

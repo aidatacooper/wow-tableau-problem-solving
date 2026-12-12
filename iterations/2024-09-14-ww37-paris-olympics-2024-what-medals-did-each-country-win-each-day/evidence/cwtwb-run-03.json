@@ -1,0 +1,25 @@
+{
+  "sdk": {
+    "version": "0.28.0",
+    "source": "PyPI stable wheel for pinned version",
+    "wheel_filename": "cwtwb-0.28.0-py3-none-any.whl",
+    "wheel_sha256": "dd8fb1c4a7a1828ba6c102afa5bc13f90dc7c959c58cde608d2de0a830a05225",
+    "verified_installed_package_files": 83,
+    "record_sha256": "062468bc9a0782fa2277984c279758f8c5d8a9dc0cb5f9969d21bf13b395ca68",
+    "import_path": "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Lib\\site-packages\\cwtwb\\__init__.py",
+    "python": "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe",
+    "git_sha": null,
+    "dirty": null
+  },
+  "recorded_at": "2026-12-01T19:22:50.117473+00:00",
+  "result": "workaround",
+  "invocation": "python.exe -I -B -X utf8 build_replication.py --output probe-03.twbx",
+  "verification_command": null,
+  "artifact": "probe-03.twbx",
+  "sha256": "174147d4343f0b703c7fe1313da6e574b35a8bb405d4642b3478a71376aa1ee9",
+  "results": {
+    "build": "passed",
+    "tableau-xsd": "passed",
+    "full-verification": "not-run"
+  }
+}

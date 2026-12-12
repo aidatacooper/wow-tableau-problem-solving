@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-02",
+  "source_workbook": {
+    "filename": "2024_03_13_WW11_Filter_Small_Multiples.twbx",
+    "bytes": 74462,
+    "sha256": "5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959",
+    "url": "https://public.tableau.com/views/2024_03_13_WW11_Filter_Small_Multiples/2024_03_13_WW11_Sales_By_State_Trellis_Advanced"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/TableauTemp/TEMP_17tuy841at6g7t1b1jj7w0c0k14p.hyper",
+      "file": "inputs/TEMP_17tuy841at6g7t1b1jj7w0c0k14p.hyper",
+      "bytes": 262144,
+      "sha256": "3a9599b231451b0731b67d61f3b883fd71672e02f7dda7355566a46932f607c6"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

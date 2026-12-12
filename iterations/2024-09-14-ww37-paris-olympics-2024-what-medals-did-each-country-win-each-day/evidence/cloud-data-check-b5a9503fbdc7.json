@@ -1,0 +1,204 @@
+{
+  "key": "2024-W37",
+  "sha256": "b5a9503fbdc73a1647c36adcc1280f7bf57994a42a6cbe9e39d7278afc678ef1",
+  "author_sha256": "06aa83947b9a8af81f25df39fb42b5b27489b2fc5c7294550b1e08cebb81495e",
+  "image_sha256": [
+    "1bc4395a1579999a8959e26ea6b93beb6e5a8e34932ccc5686a0250f0c27f9c1",
+    "f8694890c571fc05f2478f420bc27e557e784540ff5bbe9e9049f45b60b77049"
+  ],
+  "desktop_receipt": "evidence/desktop-open-b5a9503fbdc7.json",
+  "desktop_result": "LOADED",
+  "cloud_pair": "evidence/api-comparison-b5a9503fbdc7/pair.json",
+  "downloads": {
+    "author": {
+      "image": {
+        "path": "evidence/cloud-author-06aa83947b9a/default.png",
+        "sha256": "1bc4395a1579999a8959e26ea6b93beb6e5a8e34932ccc5686a0250f0c27f9c1",
+        "size": [
+          2000,
+          1600
+        ]
+      },
+      "csv": {
+        "dashboard-summary": {
+          "name": "2024_09_11_Medal_Unit_Chart",
+          "id": "7dc4e0c4-4bbc-464a-9181-7a504ca8b941",
+          "columns": [
+            "Country",
+            "Day",
+            "Event",
+            "ID",
+            "Medal",
+            "Athlete",
+            "Country",
+            "Event Detail",
+            "Notes",
+            "Count Medals By Country Per Day",
+            "INDEX()",
+            "Label : Medal per Day",
+            "SUM([Max Medal Count ])+1"
+          ],
+          "rows": 130,
+          "bytes": 12012,
+          "sha256": "9463864dd81d30e42c7fb0042a9a0a780731f00f618e553e7d8464f09b38682a",
+          "path": "evidence/cloud-author-06aa83947b9a/dashboard-summary.csv"
+        }
+      },
+      "xlsx": null,
+      "missing_requested_data_views": []
+    },
+    "replica": {
+      "image": {
+        "path": "evidence/cloud-replica-b5a9503fbdc7/default.png",
+        "sha256": "f8694890c571fc05f2478f420bc27e557e784540ff5bbe9e9049f45b60b77049",
+        "size": [
+          2000,
+          1600
+        ]
+      },
+      "csv": {
+        "dashboard-summary": {
+          "name": "Paris Olympics 2024",
+          "id": "dcfdf997-e00d-4b0a-9547-9777ffa6a8ee",
+          "columns": [
+            "Country",
+            "Event",
+            "ID",
+            "Medal",
+            "平均值 Day",
+            "最小值 Count Medals By Country Per Day",
+            "最小值 Frame End",
+            "最小值 Label : Medal per Day",
+            "最小值 Medal Position",
+            "Athlete",
+            "Country",
+            "Event Detail",
+            "Notes"
+          ],
+          "rows": 130,
+          "bytes": 12053,
+          "sha256": "0d8fa21143469c30a786a49b493b7c0b3946b9110a96144fbdceb5042e4466a0",
+          "path": "evidence/cloud-replica-b5a9503fbdc7/dashboard-summary.csv"
+        }
+      },
+      "xlsx": null,
+      "missing_requested_data_views": []
+    }
+  },
+  "summary": "从锁定 Hyper 的 1,044 枚奖牌按代表队和天数独立复算。双方 CSV 各 130 条图层记录，按代表队×ID 各有 65 枚，每枚恰两行。逐键核对日期、项目、具体赛事、奖牌、选手、备注、当日枚数、位置、合计标签及参考值 19，均一致。计数和位置以整数精确比较。配对中只有 CSV。",
+  "locked_medals": 1044,
+  "default_medals": 65,
+  "day_counts": {
+    "1": 2,
+    "2": 2,
+    "3": 6,
+    "4": 2,
+    "5": 5,
+    "6": 3,
+    "7": 7,
+    "8": 6,
+    "9": 4,
+    "10": 5,
+    "11": 4,
+    "12": 3,
+    "13": 2,
+    "14": 6,
+    "15": 6,
+    "16": 2
+  },
+  "default_by_medal": {
+    "Bronze": 29,
+    "Silver": 22,
+    "Gold": 14
+  },
+  "frame_guide": 19,
+  "checks": {
+    "author": {
+      "file": "evidence/cloud-author-06aa83947b9a/dashboard-summary.csv",
+      "sha256": "9463864dd81d30e42c7fb0042a9a0a780731f00f618e553e7d8464f09b38682a",
+      "medals": 65,
+      "marks": 130,
+      "missing_keys": [],
+      "extra_keys": [],
+      "counts_by_day": {
+        "1": 2,
+        "2": 2,
+        "3": 6,
+        "4": 2,
+        "5": 5,
+        "6": 3,
+        "7": 7,
+        "8": 6,
+        "9": 4,
+        "10": 5,
+        "11": 4,
+        "12": 3,
+        "13": 2,
+        "14": 6,
+        "15": 6,
+        "16": 2
+      },
+      "mismatched": [],
+      "passed": true,
+      "rows_per_medal": 2,
+      "fields": [
+        "ID",
+        "Day",
+        "Event",
+        "Event Detail",
+        "Medal",
+        "Country",
+        "Athlete",
+        "Notes",
+        "Count Medals By Country Per Day",
+        "Medal Position",
+        "Label : Medal per Day",
+        "Frame End"
+      ]
+    },
+    "replica": {
+      "file": "evidence/cloud-replica-b5a9503fbdc7/dashboard-summary.csv",
+      "sha256": "0d8fa21143469c30a786a49b493b7c0b3946b9110a96144fbdceb5042e4466a0",
+      "medals": 65,
+      "marks": 130,
+      "missing_keys": [],
+      "extra_keys": [],
+      "counts_by_day": {
+        "1": 2,
+        "2": 2,
+        "3": 6,
+        "4": 2,
+        "5": 5,
+        "6": 3,
+        "7": 7,
+        "8": 6,
+        "9": 4,
+        "10": 5,
+        "11": 4,
+        "12": 3,
+        "13": 2,
+        "14": 6,
+        "15": 6,
+        "16": 2
+      },
+      "mismatched": [],
+      "passed": true,
+      "rows_per_medal": 2,
+      "fields": [
+        "ID",
+        "Day",
+        "Event",
+        "Event Detail",
+        "Medal",
+        "Country",
+        "Athlete",
+        "Notes",
+        "Count Medals By Country Per Day",
+        "Medal Position",
+        "Label : Medal per Day",
+        "Frame End"
+      ]
+    }
+  },
+  "rounding": "整数精确比较。空备注及空标签视作空值。"
+}

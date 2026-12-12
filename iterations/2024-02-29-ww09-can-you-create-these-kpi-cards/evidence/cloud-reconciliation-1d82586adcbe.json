@@ -1,0 +1,40 @@
+{
+  "key": "2024-W09",
+  "author_sha256": "531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7",
+  "replica_sha256": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+  "period": "P12 Y2022/23",
+  "previous_period": "P11 Y2022/23",
+  "locked_hyper_sha256": "fb9f31bb1d5ff70833accf4d83e6d7db5bed9a32e0a09e58013b4aacc128e951",
+  "exports": {
+    "author-period-totals": {
+      "path": "iterations\\2024-02-29-ww09-can-you-create-these-kpi-cards\\evidence\\cloud-author-531b5dd38b07\\sheet-1.csv",
+      "sha256": "4beab9df96c2b5a5426b37cf6097550347cba24daea93d17a2125c1d59962b4c",
+      "keys_checked": 36
+    },
+    "author-selected-kpis": {
+      "path": "iterations\\2024-02-29-ww09-can-you-create-these-kpi-cards\\evidence\\cloud-author-531b5dd38b07\\selected-kpis.csv",
+      "sha256": "e6e3b4e375a98eecc61a74bf696e410c59b72c81b33697bfada033acccbae915",
+      "keys_checked": 9
+    },
+    "author-dashboard-summary": {
+      "path": "iterations\\2024-02-29-ww09-can-you-create-these-kpi-cards\\evidence\\cloud-author-531b5dd38b07\\dashboard-summary.csv",
+      "sha256": "156dce798c7053ad8fdc40e0e7959abee1ed8647afb886d242348b96a3bf0108",
+      "keys_checked": 9
+    },
+    "replica-period-totals": {
+      "path": "iterations\\2024-02-29-ww09-can-you-create-these-kpi-cards\\evidence\\cloud-replica-1d82586adcbe\\period-totals.csv",
+      "sha256": "4e5a2b570a5a3640096228254d7e0e87c3ed85d55a932293535c832fa256aa80",
+      "keys_checked": 36
+    },
+    "replica-selected-kpis": {
+      "path": "iterations\\2024-02-29-ww09-can-you-create-these-kpi-cards\\evidence\\cloud-replica-1d82586adcbe\\selected-kpis.csv",
+      "sha256": "30754fda1a068e4e1bf613b30f2b0ab4b1cc4fe2a9f51e6dbdb73aa3d53343d6",
+      "keys_checked": 9
+    },
+    "replica-dashboard-summary": {
+      "path": "iterations\\2024-02-29-ww09-can-you-create-these-kpi-cards\\evidence\\cloud-replica-1d82586adcbe\\dashboard-summary.csv",
+      "sha256": "7259d1d0ba8f57f75207f9613d89f6404d39b08a0a679331811beb29335c59b8",
+      "keys_checked": 9
+    }
+  }
+}

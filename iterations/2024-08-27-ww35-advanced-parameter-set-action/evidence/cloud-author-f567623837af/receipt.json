@@ -1,0 +1,60 @@
+{
+  "role": "author",
+  "year": 2024,
+  "week": 35,
+  "key": "2024-W35",
+  "sha256": "f567623837af3354976bf4664ccca7a8a27ee48d9b582402df83428165b1b380",
+  "captured_at": "2026-12-01T17:44:35.964354+00:00",
+  "browser_interaction_executed": false,
+  "tables": {
+    "dashboard-summary": {
+      "name": "WOW2024 W35",
+      "id": "97a7a111-232e-40a2-9107-9a659f22622c",
+      "columns": [
+        "Circle Indicator (Selected Sub-Category)",
+        "dummy",
+        "Sub-Category",
+        "Sub-Category (copy)",
+        "Sub-Category Set 内/外",
+        "Label Position",
+        "Sales",
+        "HEADER: Sub-Cat including Repeat",
+        "HEADER: Sub-Cat including Repeat",
+        "Sales + Repeat Chosen Sub-Cat for Totals"
+      ],
+      "rows": 38,
+      "bytes": 3315,
+      "sha256": "67c05f955e0daabe57adb3c81ff3c3acc803f1e4da9c56a3d61d6990c4a4c5bf",
+      "path": "evidence/cloud-author-f567623837af/dashboard-summary.csv"
+    }
+  },
+  "workbook_id": "7909c4a7-e045-4ebe-b567-f693c277b235",
+  "workbook_name": "wow-batch-20261201-2024-W35-author-f567623837af3354976bf4664ccca7a8a27ee48d9b582402df83428165b1b380",
+  "workbook_url": "https://10ax.online.tableau.com/#/site/cooperwh/workbooks/3301331",
+  "project": "default",
+  "views": [
+    {
+      "name": "WOW2024 W35",
+      "id": "97a7a111-232e-40a2-9107-9a659f22622c",
+      "content_url": "wow-batch-20261201-2024-W35-author-f567623837af3354976bf4664ccca7a8a27ee48d9b582402df83428165b1b380/sheets/WOW2024W35"
+    }
+  ],
+  "image": {
+    "name": "WOW2024 W35",
+    "id": "97a7a111-232e-40a2-9107-9a659f22622c",
+    "size": [
+      1800,
+      1400
+    ],
+    "path": "evidence/cloud-author-f567623837af/default.png",
+    "sha256": "e26c0920bfcf0942b2443b11c9af5612a05dbbfc7dd18d53823c90e22cdfc739",
+    "bytes": 164698,
+    "thumbnail_colors": 281,
+    "near_blank": false
+  },
+  "requested_view": "WOW2024 W35",
+  "missing_requested_data_views": [],
+  "result": "default_image_and_csv_captured",
+  "updated_at": "2026-12-02T06:43:22.727472+00:00",
+  "additional_images": {}
+}

@@ -1,0 +1,17 @@
+{
+  "key": "2024-W09",
+  "week": 9,
+  "sha256": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+  "frozen_after": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+  "checked_at": "2026-12-01T23:31:59.191221+00:00",
+  "sdk": "PyPI cwtwb 0.28.0",
+  "sources": {
+    "build_replication.py": "37cb63516d18856fa5b217c4041d2f4044511084fd200e3f56e3bdc036cebda0",
+    "case.yaml": "3fabdc020097e262e89ed17c6aacb375548d0bdfc6cc3f93ab4be659c4acc190",
+    "inputs/source-lock.json": "8f958728d38b89a650abf7ef1a537f621e04d9bc8ce81aa5819db20f0c7d8130",
+    "verify_replication.py": "d846e37f7aba3e743c064f769968cc63350f108f9863782497080d9ce05fdda3"
+  },
+  "analysis_sha256": "517498db6547ea129cd0eae6e35311cee174da84158b632729197d7a5b1caa71",
+  "log_sha256": "58ecc539fe9c45505c6789dc9c9cf96782626d2076b46daebf42b12d88be08d5",
+  "result": "pass"
+}

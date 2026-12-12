@@ -1,0 +1,44 @@
+{
+  "week": 35,
+  "replica_sha256": "14e0a21b4e3e8882b0c0d37620450021e7327a1aea0078ffa2ebb8cc0b602638",
+  "author_sha256": "f567623837af3354976bf4664ccca7a8a27ee48d9b582402df83428165b1b380",
+  "source_receipts": [
+    "evidence/cloud-author-f567623837af/receipt.json",
+    "evidence/cloud-replica-14e0a21b4e3e/receipt.json"
+  ],
+  "png_dimensions": [
+    [
+      1800,
+      1400
+    ],
+    [
+      1800,
+      1400
+    ]
+  ],
+  "all_pixels_identical": false,
+  "data": [
+    {
+      "export_key": "dashboard-summary",
+      "author_view": "WOW2024 W35",
+      "replica_view": "WOW2024 W35",
+      "author_rows": 38,
+      "replica_rows": 18,
+      "shared_columns": [
+        "Sales",
+        "Sub-Category"
+      ],
+      "shared_column_rows_equal_with_multiplicity": false,
+      "matching_rows_on_shared_columns": 18,
+      "sample_author": {
+        "Sub-Category": "Furnishings",
+        "Sales": "29,927.276"
+      },
+      "sample_replica": {
+        "Sub-Category": "Accessories",
+        "Sales": "59,946.232"
+      }
+    }
+  ],
+  "browser_actions_tested": false
+}

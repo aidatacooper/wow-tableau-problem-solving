@@ -1,0 +1,26 @@
+{
+  "sha256": "b5a9503fbdc73a1647c36adcc1280f7bf57994a42a6cbe9e39d7278afc678ef1",
+  "captured_at": "2026-12-12T12:29:59.361934+00:00",
+  "browser_interaction_executed": false,
+  "field": "Country",
+  "states": [
+    {
+      "value": "Albania",
+      "png": "e81e27b01246a3626859d8bb18eb4122667cc3fa5e1b06f6160c02a4b012ba2d",
+      "csv": "3778477a219ecdbbfa370c2dffdfe34216b6df49f45955b3e359f86c04a21850",
+      "rows": 4
+    },
+    {
+      "value": "USA",
+      "png": "c44dbac7877672896327651a23665aa2566c6356b43ff29254fa55566c9ce5a0",
+      "csv": "e9da1643c27619d896f87d8b84ba3f84fe7a4cdaf8a8dfca647e2307844e2530",
+      "rows": 252
+    },
+    {
+      "value": "Great Britain",
+      "png": "8083c97e261b9c57cc6dbbecb477ba157934ab701156f50e02bde99f14c41d98",
+      "csv": "0d8fa21143469c30a786a49b493b7c0b3946b9110a96144fbdceb5042e4466a0",
+      "rows": 130
+    }
+  ]
+}

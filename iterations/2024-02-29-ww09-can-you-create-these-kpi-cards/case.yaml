@@ -1,0 +1,101 @@
+schema_version: 1.1.0
+case_id: wow-2024-ww09-can-you-create-these-kpi-cards
+iteration_id: 2024-02-29-ww09-can-you-create-these-kpi-cards
+post: posts/2024-02-29-Can_you_create_these_KPI_Cards.html
+legacy_case_ids: {}
+article_date: '2024-02-29'
+challenge_year: 2024
+challenge_week: 9
+challenge_date: '2024-02-27'
+date_evidence:
+  article_date: Declared article publication date in iteration_id
+  challenge: Explicit challenge_year; week declared in iteration_id
+  challenge_date: Workout Wednesday 官方文章 15883，https://www.workout-wednesday.com/2024w9tab/
+source:
+  challenge:
+    url: https://www.workout-wednesday.com/2024w9tab/
+  article:
+    url: https://donnacoles.home.blog/2024/02/29/can-you-create-these-kpi-cards/
+    path: posts/2024-02-29-Can_you_create_these_KPI_Cards.html
+    sha256: 9e5cb151d3e4b023cd2f3448ef5d4e7954f8f734fe0a71fbd86797e26ee247ee
+  workbook:
+    url: https://public.tableau.com/views/2024_02_28_WW09_KPI_Cards_Table_Calcs/2024_02_28_WW09_KPI_Cards_Table_Calcs
+    filename: 2024_02_28_WW09_KPI_Cards_Table_Calcs.twbx
+    sha256: 531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7
+    view: 2024_02_28_WW09_KPI_Cards_Table_Calcs
+verification_status: pending
+artifacts:
+  primary_workbook: outputs/replicated-workbook.twbx
+  cloud_author: outputs/cloud-author.png
+  cloud_replica: outputs/cloud-replica.png
+artifact_aliases: {}
+historical_artifacts: []
+evidence:
+- inputs/source-lock.json
+- evidence/stable-1d82586adcbe.json
+- evidence/comparison-spec.json
+- evidence/cloud-author-531b5dd38b07/receipt.json
+- evidence/cloud-replica-1d82586adcbe/receipt.json
+- evidence/api-comparison-1d82586adcbe/pair.json
+- evidence/api-review-1d82586adcbe.json
+- evidence/desktop-open-1d82586adcbe.json
+notes:
+- 既有作者 Cloud CSV 与锁定 Hyper 已完成数据对账。
+cwtwb:
+  tested_version: 0.28.0
+  runs:
+  - version: 0.28.0
+    result: pass
+    evidence: evidence/stable-1d82586adcbe.json
+analysis_status: completed
+functional_status: partial
+visual_status: acceptable_delta
+cwtwb_result: pass
+inputs:
+  source_lock: inputs/source-lock.json
+  data_files:
+  - inputs/FY Orders (FY Orders).hyper
+acceptance:
+- id: locked-data
+  description: 锁定版本的 Hyper 与包内字节一致，含 12 期和三个指标。
+  mode: automated
+- id: period-domain
+  description: 参数域为财政期间 P1 到 P12。P10 的上期为 P9，P1 无上期。
+  mode: automated
+- id: default-kpis
+  description: P12 三张卡片的本期值、上期值、变化率和下降指示与独立复算一致。
+  mode: automated
+- id: dashboard-wiring
+  description: 600 × 300 默认仪表板列出三张卡片，共用紧凑期间控件，标签和悬停字段齐全。
+  mode: automated
+- id: audit-views
+  description: Data 提供三个基础指标，Data - Filtered 提供九个比较指标。
+  mode: automated
+- id: desktop-open
+  description: 在 Tableau Desktop 打开冻结包，确认默认仪表板加载。
+  mode: manual
+  evidence: evidence/stable-1d82586adcbe.json
+- id: period-control
+  description: 在 Tableau 中依次选择 P10、P1、P12，核对三卡、无上期及恢复默认。
+  mode: manual
+  evidence: evidence/stable-1d82586adcbe.json
+- id: tooltip-hover
+  description: 分别悬停三张卡片，核对期间和三个指标的本期、上期及变化率。
+  mode: manual
+  evidence: evidence/stable-1d82586adcbe.json
+- id: cloud-pair
+  description: 配对检查默认画面与 CSV 或 XLSX 对账结果。
+  mode: manual
+  evidence: evidence/api-review-1d82586adcbe.json
+  status: passed
+- id: desktop-file-open
+  mode: manual
+  description: 在 Tableau Desktop 打开冻结 TWBX，并取得同一进程的加载完成日志。
+  status: passed
+  evidence: evidence/desktop-open-1d82586adcbe.json
+remaining_work:
+- 实测 P12 切换到 P10、P1 后恢复，核对 P1 无上期
+- 悬停三张卡片并核对提示中的两期和三个指标
+workarounds: []
+capability_gaps: []
+related_cwtwb_issues: []

@@ -1,0 +1,100 @@
+{
+  "role": "replica",
+  "year": 2024,
+  "week": 32,
+  "key": "2024-W32",
+  "sha256": "c6ecfab5f15db48e98d0918906d74931860839941296597bdbd5a8cbd3cb8d6b",
+  "captured_at": "2026-12-01T23:32:06.854378+00:00",
+  "browser_interaction_executed": false,
+  "tables": {
+    "dashboard-summary": {
+      "name": "Olympic Medallist Ages",
+      "id": "cd4f2054-6976-4cac-9403-af0fef09b95c",
+      "columns": [
+        "Age Range Heading",
+        "Average Heading",
+        "Event",
+        "Medal",
+        "Medal Heading",
+        "Name",
+        "Olympic Year",
+        "Plot Age",
+        "Sport",
+        "Medal 计数",
+        "最大值 Medal Stack",
+        "最大值 Oldest Medallist",
+        "最小值 Age Threshold",
+        "最小值 Athletes at Age or Later"
+      ],
+      "rows": 5906,
+      "bytes": 927279,
+      "sha256": "7f8bc812decd640dd6d148706098f847dcae279396ecc2809a3531a69140d815",
+      "path": "evidence/cloud-replica-c6ecfab5f15d/dashboard-summary.csv"
+    },
+    "sport-age-statistics": {
+      "name": "Data",
+      "id": "af490010-1ad8-47d7-bde8-6c8ccf3c5b35",
+      "columns": [
+        "Row",
+        "Sport",
+        "度量名称",
+        "度量值"
+      ],
+      "rows": 210,
+      "bytes": 8218,
+      "sha256": "e40dfaa7698793e4ab410aa33851ff638c80818eabf181c6a47fcb542f58e2a6",
+      "path": "evidence/cloud-replica-c6ecfab5f15d/sport-age-statistics.csv"
+    },
+    "threshold-audit": {
+      "name": "Threshold Audit",
+      "id": "f00623fc-6ae9-4ebb-a2c2-24510823a9fe",
+      "columns": [
+        "度量名称",
+        "度量值"
+      ],
+      "rows": 1,
+      "bytes": 52,
+      "sha256": "fabd18c733f1492bf1506538898e15708c6c157ea2b9f5c7094cdf1572ad46d8",
+      "path": "evidence/cloud-replica-c6ecfab5f15d/threshold-audit.csv"
+    }
+  },
+  "workbook_id": "5c48ae26-4db8-4503-96fb-f202e28783d8",
+  "workbook_name": "wow-batch-20261201-2024-W32-replica-c6ecfab5f15db48e98d0918906d74931860839941296597bdbd5a8cbd3cb8d6b",
+  "workbook_url": "https://10ax.online.tableau.com/#/site/cooperwh/workbooks/3302870",
+  "project": "default",
+  "views": [
+    {
+      "name": "Data",
+      "id": "af490010-1ad8-47d7-bde8-6c8ccf3c5b35",
+      "content_url": "wow-batch-20261201-2024-W32-replica-c6ecfab5f15db48e98d0918906d74931860839941296597bdbd5a8cbd3cb8d6b/sheets/Data"
+    },
+    {
+      "name": "Threshold Audit",
+      "id": "f00623fc-6ae9-4ebb-a2c2-24510823a9fe",
+      "content_url": "wow-batch-20261201-2024-W32-replica-c6ecfab5f15db48e98d0918906d74931860839941296597bdbd5a8cbd3cb8d6b/sheets/ThresholdAudit"
+    },
+    {
+      "name": "Olympic Medallist Ages",
+      "id": "cd4f2054-6976-4cac-9403-af0fef09b95c",
+      "content_url": "wow-batch-20261201-2024-W32-replica-c6ecfab5f15db48e98d0918906d74931860839941296597bdbd5a8cbd3cb8d6b/sheets/OlympicMedallistAges"
+    }
+  ],
+  "image": {
+    "name": "Olympic Medallist Ages",
+    "id": "cd4f2054-6976-4cac-9403-af0fef09b95c",
+    "size": [
+      2400,
+      4000
+    ],
+    "path": "evidence/cloud-replica-c6ecfab5f15d/default.png",
+    "sha256": "6f7da1d0eaaf796ed1db142a806a35dc2982fc074355edab30cc7ad1de0c2b63",
+    "bytes": 492900,
+    "thumbnail_colors": 547,
+    "near_blank": false
+  },
+  "requested_view": "Olympic Medallist Ages",
+  "additional_images": {},
+  "missing_requested_data_views": [],
+  "result": "default_image_and_csv_captured",
+  "updated_at": "2026-12-01T23:32:18.008783+00:00"
+}

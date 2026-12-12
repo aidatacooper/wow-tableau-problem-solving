@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-12-01T19:23:26.969272+00:00",
+  "key": "2024-W35",
+  "sdk": {
+    "channel": "pypi-stable",
+    "version": "0.28.0",
+    "import_path": "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Lib\\site-packages\\cwtwb\\__init__.py",
+    "wheel_sha256": "dd8fb1c4a7a1828ba6c102afa5bc13f90dc7c959c58cde608d2de0a830a05225",
+    "installed_package_files_verified": 83,
+    "git_sha": null,
+    "git_dirty": null,
+    "python_path": "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe",
+    "python_version": "3.14.4"
+  },
+  "twbx_sha256": "c79526ac3600985187e16b2cfb172c407141a49c1859b00ad88bdae9a9c087c2",
+  "stage": "initial build and targeted package inspection",
+  "result": "blocked",
+  "observed": "首包构建成功。固定轴编码的 field 被序列化为 SUM(Sales) 字面值，未绑定实际工作表字段。",
+  "resolution": "改用 configure_chart 的 scope、min、max，由 SDK 自动绑定第一个度量字段。"
+}

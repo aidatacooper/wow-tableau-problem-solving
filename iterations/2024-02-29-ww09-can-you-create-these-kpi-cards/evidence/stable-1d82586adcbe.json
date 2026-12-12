@@ -1,0 +1,387 @@
+{
+  "run_utc": "2026-12-01T18:27:53.222568+00:00",
+  "key": "2024-W09",
+  "sdk": {
+    "channel": "pypi-stable",
+    "version": "0.28.0",
+    "import_path": "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Lib\\site-packages\\cwtwb\\__init__.py",
+    "python": "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe",
+    "python_version": "3.14.4",
+    "wheel_path": "C:\\Users\\imgwho\\Desktop\\project\\cwtwb-release-artifacts\\0.28.0\\cwtwb-0.28.0-py3-none-any.whl",
+    "wheel_sha256": "dd8fb1c4a7a1828ba6c102afa5bc13f90dc7c959c58cde608d2de0a830a05225",
+    "installed_package_files_verified": 83,
+    "git_sha": null,
+    "git_dirty": null,
+    "distribution_record_sha256": "062468bc9a0782fa2277984c279758f8c5d8a9dc0cb5f9969d21bf13b395ca68"
+  },
+  "commands": [
+    "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe -I -B -X utf8 C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\iterations\\2024-02-29-ww09-can-you-create-these-kpi-cards\\build_replication.py",
+    "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe -I -B -X utf8 C:\\Users\\imgwho\\Desktop\\project\\wow-batch-20261201\\iterations\\2024-02-29-ww09-can-you-create-these-kpi-cards\\verify_replication.py"
+  ],
+  "input_sha256": {
+    "author_twbx": "531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7",
+    "article": "9e5cb151d3e4b023cd2f3448ef5d4e7954f8f734fe0a71fbd86797e26ee247ee",
+    "source_lock": "8f958728d38b89a650abf7ef1a537f621e04d9bc8ce81aa5819db20f0c7d8130",
+    "locked_hyper": "fb9f31bb1d5ff70833accf4d83e6d7db5bed9a32e0a09e58013b4aacc128e951"
+  },
+  "artifacts": {
+    "outputs/replicated-workbook.twbx": {
+      "sha256": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+      "bytes": 9063
+    },
+    "build_replication.py": {
+      "sha256": "37cb63516d18856fa5b217c4041d2f4044511084fd200e3f56e3bdc036cebda0",
+      "bytes": 8056
+    },
+    "verify_replication.py": {
+      "sha256": "d846e37f7aba3e743c064f769968cc63350f108f9863782497080d9ce05fdda3",
+      "bytes": 8825
+    },
+    "analysis.md": {
+      "sha256": "517498db6547ea129cd0eae6e35311cee174da84158b632729197d7a5b1caa71",
+      "bytes": 3417
+    }
+  },
+  "workbook_xsd": {
+    "available": true,
+    "errors": [],
+    "compatibility_warnings": [
+      "<string>:2:0:ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'workbook': Missing child element(s). Expected is one of ( referenced-extensions, explain-data )."
+    ]
+  },
+  "acceptance": {
+    "locked-data": "pass",
+    "period-domain": "pass",
+    "default-kpis": "pass",
+    "dashboard-wiring": "pass",
+    "audit-views": "pass",
+    "desktop-open": "pending",
+    "period-control": "pending",
+    "tooltip-hover": "pending",
+    "cloud-pair": "pending"
+  },
+  "independent_values": {
+    "twbx_sha256": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+    "package_twb_sha256": "5e4d6ff0afd7ea77a4aee47501050b344ccab037b8bce34d7bb767b3c43d5db6",
+    "locked_hyper_sha256": "fb9f31bb1d5ff70833accf4d83e6d7db5bed9a32e0a09e58013b4aacc128e951",
+    "period_count": 12,
+    "default": {
+      "previous_period": "P11 Y2022/23",
+      "metrics": {
+        "Sales": {
+          "current": "85175.0328",
+          "previous": "118454.505",
+          "difference": "-0.2809472902697959862311695110",
+          "arrow": "▼"
+        },
+        "Profit": {
+          "current": "8655.8269",
+          "previous": "9692.1037",
+          "difference": "-0.1069196979392616279992959630",
+          "arrow": "▼"
+        },
+        "Quantity": {
+          "current": "1820",
+          "previous": "1842",
+          "difference": "-0.01194353963083604777415852334",
+          "arrow": "▼"
+        }
+      }
+    },
+    "all_periods": {
+      "P1 Y2022/23": {
+        "previous_period": null,
+        "metrics": {
+          "Sales": {
+            "current": "44259.214",
+            "previous": null,
+            "difference": null,
+            "arrow": null
+          },
+          "Profit": {
+            "current": "7231.6391",
+            "previous": null,
+            "difference": null,
+            "arrow": null
+          },
+          "Quantity": {
+            "current": "621",
+            "previous": null,
+            "difference": null,
+            "arrow": null
+          }
+        }
+      },
+      "P2 Y2022/23": {
+        "previous_period": "P1 Y2022/23",
+        "metrics": {
+          "Sales": {
+            "current": "20301.1334",
+            "previous": "44259.214",
+            "difference": "-0.5413128348822462143137020011",
+            "arrow": "▼"
+          },
+          "Profit": {
+            "current": "1613.872",
+            "previous": "7231.6391",
+            "difference": "-0.7768317835440654111182069360",
+            "arrow": "▼"
+          },
+          "Quantity": {
+            "current": "363",
+            "previous": "621",
+            "difference": "-0.4154589371980676328502415459",
+            "arrow": "▼"
+          }
+        }
+      },
+      "P3 Y2022/23": {
+        "previous_period": "P2 Y2022/23",
+        "metrics": {
+          "Sales": {
+            "current": "60728.4808",
+            "previous": "20301.1334",
+            "difference": "1.991383761854399715436577546",
+            "arrow": "▲"
+          },
+          "Profit": {
+            "current": "15013.091",
+            "previous": "1613.872",
+            "difference": "8.302528949012065393042323059",
+            "arrow": "▲"
+          },
+          "Quantity": {
+            "current": "914",
+            "previous": "363",
+            "difference": "1.517906336088154269972451791",
+            "arrow": "▲"
+          }
+        }
+      },
+      "P4 Y2022/23": {
+        "previous_period": "P3 Y2022/23",
+        "metrics": {
+          "Sales": {
+            "current": "36779.0361",
+            "previous": "60728.4808",
+            "difference": "-0.3943692380330383631134734396",
+            "arrow": "▼"
+          },
+          "Profit": {
+            "current": "957.53",
+            "previous": "15013.091",
+            "difference": "-0.9362203293112657480061900644",
+            "arrow": "▼"
+          },
+          "Quantity": {
+            "current": "736",
+            "previous": "914",
+            "difference": "-0.1947483588621444201312910284",
+            "arrow": "▼"
+          }
+        }
+      },
+      "P5 Y2022/23": {
+        "previous_period": "P4 Y2022/23",
+        "metrics": {
+          "Sales": {
+            "current": "45155.4822",
+            "previous": "36779.0361",
+            "difference": "0.2277505608691033640220930097",
+            "arrow": "▲"
+          },
+          "Profit": {
+            "current": "6299.8072",
+            "previous": "957.53",
+            "difference": "5.579226969389993002830198532",
+            "arrow": "▲"
+          },
+          "Quantity": {
+            "current": "901",
+            "previous": "736",
+            "difference": "0.2241847826086956521739130435",
+            "arrow": "▲"
+          }
+        }
+      },
+      "P6 Y2022/23": {
+        "previous_period": "P5 Y2022/23",
+        "metrics": {
+          "Sales": {
+            "current": "53056.0777",
+            "previous": "45155.4822",
+            "difference": "0.1749642593784548269091454858",
+            "arrow": "▲"
+          },
+          "Profit": {
+            "current": "8246.5707",
+            "previous": "6299.8072",
+            "difference": "0.3090195363439058896913543640",
+            "arrow": "▲"
+          },
+          "Quantity": {
+            "current": "934",
+            "previous": "901",
+            "difference": "0.03662597114317425083240843507",
+            "arrow": "▲"
+          }
+        }
+      },
+      "P7 Y2022/23": {
+        "previous_period": "P6 Y2022/23",
+        "metrics": {
+          "Sales": {
+            "current": "45989.496",
+            "previous": "53056.0777",
+            "difference": "-0.1331908050187434040191026032",
+            "arrow": "▼"
+          },
+          "Profit": {
+            "current": "7006.5012",
+            "previous": "8246.5707",
+            "difference": "-0.1503739608998926062684456219",
+            "arrow": "▼"
+          },
+          "Quantity": {
+            "current": "856",
+            "previous": "934",
+            "difference": "-0.08351177730192719486081370450",
+            "arrow": "▼"
+          }
+        }
+      },
+      "P8 Y2022/23": {
+        "previous_period": "P7 Y2022/23",
+        "metrics": {
+          "Sales": {
+            "current": "64129.758",
+            "previous": "45989.496",
+            "difference": "0.3944435920758948956518244949",
+            "arrow": "▲"
+          },
+          "Profit": {
+            "current": "9488.0722",
+            "previous": "7006.5012",
+            "difference": "0.3541811995978820356157221524",
+            "arrow": "▲"
+          },
+          "Quantity": {
+            "current": "899",
+            "previous": "856",
+            "difference": "0.05023364485981308411214953271",
+            "arrow": "▲"
+          }
+        }
+      },
+      "P9 Y2022/23": {
+        "previous_period": "P8 Y2022/23",
+        "metrics": {
+          "Sales": {
+            "current": "88064.532",
+            "previous": "64129.758",
+            "difference": "0.3732241434623844986285462047",
+            "arrow": "▲"
+          },
+          "Profit": {
+            "current": "11050.8024",
+            "previous": "9488.0722",
+            "difference": "0.1647047120910399480307495974",
+            "arrow": "▲"
+          },
+          "Quantity": {
+            "current": "1685",
+            "previous": "899",
+            "difference": "0.8743047830923248053392658509",
+            "arrow": "▲"
+          }
+        }
+      },
+      "P10 Y2022/23": {
+        "previous_period": "P9 Y2022/23",
+        "metrics": {
+          "Sales": {
+            "current": "83474.7832",
+            "previous": "88064.532",
+            "difference": "-0.05211801727396904806125580728",
+            "arrow": "▼"
+          },
+          "Profit": {
+            "current": "10670.5312",
+            "previous": "11050.8024",
+            "difference": "-0.03441118447652271838649472187",
+            "arrow": "▼"
+          },
+          "Quantity": {
+            "current": "1166",
+            "previous": "1685",
+            "difference": "-0.3080118694362017804154302671",
+            "arrow": "▼"
+          }
+        }
+      },
+      "P11 Y2022/23": {
+        "previous_period": "P10 Y2022/23",
+        "metrics": {
+          "Sales": {
+            "current": "118454.505",
+            "previous": "83474.7832",
+            "difference": "0.4190453746515390770131404187",
+            "arrow": "▲"
+          },
+          "Profit": {
+            "current": "9692.1037",
+            "previous": "10670.5312",
+            "difference": "-0.09169435725936493208510556625",
+            "arrow": "▼"
+          },
+          "Quantity": {
+            "current": "1842",
+            "previous": "1166",
+            "difference": "0.5797598627787307032590051458",
+            "arrow": "▲"
+          }
+        }
+      },
+      "P12 Y2022/23": {
+        "previous_period": "P11 Y2022/23",
+        "metrics": {
+          "Sales": {
+            "current": "85175.0328",
+            "previous": "118454.505",
+            "difference": "-0.2809472902697959862311695110",
+            "arrow": "▼"
+          },
+          "Profit": {
+            "current": "8655.8269",
+            "previous": "9692.1037",
+            "difference": "-0.1069196979392616279992959630",
+            "arrow": "▼"
+          },
+          "Quantity": {
+            "current": "1820",
+            "previous": "1842",
+            "difference": "-0.01194353963083604777415852334",
+            "arrow": "▼"
+          }
+        }
+      }
+    }
+  },
+  "author_csv_reconciliation": {
+    "period": "P12 Y2022/23",
+    "previous_period": "P11 Y2022/23",
+    "locked_hyper_sha256": "fb9f31bb1d5ff70833accf4d83e6d7db5bed9a32e0a09e58013b4aacc128e951",
+    "exports": {
+      "author-period-totals": {
+        "path": "iterations\\2024-02-29-ww09-can-you-create-these-kpi-cards\\evidence\\cloud-author-531b5dd38b07\\sheet-1.csv",
+        "sha256": "4beab9df96c2b5a5426b37cf6097550347cba24daea93d17a2125c1d59962b4c",
+        "keys_checked": 36
+      },
+      "author-selected-kpis": {
+        "path": "iterations\\2024-02-29-ww09-can-you-create-these-kpi-cards\\evidence\\cloud-author-531b5dd38b07\\sheet-1.csv",
+        "sha256": "4beab9df96c2b5a5426b37cf6097550347cba24daea93d17a2125c1d59962b4c",
+        "keys_checked": 9
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-02",
+  "source_workbook": {
+    "filename": "WOW2024W35.twbx",
+    "bytes": 104353,
+    "sha256": "f567623837af3354976bf4664ccca7a8a27ee48d9b582402df83428165b1b380",
+    "url": "https://public.tableau.com/views/WOW2024W35/WOW2024W35?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/TableauTemp/TEMP_19m9di80b8plck13ldfop0710x91.hyper",
+      "file": "inputs/TEMP_19m9di80b8plck13ldfop0710x91.hyper",
+      "bytes": 262144,
+      "sha256": "35d71fda4c964d7c6c28cedf66cc62d1a14393667b41719eb4083023de60ae5c"
+    }
+  ],
+  "source_workbook_used_by_builder": false,
+  "derived_data": [
+    {
+      "file": "inputs/year-subcategory-display.hyper",
+      "bytes": 65536,
+      "sha256": "e16c620dbf183c0d794dfee40f8877380a872d10de1f3326583e51bec868701f",
+      "derived_from": "inputs/TEMP_19m9di80b8plck13ldfop0710x91.hyper",
+      "description": "Sales grouped by order year and sub-category, repeated for pin and rank sections."
+    }
+  ]
+}

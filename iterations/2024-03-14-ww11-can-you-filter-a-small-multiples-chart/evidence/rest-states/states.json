@@ -1,0 +1,26 @@
+{
+  "sha256": "ba40593dceaa74991769f7021f6275d20ecbbafc957150a0adecabd94d0941cb",
+  "captured_at": "2026-12-12T12:30:50.316085+00:00",
+  "browser_interaction_executed": false,
+  "field": "States to show",
+  "states": [
+    {
+      "value": "All",
+      "png": "b7d5296a5e1bd08e47b8f5836126ed786e30b28ecf1378cee5c06109a7d70120",
+      "csv": "6d20ad0ae84f606b31dcf262f1d21694419952aefc472f20ae3a41d12b8c2e58",
+      "rows": 1568
+    },
+    {
+      "value": "Non-Urgent",
+      "png": "5850e4d194c97eaeb4434576cdd2a5381ad89400848ddffaecf281eec06741b7",
+      "csv": "2be13332a4cf421f5917019df92af3f5aebabf6244e90d6a1ddda375b7332a27",
+      "rows": 1280
+    },
+    {
+      "value": "Urgent",
+      "png": "2fd59f355e444c0213cd7c9caeba711324871e96d7fe00c8a11e2d43cd248aaa",
+      "csv": "3edf3cc59eb9e0dc209fb69822d321763ac911b614ba8fa74afc37e4d22c3b24",
+      "rows": 288
+    }
+  ]
+}

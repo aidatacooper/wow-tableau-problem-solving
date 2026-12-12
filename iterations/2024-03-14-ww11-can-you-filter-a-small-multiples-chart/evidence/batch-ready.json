@@ -1,0 +1,65 @@
+{
+  "key": "2024-W11",
+  "sha256": "ba40593dceaa74991769f7021f6275d20ecbbafc957150a0adecabd94d0941cb",
+  "author_sha256": "5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959",
+  "author_view": "2024_03_13_WW11_Sales_By_State_Trellis_Advanced",
+  "replica_view": "Sales by State - Advanced",
+  "data_views": [
+    {
+      "name": "dashboard-summary",
+      "author": "2024_03_13_WW11_Sales_By_State_Trellis_Advanced",
+      "replica": "Sales by State - Advanced"
+    },
+    {
+      "name": "state-quarter",
+      "author": "Beginner",
+      "replica": "State Quarter Audit"
+    }
+  ],
+  "year": 2024,
+  "week": 11,
+  "artifacts": {
+    "analysis.md": {
+      "sha256": "185f5d354260e740555a2f879eff1364c85710a44e2560f6314b478d89c77010",
+      "bytes": 3787
+    },
+    "build_replication.py": {
+      "sha256": "34044897b154d2b86e785fc29eda12ff23c9122925b5ea0f9f3c374a5940d11b",
+      "bytes": 9519
+    },
+    "case.yaml": {
+      "sha256": "3e1c1038ef86ff45cca477effa5f8f5d8f9061682204f818f9c5d799a7a42cad",
+      "bytes": 4250
+    },
+    "evidence/comparison-spec.json": {
+      "sha256": "d4e311e7e5c6d49540f84c5827a1c0946abf0818f2bc2eb28431ac89c3dcf299",
+      "bytes": 629
+    },
+    "evidence/run-2026-12-02-pypi-0.28.0.json": {
+      "sha256": "fa3b38a2119e69ddc6b6636a3ef634199af2269707e63cff17821ed046509a54",
+      "bytes": 5064
+    },
+    "inputs/TEMP_17tuy841at6g7t1b1jj7w0c0k14p.hyper": {
+      "sha256": "3a9599b231451b0731b67d61f3b883fd71672e02f7dda7355566a46932f607c6",
+      "bytes": 262144
+    },
+    "inputs/source-lock.json": {
+      "sha256": "1ac6bb1c133429407e80c4f4e68f3a76d8229a1196e446cf7ce53d514b530a77",
+      "bytes": 743
+    },
+    "outputs/replicated-workbook.twbx": {
+      "sha256": "ba40593dceaa74991769f7021f6275d20ecbbafc957150a0adecabd94d0941cb",
+      "bytes": 15372
+    },
+    "verify_replication.py": {
+      "sha256": "6ae243b0c231828efbbb195b23051a3b1edc522204480a025364fe7da8904925",
+      "bytes": 9415
+    }
+  },
+  "comparison_spec": "evidence/comparison-spec.json",
+  "remaining_work": [
+    "实测 Urgent、All、Non-Urgent 切换及复位，检查红点和零点悬停。"
+  ],
+  "default_view_review": "evidence/api-review-ba40593dceaa.json",
+  "desktop_open": "evidence/desktop-open-ba40593dceaa.json"
+}

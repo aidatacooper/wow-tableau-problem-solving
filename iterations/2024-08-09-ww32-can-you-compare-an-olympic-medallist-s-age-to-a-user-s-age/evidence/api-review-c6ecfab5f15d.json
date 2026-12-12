@@ -1,0 +1,31 @@
+{
+  "key": "2024-W32",
+  "year": 2024,
+  "week": 32,
+  "replica_sha256": "c6ecfab5f15db48e98d0918906d74931860839941296597bdbd5a8cbd3cb8d6b",
+  "author_sha256": "bbb52a30566df12f52a8b775f7d30fadd5b44c70d2bd8784335e243b479cb75a",
+  "scope": "Tableau Cloud API 默认画面与可取得的数据",
+  "reviewed_at": "2026-12-02T00:24:30.983725+00:00",
+  "summary": "两张 2400×4000 原图均按相同顺序呈现 35 个项目、金银铜堆叠、逐项目年龄摘要、阈值 42 起灰区及 542 人。复刻的字体粗细、部分面板间距与页脚署名方式有差异。",
+  "default_visual_result": "acceptable_delta",
+  "source_receipts": [
+    "evidence/cloud-author-bbb52a30566d/receipt.json",
+    "evidence/cloud-replica-c6ecfab5f15d/receipt.json"
+  ],
+  "image_sha256": [
+    "3e7df14fb9d9c1eb5f1e56184b4f0dce37d934a43b6cf8f8205d3358c579b1dd",
+    "6f7da1d0eaaf796ed1db142a806a35dc2982fc074355edab30cc7ad1de0c2b63"
+  ],
+  "pair": "evidence/api-comparison-c6ecfab5f15d/pair.json",
+  "data": {
+    "summary": "锁定 Hyper 两端均对上 35 项×6 指标共 210 键，Rugby 铜牌平均为空且图上显示 0。两端仪表板 CSV 各 5,906 行，覆盖首排五项，依照项目、年龄、年份、赛事、奖牌、姓名对账并核对记录数。复刻阈值审计和作者仪表板字段均为 542。",
+    "files": [
+      "evidence/cloud-data-check-c6ecfab5f15d.json"
+    ],
+    "file_sha256": {
+      "evidence/cloud-data-check-c6ecfab5f15d.json": "a6819c9fd952c7938478a43895993a4aa177fa5cea750ccaced7c8d371c64543"
+    }
+  },
+  "browser_actions_tested": false,
+  "source_note_sha256": "ed349cbd666931a389cd75c1aadb99583d799aeecac6988710bd320011617523"
+}

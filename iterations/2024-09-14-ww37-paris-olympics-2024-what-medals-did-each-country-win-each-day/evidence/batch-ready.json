@@ -1,0 +1,213 @@
+{
+  "key": "2024-W37",
+  "sha256": "b5a9503fbdc73a1647c36adcc1280f7bf57994a42a6cbe9e39d7278afc678ef1",
+  "author_sha256": "06aa83947b9a8af81f25df39fb42b5b27489b2fc5c7294550b1e08cebb81495e",
+  "author_view": "2024_09_11_Medal_Unit_Chart",
+  "replica_view": "Paris Olympics 2024",
+  "data_views": [
+    {
+      "name": "dashboard-summary",
+      "author": "2024_09_11_Medal_Unit_Chart",
+      "replica": "Paris Olympics 2024"
+    }
+  ],
+  "year": 2024,
+  "week": 37,
+  "artifacts": {
+    "analysis.md": {
+      "sha256": "7802d481c7747295d174fa46719aa829693ff51aaa51c949b34af6cedf0a2ec8",
+      "bytes": 3483
+    },
+    "build_replication.py": {
+      "sha256": "dcc25b6ad2030dba6ef3082e5f807c8bdf2087c715d640288ae357013871dd94",
+      "bytes": 8950
+    },
+    "case.yaml": {
+      "sha256": "5ac26166974fd2082c2f2855c54923b9723033743201f203116d563b49d9db52",
+      "bytes": 4898
+    },
+    "evidence/comparison-spec.json": {
+      "sha256": "028abf957666a5414790e32b9467fc2300789c0d04ffdf430c97fa6f41ae6e6f",
+      "bytes": 482
+    },
+    "evidence/cwtwb-run-01.json": {
+      "sha256": "d37e701316485f41a4608fa2d9a72e58e28582f404d0bb4e55a1fe9f223a9b00",
+      "bytes": 1058
+    },
+    "evidence/cwtwb-run-02.json": {
+      "sha256": "9e6f5db3cfaff2c19b4040410d811581cce0efc2f3044597fdf9f47613e05806",
+      "bytes": 1155
+    },
+    "evidence/cwtwb-run-03.json": {
+      "sha256": "997c7fcbbd71ce5ddec60985b9f441e8db3e00b115fbf3b6ec8b0a1dbf253bab",
+      "bytes": 1107
+    },
+    "evidence/cwtwb-run-04.json": {
+      "sha256": "c2ecf15272f87e40296848f6ba7131318bc638b8653d55e309457f0942a56700",
+      "bytes": 1180
+    },
+    "evidence/cwtwb-run-05.json": {
+      "sha256": "79cd7ddbbac5ef750aa3afdb517c589bf59c503344d8b78b8f3f4676d3c45209",
+      "bytes": 1926
+    },
+    "inputs/federated_1umyf9v07ikbnm190w1h80.hyper": {
+      "sha256": "94a6e45a741d6e1bba78e029474ecef637940fcf392c05b757ad3d6a532a187c",
+      "bytes": 131072
+    },
+    "inputs/source-lock.json": {
+      "sha256": "1d02a168da9549d15f1384dba29a33bcd312bf109c3b90cb848cd31ef8c4b3c2",
+      "bytes": 13321
+    },
+    "inputs/sports/archery.png": {
+      "sha256": "d6c1fac6670616de5975dfd0488b34141d249b854c8487dba3ac1cb8bcdda9fe",
+      "bytes": 639
+    },
+    "inputs/sports/athletics.png": {
+      "sha256": "621b9c0d036e005a9d22667f3804587c396abaeeafa6faa3690ca9224e9bac9e",
+      "bytes": 712
+    },
+    "inputs/sports/badminton.png": {
+      "sha256": "21f2004f7ad812084e582bfdca8156be92a454db8f66dc5e7c7d8c2f4d9e6887",
+      "bytes": 1169
+    },
+    "inputs/sports/basketball.png": {
+      "sha256": "abe024b7f5c8c5c8f8f69260d9c05930d4ac094ff6dd2ce031fd775d72fd1805",
+      "bytes": 1007
+    },
+    "inputs/sports/boxing.png": {
+      "sha256": "cd31f5a51e52e639e39afbd6a5bb068707616a7f73c3b240c393c261441e4414",
+      "bytes": 778
+    },
+    "inputs/sports/breaking.png": {
+      "sha256": "c15af9c8f50d2a167eebf3b3f0df4ca45d02bcd736025f1dca8736c64fc72215",
+      "bytes": 730
+    },
+    "inputs/sports/canoeing.png": {
+      "sha256": "6712a730362e67fb828ea65bdb6a1e98401c302967646cb5a27125727cc1dfe1",
+      "bytes": 1174
+    },
+    "inputs/sports/climbing.png": {
+      "sha256": "cb5f590e4d574f011380d94f8265cf51829ba3d878dd7abaa808a0aa13099996",
+      "bytes": 1503
+    },
+    "inputs/sports/cycling.png": {
+      "sha256": "37d066208354c4342d7f6278677f8bba448f3e6d4ca67992e888b74dbb91a9d8",
+      "bytes": 1086
+    },
+    "inputs/sports/diving.png": {
+      "sha256": "e9a601d363cd1e12046d878f26e4d7712c37137dc360df096097e7b92140edcc",
+      "bytes": 719
+    },
+    "inputs/sports/equestrian.png": {
+      "sha256": "1f46c526085d81943f16d66640ba77df12bc1d91fca1962a3c82e88a3f70b462",
+      "bytes": 1056
+    },
+    "inputs/sports/fencing.png": {
+      "sha256": "3b21f210c6eacde7953b024f2d0cd36ec70f0542847a02c42b10ac12379c77e9",
+      "bytes": 393
+    },
+    "inputs/sports/football.png": {
+      "sha256": "43df6dcc6c3cd2f472b55294141a66b1415b1caa49ad4ca7f3ed9705cb2913f5",
+      "bytes": 804
+    },
+    "inputs/sports/golf.png": {
+      "sha256": "86fc64d7096d51edabe1a76ea7c725f47809ea32e5a589dfea4ef60443117415",
+      "bytes": 492
+    },
+    "inputs/sports/gymnastics.png": {
+      "sha256": "1b57b4afbb9b0c021b1f252df3139eab57305ab80921b855297b96e6fa6363ae",
+      "bytes": 754
+    },
+    "inputs/sports/handball.png": {
+      "sha256": "7c8208d2ba73ae8293d6727ad68507819e44293fce0f05a309750fe75df0ba63",
+      "bytes": 784
+    },
+    "inputs/sports/hockey.png": {
+      "sha256": "54b56c9e96ea3c2380164bc03870a0e648c2620225c8e0102a215be83cf96360",
+      "bytes": 666
+    },
+    "inputs/sports/judo.png": {
+      "sha256": "c310c4be001d67cbc043c3fbf74a90998ca9fb94330345064e463d5a57f568ac",
+      "bytes": 696
+    },
+    "inputs/sports/pentathlon.png": {
+      "sha256": "668c2de77f59ed6de5d1619e9798fd6d0c4c6eebe7bc02383f26b57cc8fde35a",
+      "bytes": 844
+    },
+    "inputs/sports/rowing.png": {
+      "sha256": "599f8ce696017ceb82c9c1fa4a9889373ea778a6a3b7b727e7fa7e6f0862f7ac",
+      "bytes": 1996
+    },
+    "inputs/sports/rugby.png": {
+      "sha256": "aec44d9626edd4a1b24a5efa3d61e46787fd8efeb4ab211c1430fb763b205e83",
+      "bytes": 815
+    },
+    "inputs/sports/sailing.png": {
+      "sha256": "036b253a50dd16b259a01d80cf4f26508be42ee49752cd193f7425ee320306e1",
+      "bytes": 2164
+    },
+    "inputs/sports/shooting.png": {
+      "sha256": "40e2092a8a2f2e76a8733a7db4ab757d05bc6fc06a610a5fbda5af84f6e60bbc",
+      "bytes": 584
+    },
+    "inputs/sports/skateboard.png": {
+      "sha256": "a40116b06b7b95515b8527ee6e8d86ca147229687283f3e6074337bc80202ba6",
+      "bytes": 645
+    },
+    "inputs/sports/surfing.png": {
+      "sha256": "79e098fe6c5149afe0ffb3c5796a77c654aa4d24cafb312899c19a29b74af33f",
+      "bytes": 731
+    },
+    "inputs/sports/swimming.png": {
+      "sha256": "9ec9899667c3ef710a31137893d1705886e6ded5fcb43411e1b03de84ef539ea",
+      "bytes": 796
+    },
+    "inputs/sports/table_tennis.png": {
+      "sha256": "1dc4b1a0b7b5525e88aafe875c1c264388d47adb1ca947c149f158c08db51bd2",
+      "bytes": 811
+    },
+    "inputs/sports/taekwondo.png": {
+      "sha256": "c8b0d8b4ab6879ffac4f18dbba01ddb3fa3fed9852eab3889cd028179eea9830",
+      "bytes": 708
+    },
+    "inputs/sports/tennis.png": {
+      "sha256": "ed9de6bd62701c5a0bfe3e5950474962f60780f120f1119594c6590a49a67a73",
+      "bytes": 755
+    },
+    "inputs/sports/triathlon.png": {
+      "sha256": "a579592b2772a682a6f3bf61c4fe318e5da0a3b32344537398d6d3fa027d5d95",
+      "bytes": 778
+    },
+    "inputs/sports/volleyball.png": {
+      "sha256": "339124df1ec6bf38ca1676d5ae05fb5e2cab333a2e45be63aefc8ad6dc0012b0",
+      "bytes": 838
+    },
+    "inputs/sports/waterpolo.png": {
+      "sha256": "fb76817a050d0973f0a80615fd70addcc4bcfd6ad86ccd390f4080ef987a5ce7",
+      "bytes": 829
+    },
+    "inputs/sports/weightlifting.png": {
+      "sha256": "6c161f5cde4c4a5e99e3d1c65119b5a13d8edaf1a0b1e3a904e0d8f24ad3b2f5",
+      "bytes": 799
+    },
+    "inputs/sports/wrestling.png": {
+      "sha256": "63cd690649b1aa0f36c4ce67d3df31551d02a42fc5aeecfa60a5010f9a247d1e",
+      "bytes": 730
+    },
+    "outputs/replicated-workbook.twbx": {
+      "sha256": "b5a9503fbdc73a1647c36adcc1280f7bf57994a42a6cbe9e39d7278afc678ef1",
+      "bytes": 57974
+    },
+    "verify_replication.py": {
+      "sha256": "1133d2ae8caeb526ae568ccf180ac634247ffbeabd713cacacca1beaa0a6ce78",
+      "bytes": 6233
+    }
+  },
+  "comparison_spec": "evidence/comparison-spec.json",
+  "remaining_work": [
+    "实测 Albania、USA、切回 Great Britain，确认 16 天和纵轴范围保持稳定。",
+    "实测单人和团体奖牌悬停提示。"
+  ],
+  "default_view_review": "evidence/api-review-b5a9503fbdc7.json",
+  "desktop_open": "evidence/desktop-open-b5a9503fbdc7.json"
+}

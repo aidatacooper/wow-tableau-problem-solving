@@ -1,0 +1,311 @@
+{
+  "key": "2024-W35",
+  "sha256": "5e23c8618da46ba7fea2d649de8fbd4fe1d910292d575ac4285ad96ad73a9b07",
+  "author_sha256": "f567623837af3354976bf4664ccca7a8a27ee48d9b582402df83428165b1b380",
+  "image_sha256": [
+    "e26c0920bfcf0942b2443b11c9af5612a05dbbfc7dd18d53823c90e22cdfc739",
+    "8ede1631c963afed010c78dd5c765165e5a6fc46c34f152457e6725e84d268d3"
+  ],
+  "image_dimensions": [
+    [
+      1800,
+      1400
+    ],
+    [
+      1800,
+      1400
+    ]
+  ],
+  "desktop": "LOADED",
+  "cloud_missing": {
+    "author": [],
+    "replica": []
+  },
+  "files": [
+    "evidence/api-comparison-5e23c8618da4/pair.json",
+    "evidence/desktop-open-5e23c8618da4.json",
+    "evidence/comparison-spec.json",
+    "inputs/source-lock.json",
+    "outputs/replicated-workbook.twbx",
+    "inputs/TEMP_19m9di80b8plck13ldfop0710x91.hyper",
+    "inputs/year-subcategory-display.hyper",
+    "evidence/cloud-author-f567623837af/receipt.json",
+    "evidence/cloud-author-f567623837af/default.png",
+    "evidence/cloud-author-f567623837af/dashboard-summary.csv",
+    "evidence/cloud-replica-5e23c8618da4/receipt.json",
+    "evidence/cloud-replica-5e23c8618da4/default.png",
+    "evidence/cloud-replica-5e23c8618da4/dashboard-summary.csv"
+  ],
+  "file_sha256": {
+    "evidence/api-comparison-5e23c8618da4/pair.json": "b3379b91fa6e6f7f5f7cbab74300cd0bf10b4f814da27e04cb638518bcde1eb4",
+    "evidence/desktop-open-5e23c8618da4.json": "6e93a7efd9553244ceb60258ef5312ffc1285bf2d279f69da62c05f3b55384ae",
+    "evidence/comparison-spec.json": "91311621b2567cdee1e2e7db4ca5ac59cce3b2a0d23e3c7f3480deaac1fb0489",
+    "inputs/source-lock.json": "332f76caddd50db6fa24dfc3a6ee6de51b0344d1e9c7f3c48833e3969da508fc",
+    "outputs/replicated-workbook.twbx": "5e23c8618da46ba7fea2d649de8fbd4fe1d910292d575ac4285ad96ad73a9b07",
+    "inputs/TEMP_19m9di80b8plck13ldfop0710x91.hyper": "35d71fda4c964d7c6c28cedf66cc62d1a14393667b41719eb4083023de60ae5c",
+    "inputs/year-subcategory-display.hyper": "e16c620dbf183c0d794dfee40f8877380a872d10de1f3326583e51bec868701f",
+    "evidence/cloud-author-f567623837af/receipt.json": "1dc6b0912803e1cbb222fb06aa90d9302f9e9fc0b6858f28b619825537754428",
+    "evidence/cloud-author-f567623837af/default.png": "e26c0920bfcf0942b2443b11c9af5612a05dbbfc7dd18d53823c90e22cdfc739",
+    "evidence/cloud-author-f567623837af/dashboard-summary.csv": "67c05f955e0daabe57adb3c81ff3c3acc803f1e4da9c56a3d61d6990c4a4c5bf",
+    "evidence/cloud-replica-5e23c8618da4/receipt.json": "02011361a96db3301fe1b5e93737ff815d2d13a57082f411b242bf9d5266ceef",
+    "evidence/cloud-replica-5e23c8618da4/default.png": "8ede1631c963afed010c78dd5c765165e5a6fc46c34f152457e6725e84d268d3",
+    "evidence/cloud-replica-5e23c8618da4/dashboard-summary.csv": "c0e9aa76b2dbd673922013ae6a2cc9788b460439c16ce75e0423edf4c2d40fbe"
+  },
+  "raw_orders": 10194,
+  "distinct_year_subcategory": 68,
+  "derived_keys": 136,
+  "max_derived_absolute_delta": "9.0825E-11",
+  "year_counts": {
+    "2021": 17,
+    "2022": 17,
+    "2023": 17,
+    "2024": 17
+  },
+  "year_sales": {
+    "2021": "494040.2121000000015636",
+    "2022": "472993.0310000000068632",
+    "2023": "613933.5800000000066788",
+    "2024": "745567.53120000000983825"
+  },
+  "export_rows": {
+    "author": 38,
+    "replica": 18
+  },
+  "author_auxiliary": {
+    "In": [
+      "29927.276",
+      "29927.276"
+    ],
+    "Out": [
+      "715640.255200002",
+      "715640.255200002"
+    ]
+  },
+  "max_business_key_absolute_delta": {
+    "author_source_precision": "3.0475E-12",
+    "replica_whole_usd": "0"
+  },
+  "max_replica_export_rounding_absolute_delta": "0.4699999999998096",
+  "method": "用稳定环境的 Hyper API 读取锁定订单，以订单年份和子类别独立汇总。衍生表按年份、区段和子类别检查。作者 CSV 的 34 条具体类别标记按类别去重，4 条全部行核对集合内外小计。作者的顶部 Furnishings 键由默认 PNG 确认，CSV 提供同类别的精确金额。复刻 CSV 用 Row Section 区分顶部和排名行，Sales 的导出精度为整美元。双方 PNG 逐行核对名称、顺序和带美元符号的金额。",
+  "rows": [
+    {
+      "section": 0,
+      "category": "Furnishings",
+      "source": "29927.2760000000006640",
+      "author_category_export": [
+        "29927.276",
+        "29927.276"
+      ],
+      "replica_export_whole_usd": "29927",
+      "author_png_label": "$29,927",
+      "replica_png_label": "$29,927"
+    },
+    {
+      "section": 1,
+      "category": "Phones",
+      "source": "105668.3920000000030475",
+      "author_category_export": [
+        "105668.392",
+        "105668.392"
+      ],
+      "replica_export_whole_usd": "105668",
+      "author_png_label": "$105,668",
+      "replica_png_label": "$105,668"
+    },
+    {
+      "section": 1,
+      "category": "Chairs",
+      "source": "98032.37700000000084",
+      "author_category_export": [
+        "98032.377",
+        "98032.377"
+      ],
+      "replica_export_whole_usd": "98032",
+      "author_png_label": "$98,032",
+      "replica_png_label": "$98,032"
+    },
+    {
+      "section": 1,
+      "category": "Binders",
+      "source": "73651.2690000000028978",
+      "author_category_export": [
+        "73651.269000000",
+        "73651.269000000"
+      ],
+      "replica_export_whole_usd": "73651",
+      "author_png_label": "$73,651",
+      "replica_png_label": "$73,651"
+    },
+    {
+      "section": 1,
+      "category": "Storage",
+      "source": "70273.810000000001532",
+      "author_category_export": [
+        "70273.81",
+        "70273.81"
+      ],
+      "replica_export_whole_usd": "70274",
+      "author_png_label": "$70,274",
+      "replica_png_label": "$70,274"
+    },
+    {
+      "section": 1,
+      "category": "Copiers",
+      "source": "62916.66800000000016",
+      "author_category_export": [
+        "62916.668",
+        "62916.668"
+      ],
+      "replica_export_whole_usd": "62917",
+      "author_png_label": "$62,917",
+      "replica_png_label": "$62,917"
+    },
+    {
+      "section": 1,
+      "category": "Tables",
+      "source": "60999.202499999999052",
+      "author_category_export": [
+        "60999.2025",
+        "60999.2025"
+      ],
+      "replica_export_whole_usd": "60999",
+      "author_png_label": "$60,999",
+      "replica_png_label": "$60,999"
+    },
+    {
+      "section": 1,
+      "category": "Accessories",
+      "source": "59946.2320000000011011",
+      "author_category_export": [
+        "59946.232",
+        "59946.232"
+      ],
+      "replica_export_whole_usd": "59946",
+      "author_png_label": "$59,946",
+      "replica_png_label": "$59,946"
+    },
+    {
+      "section": 1,
+      "category": "Machines",
+      "source": "43887.875000000001013",
+      "author_category_export": [
+        "43887.875",
+        "43887.875"
+      ],
+      "replica_export_whole_usd": "43888",
+      "author_png_label": "$43,888",
+      "replica_png_label": "$43,888"
+    },
+    {
+      "section": 1,
+      "category": "Appliances",
+      "source": "43111.15599999999945665",
+      "author_category_export": [
+        "43111.156",
+        "43111.156"
+      ],
+      "replica_export_whole_usd": "43111",
+      "author_png_label": "$43,111",
+      "replica_png_label": "$43,111"
+    },
+    {
+      "section": 1,
+      "category": "Bookcases",
+      "source": "30354.07369999999966",
+      "author_category_export": [
+        "30354.0737",
+        "30354.0737"
+      ],
+      "replica_export_whole_usd": "30354",
+      "author_png_label": "$30,354",
+      "replica_png_label": "$30,354"
+    },
+    {
+      "section": 1,
+      "category": "Furnishings",
+      "source": "29927.2760000000006640",
+      "author_category_export": [
+        "29927.276",
+        "29927.276"
+      ],
+      "replica_export_whole_usd": "29927",
+      "author_png_label": "$29,927",
+      "replica_png_label": "$29,927"
+    },
+    {
+      "section": 1,
+      "category": "Paper",
+      "source": "28173.5300000000001904",
+      "author_category_export": [
+        "28173.53",
+        "28173.53"
+      ],
+      "replica_export_whole_usd": "28174",
+      "author_png_label": "$28,174",
+      "replica_png_label": "$28,174"
+    },
+    {
+      "section": 1,
+      "category": "Supplies",
+      "source": "16075.6600000000000874",
+      "author_category_export": [
+        "16075.66",
+        "16075.66"
+      ],
+      "replica_export_whole_usd": "16076",
+      "author_png_label": "$16,076",
+      "replica_png_label": "$16,076"
+    },
+    {
+      "section": 1,
+      "category": "Art",
+      "source": "9022.6960000000000090",
+      "author_category_export": [
+        "9022.696000000",
+        "9022.696000000"
+      ],
+      "replica_export_whole_usd": "9023",
+      "author_png_label": "$9,023",
+      "replica_png_label": "$9,023"
+    },
+    {
+      "section": 1,
+      "category": "Fasteners",
+      "source": "6161.7140000000000133",
+      "author_category_export": [
+        "6161.714",
+        "6161.714"
+      ],
+      "replica_export_whole_usd": "6162",
+      "author_png_label": "$6,162",
+      "replica_png_label": "$6,162"
+    },
+    {
+      "section": 1,
+      "category": "Labels",
+      "source": "3987.0260000000000787",
+      "author_category_export": [
+        "3987.026",
+        "3987.026"
+      ],
+      "replica_export_whole_usd": "3987",
+      "author_png_label": "$3,987",
+      "replica_png_label": "$3,987"
+    },
+    {
+      "section": 1,
+      "category": "Envelopes",
+      "source": "3378.5740000000000354",
+      "author_category_export": [
+        "3378.574",
+        "3378.574"
+      ],
+      "replica_export_whole_usd": "3379",
+      "author_png_label": "$3,379",
+      "replica_png_label": "$3,379"
+    }
+  ],
+  "image_observations": "双方均显示 2024 年，顶部及排名第 11 的 Furnishings 都完整显示且为橙色条，Phones 排名第一。全部 18 行名称可读且金额带美元符号。复刻标题居中、条形较厚，选中圆点由橙色变为灰色，顶部浅色底和作者署名页脚有差异。默认两侧条形各自共享起点。",
+  "browser_actions_tested": false,
+  "remaining": "交互待实测。验证条形选择、清除后保留、恢复默认、四年切换及切换后的条形起点。Desktop 已有同版 LOADED 回执。"
+}

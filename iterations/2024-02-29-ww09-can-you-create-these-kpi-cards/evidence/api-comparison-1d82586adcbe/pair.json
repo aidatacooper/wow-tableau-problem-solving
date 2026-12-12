@@ -1,0 +1,107 @@
+{
+  "week": 9,
+  "replica_sha256": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+  "author_sha256": "531b5dd38b07f9327fdd86deae7410e8fe589c371edac1551046c9465f8eb5b7",
+  "source_receipts": [
+    "evidence/cloud-author-531b5dd38b07/receipt.json",
+    "evidence/cloud-replica-1d82586adcbe/receipt.json"
+  ],
+  "png_dimensions": [
+    [
+      1200,
+      600
+    ],
+    [
+      1200,
+      600
+    ]
+  ],
+  "all_pixels_identical": false,
+  "data": [
+    {
+      "export_key": "dashboard-summary",
+      "author_view": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+      "replica_view": "2024_02_28_WW09_KPI_Cards_Table_Calcs",
+      "author_rows": 3,
+      "replica_rows": 1,
+      "shared_columns": [
+        "Curr Profit",
+        "Curr Sales",
+        "Diff Profit %",
+        "Diff Sales %",
+        "Prev Profit",
+        "Prev Sales",
+        "Previous Period"
+      ],
+      "shared_column_rows_equal_with_multiplicity": false,
+      "matching_rows_on_shared_columns": 0,
+      "sample_author": {
+        "Curr Profit": "8,655.8269",
+        "Curr Sales": "85,175.0328",
+        "Diff Profit %": "-10.7%",
+        "Diff Sales %": "-28.1%",
+        "Prev Profit": "9,692.1037",
+        "Prev Sales": "118,454.505",
+        "Previous Period": "P11 Y2022/23"
+      },
+      "sample_replica": {
+        "Curr Profit": "8,656",
+        "Curr Sales": "85,175",
+        "Diff Profit %": "-10.7%",
+        "Diff Sales %": "-28.1%",
+        "Prev Profit": "9,692",
+        "Prev Sales": "118,455",
+        "Previous Period": "P11 Y2022/23"
+      }
+    },
+    {
+      "export_key": "period-totals",
+      "author_view": "Data",
+      "replica_view": "Data",
+      "author_rows": 144,
+      "replica_rows": 36,
+      "shared_columns": [
+        "Period",
+        "度量值",
+        "度量名称"
+      ],
+      "shared_column_rows_equal_with_multiplicity": false,
+      "matching_rows_on_shared_columns": 36,
+      "sample_author": {
+        "Period": "P1 Y2022/23",
+        "度量名称": "Sales",
+        "度量值": "44,259.214"
+      },
+      "sample_replica": {
+        "Period": "P1 Y2022/23",
+        "度量名称": "Sales",
+        "度量值": "44,259.214"
+      }
+    },
+    {
+      "export_key": "selected-kpis",
+      "author_view": "Data - Filtered",
+      "replica_view": "Data - Filtered",
+      "author_rows": 12,
+      "replica_rows": 9,
+      "shared_columns": [
+        "Previous Period",
+        "度量值",
+        "度量名称"
+      ],
+      "shared_column_rows_equal_with_multiplicity": false,
+      "matching_rows_on_shared_columns": 0,
+      "sample_author": {
+        "度量名称": "Sales",
+        "度量值": "85,175.0328",
+        "Previous Period": "P11 Y2022/23"
+      },
+      "sample_replica": {
+        "度量名称": "Curr Sales",
+        "度量值": "85,175.0328",
+        "Previous Period": "P11 Y2022/23"
+      }
+    }
+  ],
+  "browser_actions_tested": false
+}

@@ -1,0 +1,131 @@
+Country,Day,Event,ID,Medal,Athlete,Country,Event Detail,Notes,Count Medals By Country Per Day,INDEX(),Label : Medal per Day,SUM([Max Medal Count ])+1
+Great Britain,1,Cycling,5,Silver,Henderson,Great Britain,Women's Individual Time Trial,,2,2,2,19
+Great Britain,1,Diving,9,Bronze,Team,Great Britain,Women's Synchronised 3m Springboard,"Harper, Mew Jenson",2,1,,19
+Great Britain,2,Canoeing,51,Bronze,Woods,Great Britain,Women's K1 Canoe Slalom,,2,1,,19
+Great Britain,2,Swimming,81,Silver,Peaty,Great Britain,Men's 100m Breaststroke,,2,2,2,19
+Great Britain,3,Canoeing,90,Silver,Burgess,Great Britain,Men's C1 Slalom,,6,2,,19
+Great Britain,3,Cycling,115,Gold,Pidcock,Great Britain,Men's Mountain Bike Cross Country,,6,5,,19
+Great Britain,3,Diving,93,Silver,Team,Great Britain,Men's Synchronised 10m Platform,"Daley, Williams",6,3,,19
+Great Britain,3,Equestrian,95,Gold,Team,Great Britain,Mixed Eventing Team,,6,6,6,19
+Great Britain,3,Equestrian,100,Bronze,Collett,Great Britain,Mixed Eventing Individual,,6,1,,19
+Great Britain,3,Swimming,131,Silver,Richards,Great Britain,Men's 200m Freestyle,,6,4,,19
+Great Britain,4,Shooting,162,Gold,Hales,Great Britain,Men's Trap,,2,1,,19
+Great Britain,4,Swimming,177,Gold,Team,Great Britain,Men's 4x200m Freestyle Relay,"Guy, Dean, Richards, Scott",2,2,2,19
+Great Britain,5,Cycling,190,Silver,Reilly,Great Britain,Men's BMX Freestyle,,5,3,,19
+Great Britain,5,Diving,200,Bronze,Team,Great Britain,Women's Synchronised 10m Platform,"Toulson, Spendolini Sirieix",5,1,,19
+Great Britain,5,Rowing,215,Gold,Team,Great Britain,Women's Quadruple Sculls,,5,4,,19
+Great Britain,5,Triathlon,183,Gold,Yee,Great Britain,Men's Individual,,5,5,5,19
+Great Britain,5,Triathlon,238,Bronze,Potter,Great Britain,Women's Individual,,5,2,,19
+Great Britain,6,Rowing,264,Bronze,Team,Great Britain,Women Double Sculls,"Wilde, Hodgkins-Byrne",3,1,,19
+Great Britain,6,Rowing,270,Bronze,Team,Great Britain,Men's Coxless Fours,,3,2,,19
+Great Britain,6,Rowing,272,Silver,Team,Great Britain,Women's Coxless Fours,,3,3,3,19
+Great Britain,7,Diving,312,Bronze,Team,Great Britain,Men's Synchronised 3m Springboard,"Harding, Laugher",7,1,,19
+Great Britain,7,Equestrian,313,Gold,Team,Great Britain,Mixed Jumping Team,"Brash, Maher, Charles",7,5,,19
+Great Britain,7,Gymnastics,360,Gold,Page,Great Britain,Women's Trampoline,,7,6,,19
+Great Britain,7,Rowing,328,Silver,Team,Great Britain,Men's Coxless Pair,"Wynne-Griffith,  George",7,2,,19
+Great Britain,7,Rowing,336,Gold,Team,Great Britain,Women's Lightweight Double Sculls,"Craig, Grant",7,7,7,19
+Great Britain,7,Swimming,349,Silver,Proud,Great Britain,Men's 50m Freestyle,,7,3,,19
+Great Britain,7,Swimming,355,Silver,Scott,Great Britain,Men's 200m Individual Medley,,7,4,,19
+Great Britain,8,Athletics,386,Bronze,Team,Great Britain,Mixed 4x400m Relay,,6,1,,19
+Great Britain,8,Equestrian,398,Bronze,Team,Great Britain,Mixed Dressage Grand Prix Special Team,,6,2,,19
+Great Britain,8,Gymnastics,371,Bronze,Jarman,Great Britain,Men's Floor,,6,3,,19
+Great Britain,8,Rowing,417,Bronze,Team,Great Britain,Women's Eight,,6,4,,19
+Great Britain,8,Rowing,418,Gold,Team,Great Britain,Men's Eight,,6,6,6,19
+Great Britain,8,Sailing,344,Bronze,Wilson,Great Britain,Women's Windsurfing,,6,5,,19
+Great Britain,9,Equestrian,474,Bronze,Fry,Great Britain,Mixed Dressage Grand Prix Special Individual,,4,1,,19
+Great Britain,9,Golf,479,Silver,Fleetwood,Great Britain,Men's Round 4,,4,3,,19
+Great Britain,9,Gymnastics,459,Bronze,Hepworth,Great Britain,Men's Vault,,4,2,,19
+Great Britain,9,Shooting,485,Silver,Rutter,Great Britain,Women's Skeet,,4,4,4,19
+Great Britain,10,Athletics,529,Gold,Hodgkinson,Great Britain,Women's 800m,,5,4,,19
+Great Britain,10,Canoeing,545,Silver,Clarke,Great Britain,Men's Kayak Cross,,5,3,,19
+Great Britain,10,Canoeing,549,Bronze,Woods,Great Britain,Women's Kayak Cross,,5,1,,19
+Great Britain,10,Cycling,556,Gold,Team,Great Britain,Women's Track Team Sprint,,5,5,5,19
+Great Britain,10,Triathlon,561,Bronze,Team,Great Britain,Mixed Team Relay,"Yee, Taylor-Brown, Potter, Dickenson",5,2,,19
+Great Britain,11,Athletics,569,Silver,Kerr,Great Britain,Men's 1500m,,4,3,,19
+Great Britain,11,Boxing,800,Bronze,Richardson,Great Britain,Men's 71kg - Welterweight,,4,1,,19
+Great Britain,11,Cycling,597,Silver,Team,Great Britain,Men's Track Team Sprint,,4,4,4,19
+Great Britain,11,Skateboard,595,Bronze,Brown,Great Britain,Women's Park,,4,2,,19
+Great Britain,12,Athletics,623,Silver,Hudson-Smith,Great Britain,Men's 400m,,3,2,,19
+Great Britain,12,Cycling,657,Silver,Team,Great Britain,Men's Track Team Pursuit,,3,3,3,19
+Great Britain,12,Cycling,661,Bronze,Team,Great Britain,Women's Track Team Pursuit,,3,1,,19
+Great Britain,13,Cycling,743,Bronze,Finucane,Great Britain,Women's Track Keirin,,2,1,,19
+Great Britain,13,Sailing,721,Gold,Aldridge,Great Britain,Women's Kite Medal Series,,2,2,2,19
+Great Britain,14,Athletics,763,Silver,Team,Great Britain,Women's 4x100m Relay,,6,3,,19
+Great Britain,14,Athletics,770,Bronze,Team,Great Britain,Men's 4x100m Relay,,6,1,,19
+Great Britain,14,Athletics,778,Silver,Johnson-Thompson,Great Britain,Women's Heptathlon,,6,4,,19
+Great Britain,14,Climbing,832,Gold,Roberts,Great Britain,Men's Boulder/Lead,,6,6,6,19
+Great Britain,14,Cycling,851,Bronze,Carlin,Great Britain,Men's Track Sprint,,6,2,,19
+Great Britain,14,Cycling,853,Silver,Team,Great Britain,Women's Madison,"Evans, Barker",6,5,,19
+Great Britain,15,Athletics,896,Bronze,Bell,Great Britain,Women's 1500m,,6,1,,19
+Great Britain,15,Athletics,899,Bronze,Team,Great Britain,Men's 4x400m Relay,,6,2,,19
+Great Britain,15,Athletics,902,Bronze,Team,Great Britain,Women's 4x400m Relay,,6,3,,19
+Great Britain,15,Diving,939,Bronze,Williams,Great Britain,Men's 10m Platform,,6,4,,19
+Great Britain,15,Swimming,874,Silver,Team,Great Britain,Women's Synchro Duet Free Routine,"Thorpe, Shortman",6,5,,19
+Great Britain,15,Taekwondo,962,Silver,Cunningham,Great Britain,Men's 80kg+,,6,6,6,19
+Great Britain,16,Cycling,1016,Bronze,Finucane,Great Britain,Women's Sprint,,2,1,,19
+Great Britain,16,Weightlifting,1028,Bronze,Campbell,Great Britain,Women's 81kg+,,2,2,2,19
+Great Britain,1,Cycling,5,Silver,Henderson,Great Britain,Women's Individual Time Trial,,2,2,2,19
+Great Britain,1,Diving,9,Bronze,Team,Great Britain,Women's Synchronised 3m Springboard,"Harper, Mew Jenson",2,1,,19
+Great Britain,2,Canoeing,51,Bronze,Woods,Great Britain,Women's K1 Canoe Slalom,,2,1,,19
+Great Britain,2,Swimming,81,Silver,Peaty,Great Britain,Men's 100m Breaststroke,,2,2,2,19
+Great Britain,3,Canoeing,90,Silver,Burgess,Great Britain,Men's C1 Slalom,,6,2,,19
+Great Britain,3,Cycling,115,Gold,Pidcock,Great Britain,Men's Mountain Bike Cross Country,,6,5,,19
+Great Britain,3,Diving,93,Silver,Team,Great Britain,Men's Synchronised 10m Platform,"Daley, Williams",6,3,,19
+Great Britain,3,Equestrian,95,Gold,Team,Great Britain,Mixed Eventing Team,,6,6,6,19
+Great Britain,3,Equestrian,100,Bronze,Collett,Great Britain,Mixed Eventing Individual,,6,1,,19
+Great Britain,3,Swimming,131,Silver,Richards,Great Britain,Men's 200m Freestyle,,6,4,,19
+Great Britain,4,Shooting,162,Gold,Hales,Great Britain,Men's Trap,,2,1,,19
+Great Britain,4,Swimming,177,Gold,Team,Great Britain,Men's 4x200m Freestyle Relay,"Guy, Dean, Richards, Scott",2,2,2,19
+Great Britain,5,Cycling,190,Silver,Reilly,Great Britain,Men's BMX Freestyle,,5,3,,19
+Great Britain,5,Diving,200,Bronze,Team,Great Britain,Women's Synchronised 10m Platform,"Toulson, Spendolini Sirieix",5,1,,19
+Great Britain,5,Rowing,215,Gold,Team,Great Britain,Women's Quadruple Sculls,,5,4,,19
+Great Britain,5,Triathlon,183,Gold,Yee,Great Britain,Men's Individual,,5,5,5,19
+Great Britain,5,Triathlon,238,Bronze,Potter,Great Britain,Women's Individual,,5,2,,19
+Great Britain,6,Rowing,264,Bronze,Team,Great Britain,Women Double Sculls,"Wilde, Hodgkins-Byrne",3,1,,19
+Great Britain,6,Rowing,270,Bronze,Team,Great Britain,Men's Coxless Fours,,3,2,,19
+Great Britain,6,Rowing,272,Silver,Team,Great Britain,Women's Coxless Fours,,3,3,3,19
+Great Britain,7,Diving,312,Bronze,Team,Great Britain,Men's Synchronised 3m Springboard,"Harding, Laugher",7,1,,19
+Great Britain,7,Equestrian,313,Gold,Team,Great Britain,Mixed Jumping Team,"Brash, Maher, Charles",7,5,,19
+Great Britain,7,Gymnastics,360,Gold,Page,Great Britain,Women's Trampoline,,7,6,,19
+Great Britain,7,Rowing,328,Silver,Team,Great Britain,Men's Coxless Pair,"Wynne-Griffith,  George",7,2,,19
+Great Britain,7,Rowing,336,Gold,Team,Great Britain,Women's Lightweight Double Sculls,"Craig, Grant",7,7,7,19
+Great Britain,7,Swimming,349,Silver,Proud,Great Britain,Men's 50m Freestyle,,7,3,,19
+Great Britain,7,Swimming,355,Silver,Scott,Great Britain,Men's 200m Individual Medley,,7,4,,19
+Great Britain,8,Athletics,386,Bronze,Team,Great Britain,Mixed 4x400m Relay,,6,1,,19
+Great Britain,8,Equestrian,398,Bronze,Team,Great Britain,Mixed Dressage Grand Prix Special Team,,6,2,,19
+Great Britain,8,Gymnastics,371,Bronze,Jarman,Great Britain,Men's Floor,,6,3,,19
+Great Britain,8,Rowing,417,Bronze,Team,Great Britain,Women's Eight,,6,4,,19
+Great Britain,8,Rowing,418,Gold,Team,Great Britain,Men's Eight,,6,6,6,19
+Great Britain,8,Sailing,344,Bronze,Wilson,Great Britain,Women's Windsurfing,,6,5,,19
+Great Britain,9,Equestrian,474,Bronze,Fry,Great Britain,Mixed Dressage Grand Prix Special Individual,,4,1,,19
+Great Britain,9,Golf,479,Silver,Fleetwood,Great Britain,Men's Round 4,,4,3,,19
+Great Britain,9,Gymnastics,459,Bronze,Hepworth,Great Britain,Men's Vault,,4,2,,19
+Great Britain,9,Shooting,485,Silver,Rutter,Great Britain,Women's Skeet,,4,4,4,19
+Great Britain,10,Athletics,529,Gold,Hodgkinson,Great Britain,Women's 800m,,5,4,,19
+Great Britain,10,Canoeing,545,Silver,Clarke,Great Britain,Men's Kayak Cross,,5,3,,19
+Great Britain,10,Canoeing,549,Bronze,Woods,Great Britain,Women's Kayak Cross,,5,1,,19
+Great Britain,10,Cycling,556,Gold,Team,Great Britain,Women's Track Team Sprint,,5,5,5,19
+Great Britain,10,Triathlon,561,Bronze,Team,Great Britain,Mixed Team Relay,"Yee, Taylor-Brown, Potter, Dickenson",5,2,,19
+Great Britain,11,Athletics,569,Silver,Kerr,Great Britain,Men's 1500m,,4,3,,19
+Great Britain,11,Boxing,800,Bronze,Richardson,Great Britain,Men's 71kg - Welterweight,,4,1,,19
+Great Britain,11,Cycling,597,Silver,Team,Great Britain,Men's Track Team Sprint,,4,4,4,19
+Great Britain,11,Skateboard,595,Bronze,Brown,Great Britain,Women's Park,,4,2,,19
+Great Britain,12,Athletics,623,Silver,Hudson-Smith,Great Britain,Men's 400m,,3,2,,19
+Great Britain,12,Cycling,657,Silver,Team,Great Britain,Men's Track Team Pursuit,,3,3,3,19
+Great Britain,12,Cycling,661,Bronze,Team,Great Britain,Women's Track Team Pursuit,,3,1,,19
+Great Britain,13,Cycling,743,Bronze,Finucane,Great Britain,Women's Track Keirin,,2,1,,19
+Great Britain,13,Sailing,721,Gold,Aldridge,Great Britain,Women's Kite Medal Series,,2,2,2,19
+Great Britain,14,Athletics,763,Silver,Team,Great Britain,Women's 4x100m Relay,,6,3,,19
+Great Britain,14,Athletics,770,Bronze,Team,Great Britain,Men's 4x100m Relay,,6,1,,19
+Great Britain,14,Athletics,778,Silver,Johnson-Thompson,Great Britain,Women's Heptathlon,,6,4,,19
+Great Britain,14,Climbing,832,Gold,Roberts,Great Britain,Men's Boulder/Lead,,6,6,6,19
+Great Britain,14,Cycling,851,Bronze,Carlin,Great Britain,Men's Track Sprint,,6,2,,19
+Great Britain,14,Cycling,853,Silver,Team,Great Britain,Women's Madison,"Evans, Barker",6,5,,19
+Great Britain,15,Athletics,896,Bronze,Bell,Great Britain,Women's 1500m,,6,1,,19
+Great Britain,15,Athletics,899,Bronze,Team,Great Britain,Men's 4x400m Relay,,6,2,,19
+Great Britain,15,Athletics,902,Bronze,Team,Great Britain,Women's 4x400m Relay,,6,3,,19
+Great Britain,15,Diving,939,Bronze,Williams,Great Britain,Men's 10m Platform,,6,4,,19
+Great Britain,15,Swimming,874,Silver,Team,Great Britain,Women's Synchro Duet Free Routine,"Thorpe, Shortman",6,5,,19
+Great Britain,15,Taekwondo,962,Silver,Cunningham,Great Britain,Men's 80kg+,,6,6,6,19
+Great Britain,16,Cycling,1016,Bronze,Finucane,Great Britain,Women's Sprint,,2,1,,19
+Great Britain,16,Weightlifting,1028,Bronze,Campbell,Great Britain,Women's 81kg+,,2,2,2,19

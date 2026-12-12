@@ -1,0 +1,21 @@
+{
+  "key": "2024-W11",
+  "year": 2024,
+  "week": 11,
+  "sha256": "ba40593dceaa74991769f7021f6275d20ecbbafc957150a0adecabd94d0941cb",
+  "author_sha256": "5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959",
+  "author_view": "2024_03_13_WW11_Sales_By_State_Trellis_Advanced",
+  "replica_view": "Sales by State - Advanced",
+  "data_views": [
+    {
+      "name": "dashboard-summary",
+      "author": "2024_03_13_WW11_Sales_By_State_Trellis_Advanced",
+      "replica": "Sales by State - Advanced"
+    },
+    {
+      "name": "state-quarter",
+      "author": "Beginner",
+      "replica": "State Quarter Audit"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+schema_version: 1.1.0
+case_id: wow-2024-ww37-paris-olympics-2024-what-medals-did-each-country-win-each-day
+iteration_id: 2024-09-14-ww37-paris-olympics-2024-what-medals-did-each-country-win-each-day
+post: posts/2024-09-14-Paris_Olympics_2024_–_What_medals_did_each_country_win_each_day.html
+legacy_case_ids: {}
+article_date: '2024-09-14'
+challenge_year: 2024
+challenge_week: 37
+challenge_date: '2024-09-10'
+date_evidence:
+  article_date: Declared article publication date in iteration_id
+  challenge: Explicit challenge_year; week declared in iteration_id
+  challenge_date: Workout Wednesday 官方文章 17656，https://www.workout-wednesday.com/2024w37tab/
+source:
+  challenge:
+    url: https://www.workout-wednesday.com/2024w37tab/
+  article:
+    url: https://donnacoles.home.blog/2024/09/14/paris-olympics-2024-what-medals-did-each-country-win-each-day/
+    path: posts/2024-09-14-Paris_Olympics_2024_–_What_medals_did_each_country_win_each_day.html
+    sha256: 169636c79e501aeaf12ecec76d09affe2df290d5a4b66cfc70d47d96b7f53063
+  workbook:
+    url: https://public.tableau.com/views/2024_09_11_WW37_Medal_Unit_Chart/2024_09_11_Medal_Unit_Chart
+    filename: 2024_09_11_WW37_Medal_Unit_Chart.twbx
+    sha256: 06aa83947b9a8af81f25df39fb42b5b27489b2fc5c7294550b1e08cebb81495e
+    view: 2024_09_11_Medal_Unit_Chart
+verification_status: pending
+artifacts:
+  primary_workbook: outputs/replicated-workbook.twbx
+  cloud_author: outputs/cloud-author.png
+  cloud_replica: outputs/cloud-replica.png
+artifact_aliases: {}
+historical_artifacts: []
+evidence:
+- inputs/source-lock.json
+- evidence/author-data-reconciliation.json
+- evidence/pending-interactions.json
+- evidence/cwtwb-run-05.json
+- evidence/cloud-author-06aa83947b9a/receipt.json
+- evidence/cloud-replica-b5a9503fbdc7/receipt.json
+- evidence/api-comparison-b5a9503fbdc7/pair.json
+- evidence/api-review-b5a9503fbdc7.json
+- evidence/desktop-open-b5a9503fbdc7.json
+cwtwb:
+  tested_version: 0.28.0
+  runs:
+  - version: 0.28.0
+    result: blocked
+    evidence: evidence/cwtwb-run-01.json
+  - version: 0.28.0
+    result: blocked
+    evidence: evidence/cwtwb-run-02.json
+  - version: 0.28.0
+    result: workaround
+    evidence: evidence/cwtwb-run-03.json
+  - version: 0.28.0
+    result: workaround
+    evidence: evidence/cwtwb-run-04.json
+  - version: 0.28.0
+    result: workaround
+    evidence: evidence/cwtwb-run-05.json
+analysis_status: completed
+functional_status: partial
+visual_status: acceptable_delta
+cwtwb_result: workaround
+inputs:
+  source_lock: inputs/source-lock.json
+  data_files:
+  - inputs/federated_1umyf9v07ikbnm190w1h80.hyper
+  - inputs/sports/archery.png
+  - inputs/sports/athletics.png
+  - inputs/sports/badminton.png
+  - inputs/sports/basketball.png
+  - inputs/sports/boxing.png
+  - inputs/sports/breaking.png
+  - inputs/sports/canoeing.png
+  - inputs/sports/climbing.png
+  - inputs/sports/cycling.png
+  - inputs/sports/diving.png
+  - inputs/sports/equestrian.png
+  - inputs/sports/fencing.png
+  - inputs/sports/football.png
+  - inputs/sports/golf.png
+  - inputs/sports/gymnastics.png
+  - inputs/sports/handball.png
+  - inputs/sports/hockey.png
+  - inputs/sports/judo.png
+  - inputs/sports/pentathlon.png
+  - inputs/sports/rowing.png
+  - inputs/sports/rugby.png
+  - inputs/sports/sailing.png
+  - inputs/sports/shooting.png
+  - inputs/sports/skateboard.png
+  - inputs/sports/surfing.png
+  - inputs/sports/swimming.png
+  - inputs/sports/table_tennis.png
+  - inputs/sports/taekwondo.png
+  - inputs/sports/tennis.png
+  - inputs/sports/triathlon.png
+  - inputs/sports/volleyball.png
+  - inputs/sports/waterpolo.png
+  - inputs/sports/weightlifting.png
+  - inputs/sports/wrestling.png
+acceptance:
+- id: input-grain
+  description: 核对全部 1,044 条底层记录及国家日粒度排名、合计、标签，并检查三个代表队。
+  mode: automated
+- id: native-structure
+  description: 核对 Tableau XSD、默认面板、筛选、轴、双层标记、颜色、图标和提示字段。
+  mode: automated
+- id: country-interaction
+  description: 在原生下拉框切换 Great Britain、Albania、USA 后还原，核对奖牌明细及固定画框。
+  mode: manual
+  evidence: evidence/pending-interactions.json
+- id: hover-and-visual
+  description: 实际悬停个人和团队奖牌，核对提示信息、默认渲染、标记与导出。
+  mode: manual
+  evidence: evidence/pending-interactions.json
+- id: desktop-file-open
+  mode: manual
+  description: 在 Tableau Desktop 打开冻结 TWBX，并取得同一进程的加载完成日志。
+  status: passed
+  evidence: evidence/desktop-open-b5a9503fbdc7.json
+remaining_work:
+- 实测 Albania、USA、切回 Great Britain，确认 16 天和纵轴范围保持稳定。
+- 实测单人和团体奖牌悬停提示。
+workarounds:
+- 用锁定 Hyper 窗口计算物化每日位置和标签，按全局最大值生成固定反向纵轴。
+capability_gaps: []
+related_cwtwb_issues: []

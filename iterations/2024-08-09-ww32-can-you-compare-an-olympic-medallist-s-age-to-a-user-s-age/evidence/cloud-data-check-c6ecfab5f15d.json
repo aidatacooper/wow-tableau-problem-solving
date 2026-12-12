@@ -1,0 +1,200 @@
+{
+  "key": "2024-W32",
+  "sha256": "c6ecfab5f15db48e98d0918906d74931860839941296597bdbd5a8cbd3cb8d6b",
+  "author_sha256": "bbb52a30566df12f52a8b775f7d30fadd5b44c70d2bd8784335e243b479cb75a",
+  "image_sha256": [
+    "3e7df14fb9d9c1eb5f1e56184b4f0dce37d934a43b6cf8f8205d3358c579b1dd",
+    "6f7da1d0eaaf796ed1db142a806a35dc2982fc074355edab30cc7ad1de0c2b63"
+  ],
+  "result": "acceptable_delta",
+  "summary": "两张 2400×4000 原图均按相同顺序呈现 35 个项目、金银铜堆叠、逐项目年龄摘要、阈值 42 起灰区及 542 人。复刻的字体粗细、部分面板间距与页脚署名方式有差异。",
+  "data": {
+    "summary": "锁定 Hyper 两端均对上 35 项×6 指标共 210 键，Rugby 铜牌平均为空且图上显示 0。两端仪表板 CSV 各 5,906 行，覆盖首排五项，依照项目、年龄、年份、赛事、奖牌、姓名对账并核对记录数。复刻阈值审计和作者仪表板字段均为 542。",
+    "files": [
+      "evidence/cloud-data-check-c6ecfab5f15d.json"
+    ]
+  },
+  "remaining": [
+    "实测年龄 41、43、73、42 的人数与灰区同步。",
+    "悬停金、银、铜标记，核对运动员、年龄、年份和赛事。"
+  ],
+  "cloud_only_acceptance": [
+    "cloud-default"
+  ],
+  "desktop": "evidence/desktop-open-c6ecfab5f15d.json",
+  "pair": "evidence/api-comparison-c6ecfab5f15d/pair.json",
+  "locked_inputs": [
+    {
+      "archive_path": "Data/Extracts/federated_057fa551arnodm1b1u10o0.hyper",
+      "file": "inputs/federated_057fa551arnodm1b1u10o0.hyper",
+      "bytes": 917504,
+      "sha256": "b2bd6c8369a0445d3d8b263544c7883685517ec9fed5701d40777f3e5e85bbe1"
+    }
+  ],
+  "captures": {
+    "author": {
+      "workbook_id": "13363463-35ef-45ef-9de5-cbfe66971eb1",
+      "image": {
+        "name": "2024_08_07_WW32_Olympic_Medal_Ages",
+        "id": "9a58d4e1-ee03-47d8-9af3-ac84c5e78db4",
+        "size": [
+          2400,
+          4000
+        ],
+        "path": "evidence/cloud-author-bbb52a30566d/default.png",
+        "sha256": "3e7df14fb9d9c1eb5f1e56184b4f0dce37d934a43b6cf8f8205d3358c579b1dd",
+        "bytes": 500392,
+        "thumbnail_colors": 549,
+        "near_blank": false
+      },
+      "tables": {
+        "sheet-1": {
+          "name": "Data",
+          "id": "84fafeb2-b637-41a7-8a07-03cc09d56d52",
+          "columns": [
+            "Sport",
+            "度量名称",
+            "度量值",
+            "Row"
+          ],
+          "rows": 210,
+          "bytes": 8218,
+          "sha256": "af94dd0710323444e117e07e70eab7fb4ad6f23fc8c9aa06d1d1ac47c476cab1",
+          "path": "evidence/cloud-author-bbb52a30566d/sheet-1.csv"
+        },
+        "dashboard-summary": {
+          "name": "2024_08_07_WW32_Olympic_Medal_Ages",
+          "id": "9a58d4e1-ee03-47d8-9af3-ac84c5e78db4",
+          "columns": [
+            "Age",
+            "Event",
+            "Heading - Medal Age",
+            "Heading - Young | Old",
+            "Heading: Age per Medal",
+            "Medal",
+            "Name",
+            "Sport",
+            "Year",
+            "Summer Olympic Medalists 计数",
+            "pAge",
+            "Tooltip: Bronze",
+            "Tooltip: Gold",
+            "Tooltip: Silver",
+            "Ref Line - Oldest Age",
+            "Total Medals at Age+",
+            "Row"
+          ],
+          "rows": 5906,
+          "bytes": 976436,
+          "sha256": "b5335565a801083a0f2848415c45eafd0c78c2a25807bb32883632182d5c72bf",
+          "path": "evidence/cloud-author-bbb52a30566d/dashboard-summary.csv"
+        },
+        "sport-age-statistics": {
+          "name": "Data",
+          "id": "84fafeb2-b637-41a7-8a07-03cc09d56d52",
+          "columns": [
+            "Sport",
+            "度量名称",
+            "度量值",
+            "Row"
+          ],
+          "rows": 210,
+          "bytes": 8218,
+          "sha256": "af94dd0710323444e117e07e70eab7fb4ad6f23fc8c9aa06d1d1ac47c476cab1",
+          "path": "evidence/cloud-author-bbb52a30566d/sheet-1.csv"
+        }
+      }
+    },
+    "replica": {
+      "workbook_id": "5c48ae26-4db8-4503-96fb-f202e28783d8",
+      "image": {
+        "name": "Olympic Medallist Ages",
+        "id": "cd4f2054-6976-4cac-9403-af0fef09b95c",
+        "size": [
+          2400,
+          4000
+        ],
+        "path": "evidence/cloud-replica-c6ecfab5f15d/default.png",
+        "sha256": "6f7da1d0eaaf796ed1db142a806a35dc2982fc074355edab30cc7ad1de0c2b63",
+        "bytes": 492900,
+        "thumbnail_colors": 547,
+        "near_blank": false
+      },
+      "tables": {
+        "dashboard-summary": {
+          "name": "Olympic Medallist Ages",
+          "id": "cd4f2054-6976-4cac-9403-af0fef09b95c",
+          "columns": [
+            "Age Range Heading",
+            "Average Heading",
+            "Event",
+            "Medal",
+            "Medal Heading",
+            "Name",
+            "Olympic Year",
+            "Plot Age",
+            "Sport",
+            "Medal 计数",
+            "最大值 Medal Stack",
+            "最大值 Oldest Medallist",
+            "最小值 Age Threshold",
+            "最小值 Athletes at Age or Later"
+          ],
+          "rows": 5906,
+          "bytes": 927279,
+          "sha256": "7f8bc812decd640dd6d148706098f847dcae279396ecc2809a3531a69140d815",
+          "path": "evidence/cloud-replica-c6ecfab5f15d/dashboard-summary.csv"
+        },
+        "sport-age-statistics": {
+          "name": "Data",
+          "id": "af490010-1ad8-47d7-bde8-6c8ccf3c5b35",
+          "columns": [
+            "Row",
+            "Sport",
+            "度量名称",
+            "度量值"
+          ],
+          "rows": 210,
+          "bytes": 8218,
+          "sha256": "e40dfaa7698793e4ab410aa33851ff638c80818eabf181c6a47fcb542f58e2a6",
+          "path": "evidence/cloud-replica-c6ecfab5f15d/sport-age-statistics.csv"
+        },
+        "threshold-audit": {
+          "name": "Threshold Audit",
+          "id": "f00623fc-6ae9-4ebb-a2c2-24510823a9fe",
+          "columns": [
+            "度量名称",
+            "度量值"
+          ],
+          "rows": 1,
+          "bytes": 52,
+          "sha256": "fabd18c733f1492bf1506538898e15708c6c157ea2b9f5c7094cdf1572ad46d8",
+          "path": "evidence/cloud-replica-c6ecfab5f15d/threshold-audit.csv"
+        }
+      }
+    }
+  },
+  "reconciliation": {
+    "source_rows": 33583,
+    "known_ages": 32899,
+    "stats_keys_per_side": 210,
+    "dashboard_mark_keys_per_side": 5906,
+    "dashboard_source_records_per_side": 5906,
+    "dashboard_sports": [
+      "Archery",
+      "Athletics",
+      "Badminton",
+      "Baseball",
+      "Basketball"
+    ],
+    "maximum_age": 72,
+    "unique_names_at_threshold": {
+      "41": 623,
+      "42": 542,
+      "43": 461,
+      "73": 0
+    },
+    "rounding": "年龄为整数，平均值向下截断，极值与人数精确；空年龄缺省，空奖牌平均显示 0。",
+    "export_gap": "两端默认仪表板 CSV 都只覆盖第一排；其余 30 项有统计表但缺逐标记的双边下载导出。"
+  }
+}

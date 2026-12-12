@@ -1,0 +1,23 @@
+{
+  "sdk": {
+    "version": "0.28.0",
+    "source": "PyPI stable wheel for pinned version",
+    "wheel_filename": "cwtwb-0.28.0-py3-none-any.whl",
+    "wheel_sha256": "dd8fb1c4a7a1828ba6c102afa5bc13f90dc7c959c58cde608d2de0a830a05225",
+    "verified_installed_package_files": 83,
+    "record_sha256": "062468bc9a0782fa2277984c279758f8c5d8a9dc0cb5f9969d21bf13b395ca68",
+    "import_path": "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Lib\\site-packages\\cwtwb\\__init__.py",
+    "python": "C:\\Users\\imgwho\\Desktop\\project\\wow-2022-next20-20261130\\.venv-stable\\Scripts\\python.exe",
+    "git_sha": null,
+    "dirty": null
+  },
+  "recorded_at": "2026-12-01T19:22:50.115134+00:00",
+  "result": "blocked",
+  "invocation": "python.exe -I -B -X utf8 build_replication.py --output probe-01.twbx",
+  "verification_command": null,
+  "artifact": null,
+  "sha256": null,
+  "results": {
+    "build": "失败：Hyper 表名需以 TableName(schema, table) 指定，tooltip 的 pane_index 从 0 开始。"
+  }
+}

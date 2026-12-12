@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-02",
+  "source_workbook": {
+    "filename": "2024_08_07_WW32_Olympic_Medal_Ages.twbx",
+    "bytes": 458195,
+    "sha256": "bbb52a30566df12f52a8b775f7d30fadd5b44c70d2bd8784335e243b479cb75a",
+    "url": "https://public.tableau.com/views/2024_08_07_WW32_Olympic_Medal_Ages/2024_08_07_WW32_Olympic_Medal_Ages"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_057fa551arnodm1b1u10o0.hyper",
+      "file": "inputs/federated_057fa551arnodm1b1u10o0.hyper",
+      "bytes": 917504,
+      "sha256": "b2bd6c8369a0445d3d8b263544c7883685517ec9fed5701d40777f3e5e85bbe1"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

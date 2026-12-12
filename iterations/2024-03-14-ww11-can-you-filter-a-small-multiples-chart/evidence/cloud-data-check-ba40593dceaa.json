@@ -1,0 +1,304 @@
+{
+  "key": "2024-W11",
+  "sha256": "ba40593dceaa74991769f7021f6275d20ecbbafc957150a0adecabd94d0941cb",
+  "author_sha256": "5febbb65e6a67c0520d6add339acaec0f78bbaacbaecce7bec96fbdf89aaa959",
+  "image_sha256": [
+    "cebf5c2835da87a9fba67acb393e5340de1feb5078a54505807ab0b9afbbfa21",
+    "5c18a3ce5c9846c82e135a9de6504efe9b721ae2ec8424fcd93219e4664c83e6"
+  ],
+  "result": "acceptable_delta",
+  "summary": "两张原图的九州面板顺序、折线走势、阈值线、越线红点和末季色带一致。复刻改用单项参数、连续日期轴及美元分位，并加州名。",
+  "data": {
+    "summary": "默认两侧各覆盖 144 个州季度。作者 Advanced 每键四行，复刻默认每键两行。作者 Beginner 提供 598 个有订单的键，复刻审计提供含 186 个补零的 784 键。 作者 Advanced 的补零行阈值和色带字段留空，其他记录提供同一面板的阈值和带日期。可比销售、阈值、红点、参考带与面板位置均在导出精度内吻合。",
+    "files": [
+      "evidence/cloud-data-check-ba40593dceaa.json",
+      "evidence/cloud-author-5febbb65e6a6/sheet-2.csv",
+      "evidence/cloud-author-5febbb65e6a6/dashboard-summary.csv",
+      "evidence/cloud-replica-ba40593dceaa/dashboard-summary.csv",
+      "evidence/cloud-replica-ba40593dceaa/state-quarter.csv"
+    ]
+  },
+  "remaining": [
+    "实测 Urgent、All、Non-Urgent 切换及复位，检查红点和零点悬停。"
+  ],
+  "cloud_only_acceptance": [
+    "default-render"
+  ],
+  "identity": {
+    "marker_sha256": "aefce96fa4dd380cdb5f0c8bc08ced51593c726fdbc257ac6d3eb6d6c3fd4fa7",
+    "desktop": {
+      "path": "evidence/desktop-open-ba40593dceaa.json",
+      "result": "LOADED",
+      "pid": 14296
+    },
+    "pair": "evidence/api-comparison-ba40593dceaa/pair.json",
+    "roles": [
+      {
+        "workbook_id": "51164feb-bf63-43cd-a317-d6df7d741205",
+        "default_image": {
+          "name": "2024_03_13_WW11_Sales_By_State_Trellis_Advanced",
+          "id": "0bdcbd34-7237-43ea-8a6f-007e3f6d621d",
+          "size": [
+            2000,
+            2000
+          ],
+          "path": "evidence/cloud-author-5febbb65e6a6/default.png",
+          "sha256": "cebf5c2835da87a9fba67acb393e5340de1feb5078a54505807ab0b9afbbfa21",
+          "bytes": 303051,
+          "thumbnail_colors": 333,
+          "near_blank": false
+        },
+        "tables": {
+          "sheet-2": {
+            "name": "Beginner",
+            "id": "a75d2bcf-8ef1-4a90-929f-141544d3a1ec",
+            "columns": [
+              "Quarter Date",
+              "State/Province",
+              "Quarter Date",
+              "Cols",
+              "Rows",
+              "Sales Modified"
+            ],
+            "rows": 1196,
+            "bytes": 51478,
+            "sha256": "4e299b9181d94624c2eda76f0c78c18cd496676b22b884b3e810dc37753f068b",
+            "path": "evidence/cloud-author-5febbb65e6a6/sheet-2.csv"
+          },
+          "dashboard-summary": {
+            "name": "2024_03_13_WW11_Sales_By_State_Trellis_Advanced",
+            "id": "0bdcbd34-7237-43ea-8a6f-007e3f6d621d",
+            "columns": [
+              "State/Province",
+              "Order Date 所在季度",
+              "Ref Band Max",
+              "Ref Band Min",
+              "Sort",
+              "Threshold",
+              "Above Threshold Sales",
+              "Cols",
+              "Rows",
+              "Sales Modified With 0"
+            ],
+            "rows": 576,
+            "bytes": 41502,
+            "sha256": "d68924cc6d69451fa07d56bcbcff5edc7dda3edb505aaca2c23f5b78d89f79ec",
+            "path": "evidence/cloud-author-5febbb65e6a6/dashboard-summary.csv"
+          },
+          "state-quarter": {
+            "name": "Beginner",
+            "id": "a75d2bcf-8ef1-4a90-929f-141544d3a1ec",
+            "columns": [
+              "Quarter Date",
+              "State/Province",
+              "Quarter Date",
+              "Cols",
+              "Rows",
+              "Sales Modified"
+            ],
+            "rows": 1196,
+            "bytes": 51478,
+            "sha256": "4e299b9181d94624c2eda76f0c78c18cd496676b22b884b3e810dc37753f068b",
+            "path": "evidence/cloud-author-5febbb65e6a6/sheet-2.csv"
+          }
+        },
+        "crosstab": null
+      },
+      {
+        "workbook_id": "949268a4-af21-459e-a377-141f01b49c83",
+        "default_image": {
+          "name": "Sales by State - Advanced",
+          "id": "cdef4c2e-1b38-46a7-85fc-5e75a8e4c933",
+          "size": [
+            2000,
+            2000
+          ],
+          "path": "evidence/cloud-replica-ba40593dceaa/default.png",
+          "sha256": "5c18a3ce5c9846c82e135a9de6504efe9b721ae2ec8424fcd93219e4664c83e6",
+          "bytes": 320917,
+          "thumbnail_colors": 294,
+          "near_blank": false
+        },
+        "tables": {
+          "dashboard-summary": {
+            "name": "Sales by State - Advanced",
+            "id": "cdef4c2e-1b38-46a7-85fc-5e75a8e4c933",
+            "columns": [
+              "Panel Column",
+              "Panel Row",
+              "State",
+              "Quarter 所在季度",
+              "最大值 Band End",
+              "最小值 Band Start",
+              "最小值 Threshold",
+              "Panel Caption",
+              "Above Threshold Sales",
+              "Sales Modified"
+            ],
+            "rows": 288,
+            "bytes": 19795,
+            "sha256": "3edf3cc59eb9e0dc209fb69822d321763ac911b614ba8fa74afc37e4d22c3b24",
+            "path": "evidence/cloud-replica-ba40593dceaa/dashboard-summary.csv"
+          },
+          "state-quarter": {
+            "name": "State Quarter Audit",
+            "id": "b27de231-02b1-4f76-8861-2505a2f361e8",
+            "columns": [
+              "Quarter Key",
+              "State",
+              "Urgency",
+              "度量名称",
+              "度量值"
+            ],
+            "rows": 4704,
+            "bytes": 236817,
+            "sha256": "31dbac06d6b9db1443ab0dac7601b99623887d28e2d7449c1b5ad3108e49769c",
+            "path": "evidence/cloud-replica-ba40593dceaa/state-quarter.csv"
+          }
+        },
+        "crosstab": null
+      }
+    ],
+    "locked_inputs": [
+      {
+        "archive_path": "Data/TableauTemp/TEMP_17tuy841at6g7t1b1jj7w0c0k14p.hyper",
+        "file": "inputs/TEMP_17tuy841at6g7t1b1jj7w0c0k14p.hyper",
+        "bytes": 262144,
+        "sha256": "3a9599b231451b0731b67d61f3b883fd71672e02f7dda7355566a46932f607c6"
+      }
+    ]
+  },
+  "checks": {
+    "author_advanced": {
+      "rows": 576,
+      "keys": 144,
+      "rows_per_key": {
+        "4": 144
+      },
+      "max_absolute_delta": {
+        "Sales Modified With 0": 6.76e-12,
+        "Threshold": 3.6361090909091e-10,
+        "Cols": 0.0,
+        "Rows": 0.0,
+        "Above Threshold Sales": 3.448e-12
+      },
+      "rounded_rows": {
+        "Sales Modified With 0": 316,
+        "Threshold": 488,
+        "Cols": 0,
+        "Rows": 0,
+        "Above Threshold Sales": 56
+      }
+    },
+    "replica_default": {
+      "rows": 288,
+      "keys": 144,
+      "rows_per_key": {
+        "2": 144
+      },
+      "max_absolute_delta": {
+        "Sales Modified": 0.005000000000006,
+        "最小值 Threshold": 0.0048000000001802,
+        "Panel Column": 0.0,
+        "Panel Row": 0.0,
+        "Above Threshold Sales": 0.0039999999999578
+      },
+      "rounded_rows": {
+        "Sales Modified": 158,
+        "最小值 Threshold": 288,
+        "Panel Column": 0,
+        "Panel Row": 0,
+        "Above Threshold Sales": 28
+      }
+    },
+    "author_beginner": {
+      "rows": 1196,
+      "keys": 598,
+      "rows_per_key": {
+        "2": 598
+      },
+      "max_absolute_delta": {
+        "Sales Modified": 1e-11
+      },
+      "rounded_rows": {
+        "Sales Modified": 858
+      }
+    },
+    "replica_audit": {
+      "rows": 4704,
+      "keys": 4704,
+      "rows_per_key": {
+        "1": 4704
+      },
+      "max_absolute_delta": {
+        "度量值": 4.6141384615385e-10
+      },
+      "rounded_rows": {
+        "度量值": 1197
+      }
+    },
+    "source_orders": 9994,
+    "default_padded_keys": 22,
+    "observed_keys": 598,
+    "padded_keys": 186,
+    "adjusted_sales_total": "8278516.92630000006621335",
+    "default_adjusted_sales_total": "1592543.0130000000200929",
+    "urgent_states": [
+      {
+        "state": "Colorado",
+        "threshold": "40135.147500000002512125",
+        "latest": "41749.8900000000034480",
+        "above_count": 3
+      },
+      {
+        "state": "Minnesota",
+        "threshold": "26191.223750000000142",
+        "latest": "31638.200000000000060",
+        "above_count": 3
+      },
+      {
+        "state": "New Jersey",
+        "threshold": "26398.449499999999687125",
+        "latest": "43080.499999999999640",
+        "above_count": 3
+      },
+      {
+        "state": "Maryland",
+        "threshold": "33865.03285714285691285714286",
+        "latest": "47341.30000000000120",
+        "above_count": 2
+      },
+      {
+        "state": "Nebraska",
+        "threshold": "13572.59999999999942727272727",
+        "latest": "33859.10",
+        "above_count": 2
+      },
+      {
+        "state": "New Mexico",
+        "threshold": "7972.536666666666728333333333",
+        "latest": "11257.42000000000010",
+        "above_count": 2
+      },
+      {
+        "state": "Rhode Island",
+        "threshold": "17631.6251999999998198",
+        "latest": "27845.400",
+        "above_count": 2
+      },
+      {
+        "state": "Louisiana",
+        "threshold": "16758.23636363636361090909091",
+        "latest": "39199.80",
+        "above_count": 1
+      },
+      {
+        "state": "New York",
+        "threshold": "38859.5338750000008492375",
+        "latest": "49620.6639999999999578",
+        "above_count": 1
+      }
+    ],
+    "errors": []
+  }
+}

@@ -1,0 +1,117 @@
+schema_version: 1.1.0
+case_id: wow-2024-ww35-advanced-parameter-set-action
+iteration_id: 2024-08-27-ww35-advanced-parameter-set-action
+post: posts/2024-08-27-official-2024-w35.html
+legacy_case_ids: {}
+article_date: '2024-08-27'
+challenge_year: 2024
+challenge_week: 35
+challenge_date: '2024-08-27'
+date_evidence:
+  article_date: Declared article publication date in iteration_id
+  challenge: Explicit challenge_year; week declared in iteration_id
+  challenge_date: Workout Wednesday 官方文章 17614，https://www.workout-wednesday.com/2024w35tab/
+source:
+  challenge:
+    url: https://www.workout-wednesday.com/2024w35tab/
+  article:
+    url: https://www.workout-wednesday.com/2024w35tab/
+    path: posts/2024-08-27-official-2024-w35.html
+    sha256: 84e0e462646cc22f18c445c5afc58d20da285e18c7cb15b0f88d9d53be73dd95
+  workbook:
+    url: https://public.tableau.com/views/WOW2024W35/WOW2024W35?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+    filename: WOW2024W35.twbx
+    sha256: f567623837af3354976bf4664ccca7a8a27ee48d9b582402df83428165b1b380
+    view: WOW2024 W35
+verification_status: pending
+artifacts:
+  primary_workbook: outputs/replicated-workbook.twbx
+  cloud_author: outputs/cloud-author.png
+  cloud_replica: outputs/cloud-replica.png
+artifact_aliases: {}
+historical_artifacts:
+- path: outputs/baseline-14e0a21b4e3e.twbx
+  role: probe
+  note: 上一轮 Cloud 默认截图和数值审阅所用的工作簿，SHA-256 14e0a21b4e3e8882b0c0d37620450021e7327a1aea0078ffa2ebb8cc0b602638。
+evidence:
+- inputs/source-lock.json
+- evidence/stable-c79526ac3600.json
+- evidence/stable-14e0a21b4e3e.json
+- evidence/comparison-spec.json
+- evidence/stable-revision-5e23c8618da4.json
+- evidence/baseline-14e0a21b4e3e-comparison-spec.json
+- evidence/cloud-author-f567623837af/receipt.json
+- evidence/cloud-replica-5e23c8618da4/receipt.json
+- evidence/api-comparison-5e23c8618da4/pair.json
+- evidence/api-review-5e23c8618da4.json
+- evidence/desktop-open-5e23c8618da4.json
+notes:
+- 0.26.0 记录是未执行的 intake 模板，原样保存在本周工作区。
+- 作者 CSV 已与锁定的原始订单独立核对。
+cwtwb:
+  tested_version: 0.28.0
+  runs:
+  - version: 0.28.0
+    result: blocked
+    evidence: evidence/stable-c79526ac3600.json
+  - version: 0.28.0
+    result: pass
+    evidence: evidence/stable-14e0a21b4e3e.json
+  - version: 0.28.0
+    result: pass
+    evidence: evidence/stable-revision-5e23c8618da4.json
+analysis_status: completed
+functional_status: partial
+visual_status: acceptable_delta
+cwtwb_result: pass
+inputs:
+  source_lock: inputs/source-lock.json
+  data_files:
+  - inputs/TEMP_19m9di80b8plck13ldfop0710x91.hyper
+  - inputs/year-subcategory-display.hyper
+acceptance:
+- id: locked-data
+  description: 原始与衍生 Hyper 指纹符合输入锁，包内 Hyper 与衍生输入一致。
+  mode: automated
+- id: yearly-sales
+  description: 独立复算四个年份各 17 个子类别，衍生表两区金额逐项一致。
+  mode: automated
+- id: default-model
+  description: 默认模型选择 2024 年 Furnishings，17 条排名明细及一个顶部候选；Phones 为第一名。
+  mode: automated
+- id: native-controls
+  description: 900 × 700 单表仪表板含 Year 单选、原生集合动作及绑定的固定轴。
+  mode: automated
+- id: desktop-open
+  description: 在 Tableau Desktop 打开冻结包并确认首屏和全部 18 行。
+  mode: manual
+  evidence: evidence/stable-revision-5e23c8618da4.json
+- id: bar-selection
+  description: 点击 Phones、Paper 等条形，验证只新增一个顶部对照、原排名不变，两处均变橙色。
+  mode: manual
+  evidence: evidence/stable-revision-5e23c8618da4.json
+- id: clear-and-reset
+  description: 清除选区后保留当次选中项，恢复初始状态后回到 2024 年 Furnishings。
+  mode: manual
+  evidence: evidence/stable-revision-5e23c8618da4.json
+- id: year-filter
+  description: 切换 2021、2022、2023 年并回到 2024 年，核对总额、排序和各年一致的条形起点。
+  mode: manual
+  evidence: evidence/stable-revision-5e23c8618da4.json
+- id: cloud-pair
+  description: 配对核对作者与复刻默认图、17 个子类别销售额及顶部对照。 检查默认视图的完整子类别名称与整美元金额标签。
+  mode: manual
+  evidence: evidence/stable-revision-5e23c8618da4.json
+- id: display-labels
+  mode: automated
+  description: 核对完整子类别标题的字段级宽度及带美元符号的整美元条形标签。
+- id: desktop-file-open
+  mode: manual
+  description: 在 Tableau Desktop 打开冻结 TWBX，并取得同一进程的加载完成日志。
+  status: passed
+  evidence: evidence/desktop-open-5e23c8618da4.json
+remaining_work:
+- 实测条形选择、清除后保留、恢复默认、四年切换及切换后的条形起点。
+workarounds: []
+capability_gaps: []
+related_cwtwb_issues: []

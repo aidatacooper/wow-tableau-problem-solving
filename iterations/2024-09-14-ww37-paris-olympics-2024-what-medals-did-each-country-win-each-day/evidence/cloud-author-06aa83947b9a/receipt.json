@@ -1,0 +1,63 @@
+{
+  "role": "author",
+  "year": 2024,
+  "week": 37,
+  "key": "2024-W37",
+  "sha256": "06aa83947b9a8af81f25df39fb42b5b27489b2fc5c7294550b1e08cebb81495e",
+  "captured_at": "2026-12-01T17:44:45.116463+00:00",
+  "browser_interaction_executed": false,
+  "tables": {
+    "dashboard-summary": {
+      "name": "2024_09_11_Medal_Unit_Chart",
+      "id": "7dc4e0c4-4bbc-464a-9181-7a504ca8b941",
+      "columns": [
+        "Country",
+        "Day",
+        "Event",
+        "ID",
+        "Medal",
+        "Athlete",
+        "Country",
+        "Event Detail",
+        "Notes",
+        "Count Medals By Country Per Day",
+        "INDEX()",
+        "Label : Medal per Day",
+        "SUM([Max Medal Count ])+1"
+      ],
+      "rows": 130,
+      "bytes": 12012,
+      "sha256": "9463864dd81d30e42c7fb0042a9a0a780731f00f618e553e7d8464f09b38682a",
+      "path": "evidence/cloud-author-06aa83947b9a/dashboard-summary.csv"
+    }
+  },
+  "workbook_id": "009bffdf-a53b-40e2-b717-b322b51fcd24",
+  "workbook_name": "wow-batch-20261201-2024-W37-author-06aa83947b9a8af81f25df39fb42b5b27489b2fc5c7294550b1e08cebb81495e",
+  "workbook_url": "https://10ax.online.tableau.com/#/site/cooperwh/workbooks/3301333",
+  "project": "default",
+  "views": [
+    {
+      "name": "2024_09_11_Medal_Unit_Chart",
+      "id": "7dc4e0c4-4bbc-464a-9181-7a504ca8b941",
+      "content_url": "wow-batch-20261201-2024-W37-author-06aa83947b9a8af81f25df39fb42b5b27489b2fc5c7294550b1e08cebb81495e/sheets/2024_09_11_Medal_Unit_Chart"
+    }
+  ],
+  "image": {
+    "name": "2024_09_11_Medal_Unit_Chart",
+    "id": "7dc4e0c4-4bbc-464a-9181-7a504ca8b941",
+    "size": [
+      2000,
+      1600
+    ],
+    "path": "evidence/cloud-author-06aa83947b9a/default.png",
+    "sha256": "1bc4395a1579999a8959e26ea6b93beb6e5a8e34932ccc5686a0250f0c27f9c1",
+    "bytes": 201624,
+    "thumbnail_colors": 356,
+    "near_blank": false
+  },
+  "requested_view": "2024_09_11_Medal_Unit_Chart",
+  "missing_requested_data_views": [],
+  "result": "default_image_and_csv_captured",
+  "updated_at": "2026-12-01T19:26:10.772796+00:00",
+  "additional_images": {}
+}
