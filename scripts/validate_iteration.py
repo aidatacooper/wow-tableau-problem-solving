@@ -361,6 +361,16 @@ def run_case_scripts_isolated(case_dir: Path) -> None:
         accepted_manifest = cloud_manifest.read_bytes() if cloud_manifest.exists() else None
         if accepted_manifest is not None:
             cloud_manifest.unlink()
+        # The batch receipt identifies the archived workbook, never a fresh build.
+        marker = scratch_case / 'evidence/batch-ready.json'
+        receipt = marker.read_bytes() if marker.is_file() else None
+        if receipt is not None:
+            frozen = yaml.safe_load((scratch_case / 'case.yaml').read_bytes())
+            primary = frozen['artifacts']['primary_workbook']
+            package = case_file(scratch_case, primary, 'Frozen workbook is missing')
+            if json.loads(receipt).get('sha256') != sha256(package):
+                raise AssertionError('Frozen workbook differs from batch-ready.json')
+            marker.unlink()
         # A no-op builder must not accidentally verify a copied accepted workbook.
         for artifact in (scratch_case / "outputs").rglob("*"):
             if artifact.is_file() and artifact.suffix.lower() in WORKBOOK_SUFFIXES:
@@ -385,6 +395,8 @@ def run_case_scripts_isolated(case_dir: Path) -> None:
             shutil.copy2(source, destination)
             temporary_aliases.append(destination)
         run_case_script(scratch_case, "verify_replication.py")
+        if receipt is not None:
+            marker.write_bytes(receipt)
         if accepted_manifest is not None:
             cloud_manifest.write_bytes(accepted_manifest)
         for alias in temporary_aliases:
@@ -463,7 +475,11 @@ def validate_iteration(case_dir: Path, run_scripts: bool = True) -> None:
     validate_unique_identity(case_dir, case)
     validate_source_lock(case_dir, case)
     validate_builder_boundary(case_dir, enforce_public_sdk=public_sdk_boundary_required(case))
-    if run_scripts:
+    if run_scripts and (case_dir / 'evidence/batch-ready.json').is_file():
+        run_case_scripts_isolated(case_dir)
+        validate_workbook_schema(case_dir, case)
+        run_case_script(case_dir, 'verify_replication.py')
+    elif run_scripts:
         run_case_script(case_dir, "build_replication.py")
         validate_workbook_schema(case_dir, case)
         run_case_script(case_dir, "verify_replication.py")

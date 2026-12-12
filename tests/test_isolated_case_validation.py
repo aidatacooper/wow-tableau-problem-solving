@@ -77,6 +77,30 @@ class IsolatedCaseValidationTests(unittest.TestCase):
                 validation.run_case_scripts_isolated(case)
             self.assertEqual(manifest.read_bytes(), b"accepted hash-bound capture")
 
+    def test_batch_receipt_checked_before_isolated_build(self):
+        with tempfile.TemporaryDirectory() as directory:
+            case = self.make_case(Path(directory))
+            package = case / 'outputs/replicated-workbook.twbx'
+            (case / 'case.yaml').write_text('artifacts:\n  primary_workbook: outputs/replicated-workbook.twbx\n')
+            marker = case / 'evidence/batch-ready.json'
+            marker.parent.mkdir()
+            marker.write_text('{"sha256":"wrong"}')
+            with patch.object(validation, 'run_case_script') as runner:
+                with self.assertRaisesRegex(AssertionError, 'batch-ready'):
+                    validation.run_case_scripts_isolated(case)
+                runner.assert_not_called()
+            marker.write_text('{"sha256":"' + validation.sha256(package) + '"}')
+
+            def build(scratch, filename):
+                self.assertFalse((scratch / 'evidence/batch-ready.json').exists())
+                raise RuntimeError('stopped in scratch')
+
+            with patch.object(validation, 'run_case_script', side_effect=build):
+                with self.assertRaisesRegex(RuntimeError, 'stopped in scratch'):
+                    validation.run_case_scripts_isolated(case)
+            self.assertTrue(marker.is_file())
+            self.assertEqual(package.read_bytes(), b'accepted Cloud workbook')
+
     def test_no_op_builder_cannot_pass_using_accepted_primary(self):
         with tempfile.TemporaryDirectory() as directory:
             case = self.make_case(Path(directory))
