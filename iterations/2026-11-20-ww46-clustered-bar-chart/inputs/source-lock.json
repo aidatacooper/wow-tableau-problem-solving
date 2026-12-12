@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2026_11_18_WW46_Clustered_Bar_Chart.twbx",
+    "bytes": 65462,
+    "sha256": "b119117728154e10ada55e2a29734369217e1e0dd66f6230bb16901560b02ca6",
+    "url": "https://public.tableau.com/views/2026_11_18_WW46_Clustered_Bar_Chart/2026_11_18_WW46_Clustered_Bar_Chart"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Orders (Sample - Superstore).hyper",
+      "file": "inputs/Orders (Sample - Superstore).hyper",
+      "bytes": 262144,
+      "sha256": "3cfe77584a38d482b3da8fcba6d0d09a0eb711fd8654cf48ccb28132590d055a"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

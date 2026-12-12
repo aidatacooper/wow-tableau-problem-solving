@@ -1,0 +1,52 @@
+{
+  "captured_at": "2026-12-12T12:53:20.992351+00:00",
+  "browser_interaction_executed": false,
+  "sha256": "d27e7c7897c570639eebbd5e074e7c58bec1f81ccb9a4c25193ed4e3ac56c424",
+  "author_sha256": "b119117728154e10ada55e2a29734369217e1e0dd66f6230bb16901560b02ca6",
+  "exports": [
+    {
+      "role": "replica",
+      "view": "Monthly Sales",
+      "name": "wow-native-20261212-46-replica-d27e7c7897c57063",
+      "filters": {},
+      "png": {
+        "file": "cloud-replica.png",
+        "sha256": "9fe90416b72129125a09b7a2c9c6bf713effbfa426f1c635077b10d9f88746ef"
+      },
+      "csv": {
+        "file": "cloud-replica.csv",
+        "sha256": "acb7dcdf7d437ba2b121e645b88fed1bb95040db312bccaddcac46be5f95900f"
+      }
+    },
+    {
+      "role": "replica",
+      "view": "Monthly Sales",
+      "name": "wow-native-20261212-46-replica-d27e7c7897c57063",
+      "filters": {
+        "Year": "2025"
+      },
+      "png": {
+        "file": "cloud-replica-2025.png",
+        "sha256": "eda260179bdfe1dc7b5a29503edd6699cf16b64e50c0002a38d82c4a007e2d3f"
+      },
+      "csv": {
+        "file": "cloud-replica-2025.csv",
+        "sha256": "26b407febd2d5a11a3e69cd7e09b84a046a3a9ce21617375f2cbfd839e9df10e"
+      }
+    },
+    {
+      "role": "author",
+      "view": "2026_11_18_WW46_Clustered_Bar_Chart",
+      "name": "wow-native-20261212-46-author-b119117728154e10",
+      "filters": {},
+      "png": {
+        "file": "cloud-author.png",
+        "sha256": "ffc1271126f1c7445d389760595d612f4dd14b323033a34433752b4fbde86280"
+      },
+      "csv": {
+        "file": "cloud-author.csv",
+        "sha256": "45dbf42c365211caffd0fc48198726532835dfba176f9147c4b7cd78f9d7ab6e"
+      }
+    }
+  ]
+}

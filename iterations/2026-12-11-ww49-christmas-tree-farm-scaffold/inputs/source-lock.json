@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2026_12_09_WW49-Christmas_Tree_Farm_Sales.twbx",
+    "bytes": 18739,
+    "sha256": "a8daec725aa19d0618d73267831dc34e6041539cd538624215621bf06ade3d95",
+    "url": "https://public.tableau.com/views/2026_12_09_WW49-Christmas_Tree_Farm_Sales/2026_12_09_WW49_Christmas_Tree_Farm_Sales"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/tree_scaffold.csv+ (Multiple Connections).hyper",
+      "file": "inputs/tree_scaffold.csv+ (Multiple Connections).hyper",
+      "bytes": 65536,
+      "sha256": "3e160489366b933af6426e042e1393f532f141ff746bb5f5b2d94b948054773b"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

@@ -1,0 +1,72 @@
+schema_version: 1.1.0
+case_id: wow-2026-ww22-super-bowl-performance-gantt
+iteration_id: 2026-06-07-ww22-super-bowl-performance-gantt
+post: https://donnacoles.home.blog/2026/06/07/fun-with-gantt-charts/
+legacy_case_ids: {}
+article_date: '2026-06-07'
+challenge_year: 2026
+challenge_week: 22
+challenge_date: '2026-06-04'
+date_evidence:
+  article_date: Declared article publication date in iteration_id
+  challenge: 作者包名含 WW22，按该编号归档。官方标题与作者视图写第 23 周，文章 URL 为 2026w32tab，发布日期为 6 月 4 日。以文章和工作簿唯一地址区分同周其他题目。
+  challenge_date: Explicit official challenge publication date and URL
+source:
+  challenge:
+    url: https://www.workout-wednesday.com/2026w32tab/
+  article:
+    url: https://donnacoles.home.blog/2026/06/07/fun-with-gantt-charts/
+    path: null
+    sha256: null
+  workbook:
+    url: https://public.tableau.com/views/2026_06_03_WW22_Super_Bowl_Performance_Gantt/2026_06_03_WW23_Super_Bowl_Performance_Gantt
+    filename: 2026_06_03_WW22_Super_Bowl_Performance_Gantt.twbx
+    sha256: ff79aa0994caeda4fe61e84de0d6508260b4dac036b81cbd51549e6dee13e712
+    view: 2026_06_03_WW23_Super_Bowl_Performance_Gantt
+verification_status: pending
+artifacts:
+  primary_workbook: outputs/replicated-workbook.twbx
+  cloud_author: outputs/cloud-author.png
+  cloud_replica: outputs/cloud-replica.png
+artifact_aliases: {}
+historical_artifacts: []
+evidence:
+- inputs/source-lock.json
+- evidence/rest.json
+- evidence/batch-ready.json
+- evidence/stable.json
+notes:
+- 作者包名含 WW22，按该编号归档。官方标题与作者视图写第 23 周，文章 URL 为 2026w32tab，发布日期为 6 月 4 日。以文章和工作簿唯一地址区分同周其他题目。
+- 60 届比赛中首届没有总分线。其余 59 届逐年核对编号及差额，29 届高于总分线，30 届低于总分线。
+cwtwb:
+  tested_version: 0.28.0
+  runs:
+  - version: 0.28.0
+    result: pass
+    evidence: evidence/stable.json
+analysis_status: completed
+functional_status: partial
+visual_status: acceptable_delta
+cwtwb_result: pass
+inputs:
+  source_lock: inputs/source-lock.json
+  data_files:
+  - inputs/(Super Bowl by the Numbers).hyper
+acceptance:
+- id: native-model
+  mode: automated
+  description: 将比分拆成两队得分并求和，减去赛前总分线。左侧用有符号甘特条和箭头表示起止，右侧在统一零点比较差额。
+- id: cloud-data
+  mode: automated
+  description: 60 届比赛中首届没有总分线。其余 59 届逐年核对编号及差额，29 届高于总分线，30 届低于总分线。
+- id: web
+  mode: manual
+  description: 悬停左右两图，核对比赛、比分和差额。
+  status: pending
+  evidence: analysis.md
+remaining_work:
+- 悬停左右两图，核对比赛、比分和差额。
+- Desktop 打开待验。
+workarounds: []
+capability_gaps: []
+related_cwtwb_issues: []

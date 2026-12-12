@@ -1,0 +1,36 @@
+{
+  "captured_at": "2026-12-12T13:06:07.706039+00:00",
+  "browser_interaction_executed": false,
+  "sha256": "7955bb959eccba24eb9815136bfdd1eaf9436e357ef21809c01124869f218bfc",
+  "author_sha256": "3c1bd239853b55bbe25d34fdde353bdb254816e4ecedd11269d879b4a6059c24",
+  "exports": [
+    {
+      "role": "replica",
+      "view": "Regional sales",
+      "name": "wow-native-20261212-44-replica-7955bb959eccba24",
+      "filters": {},
+      "png": {
+        "file": "cloud-replica.png",
+        "sha256": "d9b467b5c97f196711cf8bd67e32ca626bd053a14d7ab1948307fced963c1c3e"
+      },
+      "csv": {
+        "file": "cloud-replica.csv",
+        "sha256": "7725076de07062c9b2b18cab58ea09b5154626099ac825fbc8c8f89720ec7d24"
+      }
+    },
+    {
+      "role": "author",
+      "view": "2026_11_04_WW44_Map_Layer_Bar_Chart",
+      "name": "wow-native-20261212-44-author-3c1bd239853b55bb",
+      "filters": {},
+      "png": {
+        "file": "cloud-author.png",
+        "sha256": "13e4b96de7f4d0bf7df558729d126130f6766ddccf6fd203eac1d9816921961c"
+      },
+      "csv": {
+        "file": "cloud-author.csv",
+        "sha256": "d9dd2013c085e23f7f4b53d303a27deb55f4c1616e31cbf55b78e7820a13fde6"
+      }
+    }
+  ]
+}

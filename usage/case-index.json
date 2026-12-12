@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "generated_from": "iterations/*/case.yaml",
-  "active_case_count": 153,
+  "active_case_count": 158,
   "legacy_case_ids": {
     "donna-2019-07-18-63877b35d19a": "wow-2019-ww29-high-orders",
     "donna-2019-07-25-59a0a144b25b": "wow-2019-ww30-navigation-kpi",
@@ -8684,6 +8684,60 @@
       "tested_sdk_version": "0.29.0a4"
     },
     {
+      "case_id": "wow-2025-ww30-highlight-a-treemap",
+      "legacy_case_ids": {},
+      "iteration_id": "2025-07-26-ww30-highlight-a-treemap",
+      "article_date": "2025-07-26",
+      "challenge_year": 2025,
+      "challenge_week": 30,
+      "challenge_date": null,
+      "date_evidence": {
+        "article_date": "Declared article publication date in iteration_id",
+        "challenge": "沿用作者 2025 年第 30 周工作簿编号。作者回访的是 2017 年第 12 周题目，没有用旧题日期代替本次发布日期。",
+        "challenge_date": "Unknown; verify official publication date before filling"
+      },
+      "source": {
+        "challenge": {
+          "url": "https://www.workout-wednesday.com/2017w12tab/"
+        },
+        "article": {
+          "url": "https://donnacoles.home.blog/2025/07/26/can-you-highlight-a-treemap/",
+          "path": null,
+          "sha256": null
+        },
+        "workbook": {
+          "url": "https://public.tableau.com/views/2025_07_23_WW30_Highlight_TreeMap/2025_07_23_WW30_Highlight_Treemap",
+          "filename": "2025_07_23_WW30_Highlight_TreeMap.twbx",
+          "sha256": "24d654bb16318e108aca2332ea3ca056ed9fd9ca934b4196be30bd7504883792",
+          "view": "2025_07_23_WW30_Highlight_Treemap"
+        }
+      },
+      "functional_status": "partial",
+      "visual_status": "acceptable_delta",
+      "verification_status": "pending",
+      "cwtwb_result": "workaround",
+      "artifacts": {
+        "primary_workbook": "outputs/replicated-workbook.twbx",
+        "cloud_author": "outputs/cloud-author.png",
+        "cloud_replica": "outputs/cloud-replica.png"
+      },
+      "artifact_aliases": {},
+      "historical_artifacts": [],
+      "evidence": [
+        "inputs/source-lock.json",
+        "evidence/rest.json",
+        "evidence/batch-ready.json",
+        "evidence/stable.json"
+      ],
+      "notes": [
+        "沿用作者 2025 年第 30 周工作簿编号。作者回访的是 2017 年第 12 周题目，没有用旧题日期代替本次发布日期。",
+        "17 个子类别与作者 CSV 的美元整数一致。Bookcases 为 $115,361，Phones 为 $331,843。"
+      ],
+      "metadata": "iterations/2025-07-26-ww30-highlight-a-treemap/case.yaml",
+      "metadata_contract": "1.1.0",
+      "tested_sdk_version": "0.28.0"
+    },
+    {
       "case_id": "wow-2025-ww45-population-pyramid",
       "legacy_case_ids": {},
       "iteration_id": "2025-11-07-ww45-population-pyramid",
@@ -9262,6 +9316,60 @@
       "tested_sdk_version": "0.27.1"
     },
     {
+      "case_id": "wow-2026-ww22-super-bowl-performance-gantt",
+      "legacy_case_ids": {},
+      "iteration_id": "2026-06-07-ww22-super-bowl-performance-gantt",
+      "article_date": "2026-06-07",
+      "challenge_year": 2026,
+      "challenge_week": 22,
+      "challenge_date": "2026-06-04",
+      "date_evidence": {
+        "article_date": "Declared article publication date in iteration_id",
+        "challenge": "作者包名含 WW22，按该编号归档。官方标题与作者视图写第 23 周，文章 URL 为 2026w32tab，发布日期为 6 月 4 日。以文章和工作簿唯一地址区分同周其他题目。",
+        "challenge_date": "Explicit official challenge publication date and URL"
+      },
+      "source": {
+        "challenge": {
+          "url": "https://www.workout-wednesday.com/2026w32tab/"
+        },
+        "article": {
+          "url": "https://donnacoles.home.blog/2026/06/07/fun-with-gantt-charts/",
+          "path": null,
+          "sha256": null
+        },
+        "workbook": {
+          "url": "https://public.tableau.com/views/2026_06_03_WW22_Super_Bowl_Performance_Gantt/2026_06_03_WW23_Super_Bowl_Performance_Gantt",
+          "filename": "2026_06_03_WW22_Super_Bowl_Performance_Gantt.twbx",
+          "sha256": "ff79aa0994caeda4fe61e84de0d6508260b4dac036b81cbd51549e6dee13e712",
+          "view": "2026_06_03_WW23_Super_Bowl_Performance_Gantt"
+        }
+      },
+      "functional_status": "partial",
+      "visual_status": "acceptable_delta",
+      "verification_status": "pending",
+      "cwtwb_result": "pass",
+      "artifacts": {
+        "primary_workbook": "outputs/replicated-workbook.twbx",
+        "cloud_author": "outputs/cloud-author.png",
+        "cloud_replica": "outputs/cloud-replica.png"
+      },
+      "artifact_aliases": {},
+      "historical_artifacts": [],
+      "evidence": [
+        "inputs/source-lock.json",
+        "evidence/rest.json",
+        "evidence/batch-ready.json",
+        "evidence/stable.json"
+      ],
+      "notes": [
+        "作者包名含 WW22，按该编号归档。官方标题与作者视图写第 23 周，文章 URL 为 2026w32tab，发布日期为 6 月 4 日。以文章和工作簿唯一地址区分同周其他题目。",
+        "60 届比赛中首届没有总分线。其余 59 届逐年核对编号及差额，29 届高于总分线，30 届低于总分线。"
+      ],
+      "metadata": "iterations/2026-06-07-ww22-super-bowl-performance-gantt/case.yaml",
+      "metadata_contract": "1.1.0",
+      "tested_sdk_version": "0.28.0"
+    },
+    {
       "case_id": "wow-2026-ww25-difference-from-selected-sales",
       "legacy_case_ids": {},
       "iteration_id": "2026-06-30-ww25-difference-from-selected-sales",
@@ -9770,6 +9878,168 @@
       "metadata": "iterations/2026-09-26-ww38-can-you-create-an-embedded-categorised-dashboard-portal/case.yaml",
       "metadata_contract": "1.1.0",
       "tested_sdk_version": "0.26.0"
+    },
+    {
+      "case_id": "wow-2026-ww44-map-layer-bar-chart",
+      "legacy_case_ids": {},
+      "iteration_id": "2026-11-06-ww44-map-layer-bar-chart",
+      "article_date": "2026-11-06",
+      "challenge_year": 2026,
+      "challenge_week": 44,
+      "challenge_date": "2026-11-03",
+      "date_evidence": {
+        "article_date": "Declared article publication date in iteration_id",
+        "challenge": "使用官方 2026 年第 44 周题面和作者两表 Hyper。",
+        "challenge_date": "Explicit official challenge publication date and URL"
+      },
+      "source": {
+        "challenge": {
+          "url": "https://www.workout-wednesday.com/2026w44tab/"
+        },
+        "article": {
+          "url": "https://donnacoles.home.blog/2026/11/06/can-you-use-map-layers-to-build-this-bar-chart/",
+          "path": null,
+          "sha256": null
+        },
+        "workbook": {
+          "url": "https://public.tableau.com/views/2026_11_04_WW44_Map_Layer_Bar_Chart/2026_11_04_WW44_Map_Layer_Bar_Chart",
+          "filename": "2026_11_04_WW44_Map_Layer_Bar_Chart.twbx",
+          "sha256": "3c1bd239853b55bbe25d34fdde353bdb254816e4ecedd11269d879b4a6059c24",
+          "view": "2026_11_04_WW44_Map_Layer_Bar_Chart"
+        }
+      },
+      "functional_status": "partial",
+      "visual_status": "acceptable_delta",
+      "verification_status": "pending",
+      "cwtwb_result": "workaround",
+      "artifacts": {
+        "primary_workbook": "outputs/replicated-workbook.twbx",
+        "cloud_author": "outputs/cloud-author.png",
+        "cloud_replica": "outputs/cloud-replica.png"
+      },
+      "artifact_aliases": {},
+      "historical_artifacts": [],
+      "evidence": [
+        "inputs/source-lock.json",
+        "evidence/rest.json",
+        "evidence/batch-ready.json",
+        "evidence/stable.json"
+      ],
+      "notes": [
+        "使用官方 2026 年第 44 周题面和作者两表 Hyper。",
+        "四个地区均有三块多边形和一个锚点。West $740K、East $692K、Central $503K、South $392K 与作者一致。"
+      ],
+      "metadata": "iterations/2026-11-06-ww44-map-layer-bar-chart/case.yaml",
+      "metadata_contract": "1.1.0",
+      "tested_sdk_version": "0.28.0"
+    },
+    {
+      "case_id": "wow-2026-ww46-clustered-bar-chart",
+      "legacy_case_ids": {},
+      "iteration_id": "2026-11-20-ww46-clustered-bar-chart",
+      "article_date": "2026-11-20",
+      "challenge_year": 2026,
+      "challenge_week": 46,
+      "challenge_date": "2026-11-17",
+      "date_evidence": {
+        "article_date": "Declared article publication date in iteration_id",
+        "challenge": "使用 2023 至 2026 年 Sample Superstore。",
+        "challenge_date": "Explicit official challenge publication date and URL"
+      },
+      "source": {
+        "challenge": {
+          "url": "https://www.workout-wednesday.com/2026w46tab/"
+        },
+        "article": {
+          "url": "https://donnacoles.home.blog/2026/11/20/can-you-build-a-clustered-bar-chart/",
+          "path": null,
+          "sha256": null
+        },
+        "workbook": {
+          "url": "https://public.tableau.com/views/2026_11_18_WW46_Clustered_Bar_Chart/2026_11_18_WW46_Clustered_Bar_Chart",
+          "filename": "2026_11_18_WW46_Clustered_Bar_Chart.twbx",
+          "sha256": "b119117728154e10ada55e2a29734369217e1e0dd66f6230bb16901560b02ca6",
+          "view": "2026_11_18_WW46_Clustered_Bar_Chart"
+        }
+      },
+      "functional_status": "partial",
+      "visual_status": "acceptable_delta",
+      "verification_status": "pending",
+      "cwtwb_result": "pass",
+      "artifacts": {
+        "primary_workbook": "outputs/replicated-workbook.twbx",
+        "cloud_author": "outputs/cloud-author.png",
+        "cloud_replica": "outputs/cloud-replica.png"
+      },
+      "artifact_aliases": {},
+      "historical_artifacts": [],
+      "evidence": [
+        "inputs/source-lock.json",
+        "evidence/rest.json",
+        "evidence/batch-ready.json",
+        "evidence/stable.json"
+      ],
+      "notes": [
+        "使用 2023 至 2026 年 Sample Superstore。",
+        "核对 48 个月、144 个类别金额。默认 2026 年 36 根柱与 12 个均值经过对账，切换到 2025 年仍有 12 个均值。"
+      ],
+      "metadata": "iterations/2026-11-20-ww46-clustered-bar-chart/case.yaml",
+      "metadata_contract": "1.1.0",
+      "tested_sdk_version": "0.28.0"
+    },
+    {
+      "case_id": "wow-2026-ww49-christmas-tree-farm-scaffold",
+      "legacy_case_ids": {},
+      "iteration_id": "2026-12-11-ww49-christmas-tree-farm-scaffold",
+      "article_date": "2026-12-11",
+      "challenge_year": 2026,
+      "challenge_week": 49,
+      "challenge_date": "2026-12-08",
+      "date_evidence": {
+        "article_date": "Declared article publication date in iteration_id",
+        "challenge": "使用原始 81 条销售记录和 7 条星期脚手架记录。",
+        "challenge_date": "Explicit official challenge publication date and URL"
+      },
+      "source": {
+        "challenge": {
+          "url": "https://www.workout-wednesday.com/2026w49tab/"
+        },
+        "article": {
+          "url": "https://donnacoles.home.blog/2026/12/11/can-you-scaffold/",
+          "path": null,
+          "sha256": null
+        },
+        "workbook": {
+          "url": "https://public.tableau.com/views/2026_12_09_WW49-Christmas_Tree_Farm_Sales/2026_12_09_WW49_Christmas_Tree_Farm_Sales",
+          "filename": "2026_12_09_WW49-Christmas_Tree_Farm_Sales.twbx",
+          "sha256": "a8daec725aa19d0618d73267831dc34e6041539cd538624215621bf06ade3d95",
+          "view": "2026_12_09_WW49_Christmas_Tree_Farm_Sales"
+        }
+      },
+      "functional_status": "partial",
+      "visual_status": "acceptable_delta",
+      "verification_status": "pending",
+      "cwtwb_result": "pass",
+      "artifacts": {
+        "primary_workbook": "outputs/replicated-workbook.twbx",
+        "cloud_author": "outputs/cloud-author.png",
+        "cloud_replica": "outputs/cloud-replica.png"
+      },
+      "artifact_aliases": {},
+      "historical_artifacts": [],
+      "evidence": [
+        "inputs/source-lock.json",
+        "evidence/rest.json",
+        "evidence/batch-ready.json",
+        "evidence/stable.json"
+      ],
+      "notes": [
+        "使用原始 81 条销售记录和 7 条星期脚手架记录。",
+        "六周共 42 个日期，空白交易日由白色圆点表示。16 个树种与高度组合的销量与作者一致。销量 3,350 棵，销售额 £209,699。"
+      ],
+      "metadata": "iterations/2026-12-11-ww49-christmas-tree-farm-scaffold/case.yaml",
+      "metadata_contract": "1.1.0",
+      "tested_sdk_version": "0.28.0"
     }
   ]
 }

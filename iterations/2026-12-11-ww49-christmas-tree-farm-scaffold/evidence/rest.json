@@ -1,0 +1,96 @@
+{
+  "captured_at": "2026-12-12T12:58:07.514253+00:00",
+  "browser_interaction_executed": false,
+  "sha256": "c059b531c36f9d484911599153d657b3865251b9425a880a2fb25e0586c88543",
+  "author_sha256": "a8daec725aa19d0618d73267831dc34e6041539cd538624215621bf06ade3d95",
+  "exports": [
+    {
+      "role": "replica",
+      "view": "Christmas Tree Farm",
+      "name": "wow-native-20261212-49-replica-c059b531c36f9d48",
+      "filters": {},
+      "png": {
+        "file": "cloud-replica.png",
+        "sha256": "402ded36e9aa34ab21deaef580c96cec0bc64b36abd077c954bf5d99d8d43ca7"
+      },
+      "csv": {
+        "file": "cloud-replica.csv",
+        "sha256": "b5e71930a87ce319d748cecd475762e254f4001f908d18828c7a0086bcac7d09"
+      },
+      "sheets": {
+        "Tree mix": {
+          "file": "cloud-replica-Tree-mix.csv",
+          "sha256": "518a365961e8410ef2e97b3fd8a04e2561b0b8056da94b7c2a5fd0b632ff986e"
+        },
+        "Nov": {
+          "file": "cloud-replica-Nov.csv",
+          "sha256": "7ba830d90094ec82dc1065e6feb43fdf0b148ab6cf813f48033dd326103bf295"
+        },
+        "Dec": {
+          "file": "cloud-replica-Dec.csv",
+          "sha256": "b5e71930a87ce319d748cecd475762e254f4001f908d18828c7a0086bcac7d09"
+        },
+        "Sales KPI": {
+          "file": "cloud-replica-Sales-KPI.csv",
+          "sha256": "9d1f6c6d5460ee0fb71b739426e1bfe043a9ab4681ae3b4b544e20889fe466cf"
+        },
+        "Units KPI": {
+          "file": "cloud-replica-Units-KPI.csv",
+          "sha256": "eb3a4bb951145426403b99153d8b3147c01161508b826d69f545acbd423f1b3d"
+        }
+      }
+    },
+    {
+      "role": "replica",
+      "view": "Christmas Tree Farm",
+      "name": "wow-native-20261212-49-replica-c059b531c36f9d48",
+      "filters": {
+        "pMetric": "Sales"
+      },
+      "png": {
+        "file": "cloud-replica-sales.png",
+        "sha256": "79e70d483729e5dfb302b312d7774faa6778714731e38a6633ba90c0f637b425"
+      },
+      "csv": {
+        "file": "cloud-replica-sales.csv",
+        "sha256": "b5e71930a87ce319d748cecd475762e254f4001f908d18828c7a0086bcac7d09"
+      },
+      "sheets": {
+        "Tree mix": {
+          "file": "cloud-replica-sales-Tree-mix.csv",
+          "sha256": "e1f4ff058f6ac5005b1956b70d46dc5782c675c492b9e4ac896ce8f24a4b35ef"
+        },
+        "Nov": {
+          "file": "cloud-replica-sales-Nov.csv",
+          "sha256": "7ba830d90094ec82dc1065e6feb43fdf0b148ab6cf813f48033dd326103bf295"
+        },
+        "Dec": {
+          "file": "cloud-replica-sales-Dec.csv",
+          "sha256": "b5e71930a87ce319d748cecd475762e254f4001f908d18828c7a0086bcac7d09"
+        },
+        "Sales KPI": {
+          "file": "cloud-replica-sales-Sales-KPI.csv",
+          "sha256": "9d1f6c6d5460ee0fb71b739426e1bfe043a9ab4681ae3b4b544e20889fe466cf"
+        },
+        "Units KPI": {
+          "file": "cloud-replica-sales-Units-KPI.csv",
+          "sha256": "eb3a4bb951145426403b99153d8b3147c01161508b826d69f545acbd423f1b3d"
+        }
+      }
+    },
+    {
+      "role": "author",
+      "view": "2026_12_09_WW49_Christmas_Tree_Farm_Sales",
+      "name": "wow-native-20261212-49-author-a8daec725aa19d06",
+      "filters": {},
+      "png": {
+        "file": "cloud-author.png",
+        "sha256": "d5674e19832f7956838ff10d71e488e0d47288c06fd47c87c7fe2604dd143e07"
+      },
+      "csv": {
+        "file": "cloud-author.csv",
+        "sha256": "67e5d3b53b7e7ca66a8839b3f841f83a9a103798333a435bbffdadf7289eb9d2"
+      }
+    }
+  ]
+}

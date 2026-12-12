@@ -1,0 +1,73 @@
+schema_version: 1.1.0
+case_id: wow-2025-ww30-highlight-a-treemap
+iteration_id: 2025-07-26-ww30-highlight-a-treemap
+post: https://donnacoles.home.blog/2025/07/26/can-you-highlight-a-treemap/
+legacy_case_ids: {}
+article_date: '2025-07-26'
+challenge_year: 2025
+challenge_week: 30
+challenge_date: null
+date_evidence:
+  article_date: Declared article publication date in iteration_id
+  challenge: 沿用作者 2025 年第 30 周工作簿编号。作者回访的是 2017 年第 12 周题目，没有用旧题日期代替本次发布日期。
+  challenge_date: Unknown; verify official publication date before filling
+source:
+  challenge:
+    url: https://www.workout-wednesday.com/2017w12tab/
+  article:
+    url: https://donnacoles.home.blog/2025/07/26/can-you-highlight-a-treemap/
+    path: null
+    sha256: null
+  workbook:
+    url: https://public.tableau.com/views/2025_07_23_WW30_Highlight_TreeMap/2025_07_23_WW30_Highlight_Treemap
+    filename: 2025_07_23_WW30_Highlight_TreeMap.twbx
+    sha256: 24d654bb16318e108aca2332ea3ca056ed9fd9ca934b4196be30bd7504883792
+    view: 2025_07_23_WW30_Highlight_Treemap
+verification_status: pending
+artifacts:
+  primary_workbook: outputs/replicated-workbook.twbx
+  cloud_author: outputs/cloud-author.png
+  cloud_replica: outputs/cloud-replica.png
+artifact_aliases: {}
+historical_artifacts: []
+evidence:
+- inputs/source-lock.json
+- evidence/rest.json
+- evidence/batch-ready.json
+- evidence/stable.json
+notes:
+- 沿用作者 2025 年第 30 周工作簿编号。作者回访的是 2017 年第 12 周题目，没有用旧题日期代替本次发布日期。
+- 17 个子类别与作者 CSV 的美元整数一致。Bookcases 为 $115,361，Phones 为 $331,843。
+cwtwb:
+  tested_version: 0.28.0
+  runs:
+  - version: 0.28.0
+    result: workaround
+    evidence: evidence/stable.json
+analysis_status: completed
+functional_status: partial
+visual_status: acceptable_delta
+cwtwb_result: workaround
+inputs:
+  source_lock: inputs/source-lock.json
+  data_files:
+  - inputs/Orders (Sample - Superstore).hyper
+acceptance:
+- id: native-model
+  mode: automated
+  description: 对 10,194 条明细按类别和子类别汇总。按三个类别的总额划分三个树图区，区内按销售额分配面积；三个参数动作共享 pSubCat，选择后切换颜色和金额。
+- id: cloud-data
+  mode: automated
+  description: 17 个子类别与作者 CSV 的美元整数一致。Bookcases 为 $115,361，Phones 为 $331,843。
+- id: web
+  mode: manual
+  description: 在三个分区点选并清除，检查高亮、金额、提示与选区。
+  status: pending
+  evidence: analysis.md
+remaining_work:
+- 在三个分区点选并清除，检查高亮、金额、提示与选区。
+- Desktop 打开待验。
+workarounds:
+- 使用三个分区固定类别位置，标题区增加显式参数控件。
+capability_gaps: []
+related_cwtwb_issues: []

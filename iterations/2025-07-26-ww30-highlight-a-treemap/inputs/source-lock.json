@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2025_07_23_WW30_Highlight_TreeMap.twbx",
+    "bytes": 50441,
+    "sha256": "24d654bb16318e108aca2332ea3ca056ed9fd9ca934b4196be30bd7504883792",
+    "url": "https://public.tableau.com/views/2025_07_23_WW30_Highlight_TreeMap/2025_07_23_WW30_Highlight_Treemap"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Orders (Sample - Superstore).hyper",
+      "file": "inputs/Orders (Sample - Superstore).hyper",
+      "bytes": 196608,
+      "sha256": "c2bc76a9489832785d233ff67b28418e09d3209ea3065141a581abdb9da732bb"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

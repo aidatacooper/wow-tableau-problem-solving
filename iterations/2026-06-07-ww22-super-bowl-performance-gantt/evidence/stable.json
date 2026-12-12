@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-12",
+  "channel": "PyPI stable",
+  "version": "0.28.0",
+  "import_path": "Lib\\site-packages\\cwtwb\\__init__.py",
+  "pypi_wheel_sha256": "dd8fb1c4a7a1828ba6c102afa5bc13f90dc7c959c58cde608d2de0a830a05225",
+  "sha256": "98602f7f59ca1d6c32cf6797ad1ab103856725239793052a2d0a34139bde9fa7",
+  "result": "pass",
+  "commands": [
+    "python build_replication.py",
+    "python verify_replication.py"
+  ],
+  "checks": {
+    "native-model": "passed",
+    "cloud-data": "passed",
+    "xsd": "passed",
+    "web": "pending",
+    "desktop": "not run"
+  }
+}

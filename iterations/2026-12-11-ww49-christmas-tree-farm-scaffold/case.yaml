@@ -1,0 +1,72 @@
+schema_version: 1.1.0
+case_id: wow-2026-ww49-christmas-tree-farm-scaffold
+iteration_id: 2026-12-11-ww49-christmas-tree-farm-scaffold
+post: https://donnacoles.home.blog/2026/12/11/can-you-scaffold/
+legacy_case_ids: {}
+article_date: '2026-12-11'
+challenge_year: 2026
+challenge_week: 49
+challenge_date: '2026-12-08'
+date_evidence:
+  article_date: Declared article publication date in iteration_id
+  challenge: 使用原始 81 条销售记录和 7 条星期脚手架记录。
+  challenge_date: Explicit official challenge publication date and URL
+source:
+  challenge:
+    url: https://www.workout-wednesday.com/2026w49tab/
+  article:
+    url: https://donnacoles.home.blog/2026/12/11/can-you-scaffold/
+    path: null
+    sha256: null
+  workbook:
+    url: https://public.tableau.com/views/2026_12_09_WW49-Christmas_Tree_Farm_Sales/2026_12_09_WW49_Christmas_Tree_Farm_Sales
+    filename: 2026_12_09_WW49-Christmas_Tree_Farm_Sales.twbx
+    sha256: a8daec725aa19d0618d73267831dc34e6041539cd538624215621bf06ade3d95
+    view: 2026_12_09_WW49_Christmas_Tree_Farm_Sales
+verification_status: pending
+artifacts:
+  primary_workbook: outputs/replicated-workbook.twbx
+  cloud_author: outputs/cloud-author.png
+  cloud_replica: outputs/cloud-replica.png
+artifact_aliases: {}
+historical_artifacts: []
+evidence:
+- inputs/source-lock.json
+- evidence/rest.json
+- evidence/batch-ready.json
+- evidence/stable.json
+notes:
+- 使用原始 81 条销售记录和 7 条星期脚手架记录。
+- 六周共 42 个日期，空白交易日由白色圆点表示。16 个树种与高度组合的销量与作者一致。销量 3,350 棵，销售额 £209,699。
+cwtwb:
+  tested_version: 0.28.0
+  runs:
+  - version: 0.28.0
+    result: pass
+    evidence: evidence/stable.json
+analysis_status: completed
+functional_status: partial
+visual_status: acceptable_delta
+cwtwb_result: pass
+inputs:
+  source_lock: inputs/source-lock.json
+  data_files:
+  - inputs/tree_scaffold.csv+ (Multiple Connections).hyper
+acceptance:
+- id: native-model
+  mode: automated
+  description: 在两个 Hyper 逻辑表上用常量键 1 = 1 建立关系。通过星期偏移计算显示日期，只有星期匹配才计入当日收入和销量。参数切换树种堆叠柱的数量与金额。
+- id: cloud-data
+  mode: automated
+  description: 六周共 42 个日期，空白交易日由白色圆点表示。16 个树种与高度组合的销量与作者一致。销量 3,350 棵，销售额 £209,699。
+- id: web
+  mode: manual
+  description: 切换数量和金额并复位，核对零值日、峰值日和树种提示。
+  status: pending
+  evidence: analysis.md
+remaining_work:
+- 切换数量和金额并复位，核对零值日、峰值日和树种提示。
+- Desktop 打开待验。
+workarounds: []
+capability_gaps: []
+related_cwtwb_issues: []

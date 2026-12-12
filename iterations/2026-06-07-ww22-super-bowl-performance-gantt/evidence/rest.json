@@ -1,0 +1,36 @@
+{
+  "captured_at": "2026-12-12T12:51:49.769901+00:00",
+  "browser_interaction_executed": false,
+  "sha256": "98602f7f59ca1d6c32cf6797ad1ab103856725239793052a2d0a34139bde9fa7",
+  "author_sha256": "ff79aa0994caeda4fe61e84de0d6508260b4dac036b81cbd51549e6dee13e712",
+  "exports": [
+    {
+      "role": "replica",
+      "view": "Super Bowl Performance",
+      "name": "wow-native-20261212-22-replica-98602f7f59ca1d6c",
+      "filters": {},
+      "png": {
+        "file": "cloud-replica.png",
+        "sha256": "20a12b997894ef92f07062c63965bdee61864a876ba9c5544e5d89886aed0b4b"
+      },
+      "csv": {
+        "file": "cloud-replica.csv",
+        "sha256": "aee4f0db05d7e7859183a287f5da5cbc88cb1d857efb905a37131e108b8eec86"
+      }
+    },
+    {
+      "role": "author",
+      "view": "2026_06_03_WW23_Super_Bowl_Performance_Gantt",
+      "name": "wow-native-20261212-22-author-ff79aa0994caeda4",
+      "filters": {},
+      "png": {
+        "file": "cloud-author.png",
+        "sha256": "e6e328045b6d36ea69e8129707f58c96487bf6c6352e2ecb1dee30ea5f71fc6a"
+      },
+      "csv": {
+        "file": "cloud-author.csv",
+        "sha256": "0445372b4f05fa53ebdf334f0fb4adbd2143f262dd684aebd3837d3ef5a9ba80"
+      }
+    }
+  ]
+}

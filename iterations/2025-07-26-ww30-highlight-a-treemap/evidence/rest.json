@@ -1,0 +1,88 @@
+{
+  "captured_at": "2026-12-12T12:53:39.783100+00:00",
+  "browser_interaction_executed": false,
+  "sha256": "c1fd69b16a0122fb377dfdb82cfe1d3545aceba7eab37e08d3ee34231b9e2568",
+  "author_sha256": "24d654bb16318e108aca2332ea3ca056ed9fd9ca934b4196be30bd7504883792",
+  "exports": [
+    {
+      "role": "replica",
+      "view": "Highlighted Treemap",
+      "name": "wow-native-20261212-30-replica-c1fd69b16a0122fb",
+      "filters": {},
+      "png": {
+        "file": "cloud-replica.png",
+        "sha256": "5fd3d365b6458ac6c94abcaf14b4ee14b5e49d996fa9409034d504d7b11cac99"
+      },
+      "csv": {
+        "file": "cloud-replica.csv",
+        "sha256": "595b8b97c0af73b20d8cfcc31a73cdb6ff05dbceeee7350bb004e586ffe20e8c"
+      },
+      "sheets": {
+        "Technology": {
+          "file": "cloud-replica-Technology.csv",
+          "sha256": "b0dbc9c02d0f8c8b8a65a531707222d3cbe0221ceb7d4f673f21592a6dce058f"
+        },
+        "Furniture": {
+          "file": "cloud-replica-Furniture.csv",
+          "sha256": "595b8b97c0af73b20d8cfcc31a73cdb6ff05dbceeee7350bb004e586ffe20e8c"
+        },
+        "Office Supplies": {
+          "file": "cloud-replica-Office-Supplies.csv",
+          "sha256": "de570f8c34d190061c3bf2673971527a516bca928e371f7cd813ed2c8d805e07"
+        },
+        "Selected amount": {
+          "file": "cloud-replica-Selected-amount.csv",
+          "sha256": "7f9d9b6b32ae2fdf7d8050fd26681d90a2b3066a840ed555712556c4dd5929df"
+        }
+      }
+    },
+    {
+      "role": "replica",
+      "view": "Highlighted Treemap",
+      "name": "wow-native-20261212-30-replica-c1fd69b16a0122fb",
+      "filters": {
+        "pSubCat": "Phones"
+      },
+      "png": {
+        "file": "cloud-replica-phones.png",
+        "sha256": "5ba56e965f1b9a793d729f949a3530fe29b357a2f55296b7dafe399526322120"
+      },
+      "csv": {
+        "file": "cloud-replica-phones.csv",
+        "sha256": "08a764a682b32e6400604842e66781728581930fad562015c4f1fe6f4045ab43"
+      },
+      "sheets": {
+        "Technology": {
+          "file": "cloud-replica-phones-Technology.csv",
+          "sha256": "f5945e6addcc3274a0cbd821b388267ebaf275ad96182166d1f51a07cbf2c730"
+        },
+        "Furniture": {
+          "file": "cloud-replica-phones-Furniture.csv",
+          "sha256": "08a764a682b32e6400604842e66781728581930fad562015c4f1fe6f4045ab43"
+        },
+        "Office Supplies": {
+          "file": "cloud-replica-phones-Office-Supplies.csv",
+          "sha256": "de570f8c34d190061c3bf2673971527a516bca928e371f7cd813ed2c8d805e07"
+        },
+        "Selected amount": {
+          "file": "cloud-replica-phones-Selected-amount.csv",
+          "sha256": "65319b2cc8f92f477d8b254d0bf54a8a22b951468fcfdd46332df8fb4f0569cc"
+        }
+      }
+    },
+    {
+      "role": "author",
+      "view": "2025_07_23_WW30_Highlight_Treemap",
+      "name": "wow-native-20261212-30-author-24d654bb16318e10",
+      "filters": {},
+      "png": {
+        "file": "cloud-author.png",
+        "sha256": "406cbc7bb502afb43ac8aaf7aa8604f550d897d1c17885503f162350406f77eb"
+      },
+      "csv": {
+        "file": "cloud-author.csv",
+        "sha256": "f435647c881d4160d9035544b3a596ef1e7a8a085f8ae0e2d12cb267ffddf97b"
+      }
+    }
+  ]
+}

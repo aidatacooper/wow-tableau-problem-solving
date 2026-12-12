@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2026_11_04_WW44_Map_Layer_Bar_Chart.twbx",
+    "bytes": 53464,
+    "sha256": "3c1bd239853b55bbe25d34fdde353bdb254816e4ecedd11269d879b4a6059c24",
+    "url": "https://public.tableau.com/views/2026_11_04_WW44_Map_Layer_Bar_Chart/2026_11_04_WW44_Map_Layer_Bar_Chart"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Orders (Sample - Superstore).hyper",
+      "file": "inputs/Orders (Sample - Superstore).hyper",
+      "bytes": 196608,
+      "sha256": "57311192a3273fe253e24f33376db3c4da63277a792583f35fa33a0caceff52e"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

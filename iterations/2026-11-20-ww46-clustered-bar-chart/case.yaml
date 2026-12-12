@@ -1,0 +1,72 @@
+schema_version: 1.1.0
+case_id: wow-2026-ww46-clustered-bar-chart
+iteration_id: 2026-11-20-ww46-clustered-bar-chart
+post: https://donnacoles.home.blog/2026/11/20/can-you-build-a-clustered-bar-chart/
+legacy_case_ids: {}
+article_date: '2026-11-20'
+challenge_year: 2026
+challenge_week: 46
+challenge_date: '2026-11-17'
+date_evidence:
+  article_date: Declared article publication date in iteration_id
+  challenge: 使用 2023 至 2026 年 Sample Superstore。
+  challenge_date: Explicit official challenge publication date and URL
+source:
+  challenge:
+    url: https://www.workout-wednesday.com/2026w46tab/
+  article:
+    url: https://donnacoles.home.blog/2026/11/20/can-you-build-a-clustered-bar-chart/
+    path: null
+    sha256: null
+  workbook:
+    url: https://public.tableau.com/views/2026_11_18_WW46_Clustered_Bar_Chart/2026_11_18_WW46_Clustered_Bar_Chart
+    filename: 2026_11_18_WW46_Clustered_Bar_Chart.twbx
+    sha256: b119117728154e10ada55e2a29734369217e1e0dd66f6230bb16901560b02ca6
+    view: 2026_11_18_WW46_Clustered_Bar_Chart
+verification_status: pending
+artifacts:
+  primary_workbook: outputs/replicated-workbook.twbx
+  cloud_author: outputs/cloud-author.png
+  cloud_replica: outputs/cloud-replica.png
+artifact_aliases: {}
+historical_artifacts: []
+evidence:
+- inputs/source-lock.json
+- evidence/rest.json
+- evidence/batch-ready.json
+- evidence/stable.json
+notes:
+- 使用 2023 至 2026 年 Sample Superstore。
+- 核对 48 个月、144 个类别金额。默认 2026 年 36 根柱与 12 个均值经过对账，切换到 2025 年仍有 12 个均值。
+cwtwb:
+  tested_version: 0.28.0
+  runs:
+  - version: 0.28.0
+    result: pass
+    evidence: evidence/stable.json
+analysis_status: completed
+functional_status: partial
+visual_status: acceptable_delta
+cwtwb_result: pass
+inputs:
+  source_lock: inputs/source-lock.json
+  data_files:
+  - inputs/Orders (Sample - Superstore).hyper
+acceptance:
+- id: native-model
+  mode: automated
+  description: 在每月 1 日前后各偏移 7 天绘制家具和科技柱，办公用品柱居中。月均值仅放在中心日期，按年月连续编号连接折线；年份使用多选下拉。
+- id: cloud-data
+  mode: automated
+  description: 核对 48 个月、144 个类别金额。默认 2026 年 36 根柱与 12 个均值经过对账，切换到 2025 年仍有 12 个均值。
+- id: web
+  mode: manual
+  description: 多选两个年份，检查跨年连线、悬停和恢复默认。
+  status: pending
+  evidence: analysis.md
+remaining_work:
+- 多选两个年份，检查跨年连线、悬停和恢复默认。
+- Desktop 打开待验。
+workarounds: []
+capability_gaps: []
+related_cwtwb_issues: []

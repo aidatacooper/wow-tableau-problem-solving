@@ -1,0 +1,73 @@
+schema_version: 1.1.0
+case_id: wow-2026-ww44-map-layer-bar-chart
+iteration_id: 2026-11-06-ww44-map-layer-bar-chart
+post: https://donnacoles.home.blog/2026/11/06/can-you-use-map-layers-to-build-this-bar-chart/
+legacy_case_ids: {}
+article_date: '2026-11-06'
+challenge_year: 2026
+challenge_week: 44
+challenge_date: '2026-11-03'
+date_evidence:
+  article_date: Declared article publication date in iteration_id
+  challenge: 使用官方 2026 年第 44 周题面和作者两表 Hyper。
+  challenge_date: Explicit official challenge publication date and URL
+source:
+  challenge:
+    url: https://www.workout-wednesday.com/2026w44tab/
+  article:
+    url: https://donnacoles.home.blog/2026/11/06/can-you-use-map-layers-to-build-this-bar-chart/
+    path: null
+    sha256: null
+  workbook:
+    url: https://public.tableau.com/views/2026_11_04_WW44_Map_Layer_Bar_Chart/2026_11_04_WW44_Map_Layer_Bar_Chart
+    filename: 2026_11_04_WW44_Map_Layer_Bar_Chart.twbx
+    sha256: 3c1bd239853b55bbe25d34fdde353bdb254816e4ecedd11269d879b4a6059c24
+    view: 2026_11_04_WW44_Map_Layer_Bar_Chart
+verification_status: pending
+artifacts:
+  primary_workbook: outputs/replicated-workbook.twbx
+  cloud_author: outputs/cloud-author.png
+  cloud_replica: outputs/cloud-replica.png
+artifact_aliases: {}
+historical_artifacts: []
+evidence:
+- inputs/source-lock.json
+- evidence/rest.json
+- evidence/batch-ready.json
+- evidence/stable.json
+notes:
+- 使用官方 2026 年第 44 周题面和作者两表 Hyper。
+- 四个地区均有三块多边形和一个锚点。West $740K、East $692K、Central $503K、South $392K 与作者一致。
+cwtwb:
+  tested_version: 0.28.0
+  runs:
+  - version: 0.28.0
+    result: workaround
+    evidence: evidence/stable.json
+analysis_status: completed
+functional_status: partial
+visual_status: acceptable_delta
+cwtwb_result: workaround
+inputs:
+  source_lock: inputs/source-lock.json
+  data_files:
+  - inputs/Orders (Sample - Superstore).hyper
+acceptance:
+- id: native-model
+  mode: automated
+  description: 按地区汇总并降序排列，用五点路径生成两个三角面和一个细边框多边形。用独立点图层定位销售额标签，两层均关闭选择，禁用提示。
+- id: cloud-data
+  mode: automated
+  description: 四个地区均有三块多边形和一个锚点。West $740K、East $692K、Central $503K、South $392K 与作者一致。
+- id: web
+  mode: manual
+  description: 点击、悬停各层，确认无选择高亮与提示。
+  status: pending
+  evidence: analysis.md
+remaining_work:
+- 点击、悬停各层，确认无选择高亮与提示。
+- Desktop 打开待验。
+workarounds:
+- 在构建期用 Hyper 生成空间字段，使用空空间数据源模板保留字段类型。工作簿按地区关联 Orders 原始明细与 Points 空间表，标签由订单金额动态汇总。五点路径在构建时生成面，变更输入后需重建形状。
+capability_gaps: []
+related_cwtwb_issues: []

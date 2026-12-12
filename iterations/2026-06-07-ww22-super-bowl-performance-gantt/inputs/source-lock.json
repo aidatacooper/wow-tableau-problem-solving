@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2026_06_03_WW22_Super_Bowl_Performance_Gantt.twbx",
+    "bytes": 14267,
+    "sha256": "ff79aa0994caeda4fe61e84de0d6508260b4dac036b81cbd51549e6dee13e712",
+    "url": "https://public.tableau.com/views/2026_06_03_WW22_Super_Bowl_Performance_Gantt/2026_06_03_WW23_Super_Bowl_Performance_Gantt"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/(Super Bowl by the Numbers).hyper",
+      "file": "inputs/(Super Bowl by the Numbers).hyper",
+      "bytes": 65536,
+      "sha256": "d65770bc320105756aae481247970fc170a816b5a68a062c55c5c9eb3a83abe8"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}
