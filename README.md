@@ -16,7 +16,21 @@ tools through evidence from real cases. It does not mean model fine-tuning.
 
 ## [133-case reproduction benchmark](benchmarks/wow-133)
 
-Explore 133 Python builders and verifiers, input fingerprints and a local replay tool. The December 2026 review recorded 130 passes and three exclusions. Third-party data and private evidence stay outside this repository.
+All 133 workbooks rebuilt locally and passed their Python checks. A separate
+Desktop and Cloud review accepted 130 cases and excluded three with specific
+platform requirements. The benchmark has its own [manifest](benchmarks/wow-133/index.json)
+and leaves the contributed case catalogue unchanged.
+
+| Explore a technique | Build | Verify |
+| --- | --- | --- |
+| Inspect products bought together | [2018-W14](benchmarks/wow-133/cases/2018-W14/build_replication.py) | [Checks](benchmarks/wow-133/cases/2018-W14/verify_replication.py) |
+| Connect a calendar to regional sales | [2019-W02](benchmarks/wow-133/cases/2019-W02/build_replication.py) | [Checks](benchmarks/wow-133/cases/2019-W02/verify_replication.py) |
+| Navigate between trend and radar views | [2019-W07](benchmarks/wow-133/cases/2019-W07/build_replication.py) | [Checks](benchmarks/wow-133/cases/2019-W07/verify_replication.py) |
+| Plot pitch density over a background image | [2026-W48](benchmarks/wow-133/cases/2026-W48/build_replication.py) | [Checks](benchmarks/wow-133/cases/2026-W48/verify_replication.py) |
+
+For a first run with generated data, try the [two-row CSV example](https://github.com/aidatacooper/cwtwb/blob/main/docs/guide.md#python-api).
+To [replay a challenge](benchmarks/wow-133#replay-one-case), supply the files listed in its
+`inputs/source-lock.json`. The public snapshot excludes third-party datasets and private evidence.
 
 ## Contribution loop
 
