@@ -1,0 +1,14 @@
+{
+  "extracted_data": [
+    {
+      "file": "inputs/Orders.hyper",
+      "archive_path": "Data/Datasources/Sample - Superstore.hyper",
+      "bytes": 851968,
+      "sha256": "65286dcab3832c5997d446033a17e1d66323d0d47ceaea6f5daaa85210f177bd"
+    }
+  ],
+  "source_workbook": {
+    "url": "https://public.tableau.com/views/WOW202650CustomerProfile/Profile",
+    "sha256": "1106ae45e5008c9df92e773fb78638c0f29ede7d47e4782e902d956ca315301b"
+  }
+}
