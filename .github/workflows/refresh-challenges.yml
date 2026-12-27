@@ -1,0 +1,71 @@
+name: Refresh Tableau challenges
+
+on:
+  schedule:
+    - cron: "17 1 * * 6"  # Saturday 09:17 Asia/Shanghai
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/refresh-challenges.yml"
+      - "scripts/challenge_sources.py"
+      - "scripts/refresh_challenges.py"
+      - "challenges/mappings.json"
+      - "usage/case-index.json"
+      - "benchmarks/wow-133/index.json"
+      - "benchmarks/*/acceptance.json"
+
+concurrency:
+  group: refresh-tableau-challenges
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run offline matching tests
+        run: python -m unittest discover -s tests -p test_challenges.py
+      - name: Compare both feeds with the last complete snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=refs/heads/challenge-catalogue
+          previous=$(git ls-remote --heads origin "$branch")
+          base=challenges/snapshot/sources.jsonl
+          if [[ -n "$previous" ]]; then
+            git fetch --no-tags --depth=1 origin "$branch"
+            git rev-parse FETCH_HEAD > "$RUNNER_TEMP/last"
+            base="$RUNNER_TEMP/previous.jsonl"
+            git show FETCH_HEAD:sources.jsonl > "$base"
+          fi
+          python scripts/refresh_challenges.py --baseline "$base" --out scratch/challenges | tee "$GITHUB_STEP_SUMMARY"
+      - name: Publish only generated files on the catalogue branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          parents=()
+          export GIT_INDEX_FILE="$RUNNER_TEMP/catalogue-index"
+          git read-tree --empty
+          git add -f scratch/challenges/{README.md,backlog.csv,challenges.csv,review.csv,sources.jsonl}
+          tree=$(git write-tree --prefix=scratch/challenges/)
+          if [[ -f "$RUNNER_TEMP/last" ]]; then
+            parent=$(cat "$RUNNER_TEMP/last")
+            if [[ "$tree" == "$(git rev-parse "$parent^{tree}")" ]]; then
+              echo "Catalogue already up to date."
+              exit 0
+            fi
+            parents=(-p "$parent")
+          fi
+          commit=$(git commit-tree "$tree" "${parents[@]}" -m "Refresh Tableau challenges from $GITHUB_SHA")
+          git push origin "$commit:refs/heads/challenge-catalogue"
