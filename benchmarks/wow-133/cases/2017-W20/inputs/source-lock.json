@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1720.twbx",
+    "bytes": 423542,
+    "sha256": "75c1325fc5c4463da52e075ece3a718a795c287920cb82404fda1f78f9b663b1",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayweek20comparing2regions/Sheet3"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0fk48o81m17pmu1cm6fcb1.hyper",
+      "file": "inputs/federated_0fk48o81m17pmu1cm6fcb1.hyper",
+      "bytes": 655360,
+      "sha256": "f965148aa186de0b4e28ea8bf124830c5e85eec2159dfa5647c638362cd27edb"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

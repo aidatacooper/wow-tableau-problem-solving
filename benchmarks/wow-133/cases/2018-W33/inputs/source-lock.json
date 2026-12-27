@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1833.twbx",
+    "bytes": 393409,
+    "sha256": "a6d99f4c2ae4fe1cce8e7d1acc6af7bdeb1398f07c373baefc207d901c660aca",
+    "url": "https://public.tableau.com/views/20180815_WorkoutWednesday-2018-Week33-SalesPareto/WorkoutWednesday-SalesPareto"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Orders (Sample - Superstore).hyper",
+      "file": "inputs/Orders (Sample - Superstore).hyper",
+      "bytes": 983040,
+      "sha256": "f42e2bcc177e94cfdd3ad194470db1b8c11e7fd0b10b98096dcda73a2afa5356"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

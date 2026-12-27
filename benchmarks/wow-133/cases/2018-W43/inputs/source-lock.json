@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1843.twbx",
+    "bytes": 391983,
+    "sha256": "90f2dbb8bad43788a7d162cfbdc7b6e2511661f5213516e9847b80c45527f3f6",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayWeek43Whereshouldwefocusoursaleseffort/Story1"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Orders (Sample - Superstore).hyper",
+      "file": "inputs/Orders (Sample - Superstore).hyper",
+      "bytes": 983040,
+      "sha256": "12c12dc3fc0bbd9bdf5cb812530aa2971a72ad32794b0cf6adb427f603282b5e"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

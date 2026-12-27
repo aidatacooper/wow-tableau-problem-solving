@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1952.twbx",
+    "bytes": 18065,
+    "sha256": "86a7ea8090fa659c92f16593a369daf163adde2db517c838258eded75502ce4f",
+    "url": "https://public.tableau.com/views/70for70/70for70"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sheet1 (Free throws).hyper",
+      "file": "inputs/Sheet1 (Free throws).hyper",
+      "bytes": 65536,
+      "sha256": "2a58f408ad72923447a138c45a75204642433e9f7b57364fff7e4bfb937adfd2"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

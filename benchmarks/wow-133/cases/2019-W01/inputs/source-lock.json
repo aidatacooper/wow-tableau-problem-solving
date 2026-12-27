@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1901.twbx",
+    "bytes": 377341,
+    "sha256": "e2c0e09359ecf2ae44cf6a04db6925cb4ae08f2fb9fbc06df341679af2d9650b",
+    "url": "https://public.tableau.com/views/WorkoutWednesday-Week1SalesDrill-downWORKOUTWEDNESDAY2019/Dashboard1"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sample - Superstore.hyper",
+      "file": "inputs/Sample - Superstore.hyper",
+      "bytes": 917504,
+      "sha256": "6e0e6b1f45b57e62b91e3ef15fe60545aba720c9895db5f9423ba163836b2032"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

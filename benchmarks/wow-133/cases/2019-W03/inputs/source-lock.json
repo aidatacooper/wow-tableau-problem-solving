@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1903.twbx",
+    "bytes": 110697,
+    "sha256": "04d81c0251b85d4d8efea9286fd49ea144c5cf47092a2bc0bcf8cf9a5ad8497e",
+    "url": "https://public.tableau.com/views/WorkoutWednesday2019Week3/WorkoutWednesday2019Week3"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/WorkoutWednesday/Rugby League (Rugby League 2018).hyper",
+      "file": "inputs/Rugby League (Rugby League 2018).hyper",
+      "bytes": 65536,
+      "sha256": "e830370e7cd9930c78e753f57e6e07cdff787f5d061d77a523ac41c4b6d8f48c"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

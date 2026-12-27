@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "2235.twbx",
+    "bytes": 374342,
+    "sha256": "a80659b8f44b783789b845649b9ad3773c45034a137f43132a2314e032a648ae",
+    "url": "https://public.tableau.com/views/WOW2022W/MetricsTable"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/WoW VK - Table Formatting.twb Files/Sample - Superstore.hyper",
+      "file": "inputs/Sample - Superstore.hyper",
+      "bytes": 851968,
+      "sha256": "1ce4cfe5733a66d79795ca9b5d19c8caad0b449f48822ea84dbe8e593dfbb0f5"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

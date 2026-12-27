@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1803.twbx",
+    "bytes": 122987,
+    "sha256": "d990a68addc7a5b32baa7d8414692ab2ad3c73e8000d61ebbe22da2f5f33a6b4",
+    "url": "https://public.tableau.com/views/WorkoutWednesday-Week3_0/Week3"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/Sample _ Superstore _copy_.hyper",
+      "file": "inputs/Sample _ Superstore _copy_.hyper",
+      "bytes": 131072,
+      "sha256": "c72b58871dad509c1376261665d9db3752a84c0d74aed422db84e15db6905324"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

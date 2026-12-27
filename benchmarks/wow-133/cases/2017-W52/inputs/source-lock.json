@@ -1,0 +1,25 @@
+{
+ "schema_version": "1.0.0",
+ "prepared_on": "2026-12-13",
+ "source_workbook": {
+  "filename": "1752.twbx",
+  "bytes": 1068674,
+  "sha256": "f797881f30b21b907e44bdb22fd3121e09f3460cace70af1e1d55401c3f9e858",
+  "url": "https://public.tableau.com/views/WorkoutWednesdayChristmasChocolates/TheBestChristmasChocolates"
+ },
+ "extracted_data": [
+  {
+   "archive_path": "Data/Extracts/federated_0ruh7ot0c8n95d16s1tp50.hyper",
+   "file": "inputs/federated_0ruh7ot0c8n95d16s1tp50.hyper",
+   "bytes": 65536,
+   "sha256": "45b11c9e4c6554a729292c2d6fe570380c29794d2077e6377fe31529b97d3630"
+  },
+  {
+   "file": "inputs/retail-products.csv",
+   "sha256": "63896b1b546de4034476eec53003649742cfa8a78a6e01ab89e95d9ddfcc48f4",
+   "bytes": 268561
+  }
+ ],
+ "source_workbook_used_by_builder": false,
+ "supplement": "Product photos from independent retailer pages, stored verbatim in retail-products.csv. Not the 2017 package art. Reference chart sources are retired."
+}

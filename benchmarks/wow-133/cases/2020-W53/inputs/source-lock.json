@@ -1,0 +1,25 @@
+{
+ "schema_version": "1.0.0",
+ "prepared_on": "2026-12-13",
+ "source_workbook": {
+  "filename": "2053.twbx",
+  "bytes": 371864,
+  "sha256": "3b662cebd9d499cd13fcf5d7b8f167094eb195ad6f27889623dcb54ec900748f",
+  "url": "https://public.tableau.com/views/WOW2020-Week53Canyoubuildwithcontainers/WOW2020w53"
+ },
+ "extracted_data": [
+  {
+   "archive_path": "Data/Template Design (1).twb Files/Sample - Superstore.hyper",
+   "file": "inputs/Sample - Superstore.hyper",
+   "bytes": 851968,
+   "sha256": "821e90eb1bced438e78975c8f3120efed14997cd1eb5e7bbba53e65f0f31b35a"
+  },
+  {
+   "file": "inputs/article-media.csv",
+   "bytes": 7616,
+   "sha256": "24cb722791ea79214cfcb5a064656143da99ff6e4410ff860e92187aa53a5da1",
+   "origin": "https://www.workout-wednesday.com/2020w53/"
+  }
+ ],
+ "source_workbook_used_by_builder": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1751.twbx",
+    "bytes": 1387891,
+    "sha256": "9959302433c3cb8ee5e741e90dd4324b6ab042e5559e45c35b56418c0927e6da",
+    "url": "https://public.tableau.com/views/StatebyStateProfitRatio/WW51"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/Workout Wednesday Superstore Sal.hyper",
+      "file": "inputs/Workout Wednesday Superstore Sal.hyper",
+      "bytes": 655360,
+      "sha256": "edc2f784bc5c2399efd09c1d6d510afcd6ef2de1aea602fde42411e61899148d"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

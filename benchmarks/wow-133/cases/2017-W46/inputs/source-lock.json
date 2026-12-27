@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1746.twbx",
+    "bytes": 160638,
+    "sha256": "d169fd944fffb2a76c31b3e0d330ce3782a6bbd234c0947bf9f4ef30c029e26e",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayTopNCustomers/Whoaremytop10customers"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_07wkb3p0pmn21w16vqfp21.hyper",
+      "file": "inputs/federated_07wkb3p0pmn21w16vqfp21.hyper",
+      "bytes": 262144,
+      "sha256": "683f1e8e92e90c664e2f904026890c24e14596b2e3cc8013f0be8b6d2c17409b"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

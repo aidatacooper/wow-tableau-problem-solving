@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "2645.twbx",
+    "bytes": 137585,
+    "sha256": "de4c6dd044df34f9428b8f086b91fb224df21e19d056566452a5120128f22937",
+    "url": "https://public.tableau.com/views/WOW2026W45/WOW2026Week45Whatistheyearoveryeartrend"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/#WOW2026 W45.twb Files/Signups by State 2025-26.hyper",
+      "file": "inputs/Signups by State 2025-26.hyper",
+      "bytes": 262144,
+      "sha256": "2028d736210d5f652a6d0fdfd9b0a500540f6f17d9efa5b667e52bc288be7a74"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

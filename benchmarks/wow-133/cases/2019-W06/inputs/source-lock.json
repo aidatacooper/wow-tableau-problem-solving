@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2019-W06.twbx",
+    "bytes": 182802,
+    "sha256": "d4b49f16fcadd3019fa1eda14bce8f18920c0cfed74e741449001505e9c4918e",
+    "url": "https://public.tableau.com/views/WorkoutWednesday2019Week6WeeklyOrdersSalesbySegment/WeeklyOrdersSalesbySegmentWorkoutWednesday2019Week6"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sample - Superstore.hyper",
+      "file": "inputs/Sample - Superstore.hyper",
+      "bytes": 393216,
+      "sha256": "9097a134756e94771b0277b6e4e639d9eab5a110b12f234df95ad89526389f44"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

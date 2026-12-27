@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1745.twbx",
+    "bytes": 78162,
+    "sha256": "fa7780599be03f235ab35901877782eb6f6786c67e1cdd195de704f956674a28",
+    "url": "https://public.tableau.com/views/StockPortfolio_0/Stock"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1pt8fih1jnop1012k6uoa0.hyper",
+      "file": "inputs/federated_1pt8fih1jnop1012k6uoa0.hyper",
+      "bytes": 131072,
+      "sha256": "5747e6ef6814a6e269d54056e1c0219d4927b200406efb150730a62dd59b57dc"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

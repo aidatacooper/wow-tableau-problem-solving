@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1829.twbx",
+    "bytes": 422311,
+    "sha256": "64d6e0e218c7b1e21c0a09b088f45d3b5e261f3d9291a5189cf954a124e214c4",
+    "url": "https://public.tableau.com/views/CONNECTEDSCATTERPLOTONHOVER/CONNECTEDSCATTERPLOTONHOVER"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/Clipboard_20180108T092343.hyper",
+      "file": "inputs/Clipboard_20180108T092343.hyper",
+      "bytes": 65536,
+      "sha256": "a1be1af29d66eae602a4fd5eee8934f5616e8bf72d986445c612e14fb493a0d5"
+    },
+    {
+      "archive_path": "Data/Extracts/Sample _ Superstore.hyper",
+      "file": "inputs/Sample _ Superstore.hyper",
+      "bytes": 589824,
+      "sha256": "78ccfcb0ad2b6f858c7aa722b34c5023722b921687abf8422a4fd4dd369c1e29"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

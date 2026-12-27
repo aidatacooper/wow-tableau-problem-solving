@@ -1,0 +1,25 @@
+{
+ "schema_version": "1.0.0",
+ "prepared_on": "2026-12-13",
+ "source_workbook": {
+  "filename": "2648.twbx",
+  "bytes": 716691,
+  "sha256": "61338e8a16b1e1ba6204c1083fea9e81129e7190f6fa828334bf6aa566b3c89f",
+  "url": "https://public.tableau.com/views/WOW2026W48_LayeredDensity/goal"
+ },
+ "extracted_data": [
+  {
+   "archive_path": "Data/Extracts/federated_1hizq461fexeam1be649a0.hyper",
+   "file": "inputs/federated_1hizq461fexeam1be649a0.hyper",
+   "bytes": 1310720,
+   "sha256": "7f70788be46b1a5f5e3c6436ca20963c8ccf9f5594708c76a7c11956f71e1b25"
+  },
+  {
+   "file": "inputs/article-media.csv",
+   "bytes": 55212,
+   "sha256": "cc8f1d9c87ac637799fa340c4f6dbdf900d5d11b00bbd9219a4cab5caa6b3c8b",
+   "origin": "https://www.workout-wednesday.com/2026w48tab/"
+  }
+ ],
+ "source_workbook_used_by_builder": false
+}

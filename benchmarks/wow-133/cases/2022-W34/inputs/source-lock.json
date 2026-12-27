@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "2234.twbx",
+    "bytes": 2235662,
+    "sha256": "e7a9c75c9b5f38238561c25e1952ce41230e267e72a6ed2fec4697ad57313b5c",
+    "url": "https://public.tableau.com/views/WOW2022-Week34Whatistheaverageoccupancybyweekday/WOW2022-Week34Whatistheaverageoccupancybyweekday"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/hyper_0hmj714145yg8j17b9buj1kvj4.hyper",
+      "file": "inputs/hyper_0hmj714145yg8j17b9buj1kvj4.hyper",
+      "bytes": 3735552,
+      "sha256": "23422f7e5b076d229bbdea363ec685c5dbd72bb5a9b35b437a6c048bc5b1d1c3"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

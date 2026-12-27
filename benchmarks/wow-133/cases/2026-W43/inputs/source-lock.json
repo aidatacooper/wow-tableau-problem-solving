@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "2643.twbx",
+    "bytes": 67391,
+    "sha256": "6f73fda086a1ec77d853c0287aa6775839f11f8b24b6dc8a5b9f404628ae94dc",
+    "url": "https://public.tableau.com/views/WOW2026PumkinCarvingContest/Dashboard1"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/tableau-temp/TEMP_1vdxfyd0vygy4p11vmgsw0nskj1m.hyper",
+      "file": "inputs/TEMP_1vdxfyd0vygy4p11vmgsw0nskj1m.hyper",
+      "bytes": 131072,
+      "sha256": "119e817e73f8c146b5b49ba873dbbf39067a75eef486fe91e818a93de123bcd8"
+    },
+    {
+      "archive_path": "Data/tableau-temp/TEMP_0j5ms2e04xxmqv117ynus1fud4dm.hyper",
+      "file": "inputs/TEMP_0j5ms2e04xxmqv117ynus1fud4dm.hyper",
+      "bytes": 65536,
+      "sha256": "cdcdaf229072d0c66bababcf51643393c0267bc6f620dbbb3d78e4c07eef8199"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

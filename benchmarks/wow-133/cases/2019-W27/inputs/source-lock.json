@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1927.twbx",
+    "bytes": 164882,
+    "sha256": "3538a13173598818dba94e213a14f52feb05c57d5eb8927201ac3ec915078632",
+    "url": "https://public.tableau.com/views/WorkoutWednesday2019-Week27-CurtisHarris/ProfitRatioataGlance"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sample - Superstohhre.hyper",
+      "file": "inputs/Sample - Superstohhre.hyper",
+      "bytes": 393216,
+      "sha256": "0de8c07bffcee381cc9380d3e68bbcbee887550b6312cfa7fb2e13fc45f1af23"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1716.twbx",
+    "bytes": 18659,
+    "sha256": "274ffb846b0913c6b905eeed66a9b4d917878ef0c09f23788dc36040bd1c212d",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayTableauShares/BollingerBands"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1fi1ri605yxakr18ico6w0.hyper",
+      "file": "inputs/federated_1fi1ri605yxakr18ico6w0.hyper",
+      "bytes": 131072,
+      "sha256": "be7d75f7d34a2b4c9be8f86107d96e4d5725264857e7699a46d58457539de5a4"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

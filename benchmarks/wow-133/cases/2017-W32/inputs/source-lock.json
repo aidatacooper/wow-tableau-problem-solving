@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1732.twbx",
+    "bytes": 426403,
+    "sha256": "67fd95063175f6454fee80a640fbf2d1f024f5a9aa730f361126e3265c975319",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayContinuousDatesareTricky/Continuousdatesaretricky"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_102xfn00r70t4x1g2lmm41.hyper",
+      "file": "inputs/federated_102xfn00r70t4x1g2lmm41.hyper",
+      "bytes": 655360,
+      "sha256": "cfcac6cadbbd1705a04657191e60e85fa343047be080b93545cc4ebac2c15ffd"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

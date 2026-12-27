@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1802.twbx",
+    "bytes": 417952,
+    "sha256": "f6488a56b8622f132e69a0486a7995feae57fcfb4c93eba01be8024efaf8d11d",
+    "url": "https://public.tableau.com/views/FiscalDateRunningSum/FiscalDateRunningSum"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/Sample _ Superstore.hyper",
+      "file": "inputs/Sample _ Superstore.hyper",
+      "bytes": 589824,
+      "sha256": "7d53153adc2311acee392b9b2fffd443aaeca89695db7a9a05d69e7e4c7965f7"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

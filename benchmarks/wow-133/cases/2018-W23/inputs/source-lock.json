@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1823.twbx",
+    "bytes": 345399,
+    "sha256": "76474f0a96c9a9cb7275eb520e88a84dd7a3d03ff4676ac6db063f56823edf45",
+    "url": "https://public.tableau.com/views/HowdosalescompareinCurrentPeriodtothePrevious/HowdosalescompareinCurrentPeriodtothePrevious"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sample - Superstore.hyper",
+      "file": "inputs/Sample - Superstore.hyper",
+      "bytes": 851968,
+      "sha256": "3addcc27c15af5faf9708262a02ce4e6a910a36be379149790521444132ec648"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

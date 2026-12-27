@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1836.twbx",
+    "bytes": 457104,
+    "sha256": "c90d135233dfcf2178c1646bb16c0ebea4aee014eb1a9d7b49d6948efb099e0e",
+    "url": "https://public.tableau.com/views/TOP50NBASCORINGLEADERS/TOP50NBASCORINGLEADERS"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/TableauTemp/TEMP_01qizsy1otevrj1f9hub91lt5bn1.hyper",
+      "file": "inputs/TEMP_01qizsy1otevrj1f9hub91lt5bn1.hyper",
+      "bytes": 917504,
+      "sha256": "b8c2f4c3a73e3e75d133eb0fae776bde4284eef9456d70bbd8c1803e7b49c41e"
+    },
+    {
+      "archive_path": "Data/TableauTemp/TEMP_0e7yr9q16pm08h10swx2a11iyk3q.hyper",
+      "file": "inputs/TEMP_0e7yr9q16pm08h10swx2a11iyk3q.hyper",
+      "bytes": 65536,
+      "sha256": "bca17aa5fd358f325fec8100309d8652bae0923f9bfc5b81b695e106056b1013"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

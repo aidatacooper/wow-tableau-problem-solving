@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1709.twbx",
+    "bytes": 883465,
+    "sha256": "fe7f6e410d33ef363bf43e5e91beb2d836e3ce240106d3ea8f3ee1f0b4e8480d",
+    "url": "https://public.tableau.com/views/WorldSeriesGame7/WorldSeries"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/dataengine_0bil75b1w2ahlj11ej9ko.hyper",
+      "file": "inputs/dataengine_0bil75b1w2ahlj11ej9ko.hyper",
+      "bytes": 131072,
+      "sha256": "325daa3167f279dacd2df43605c39a270eace4c2ff21ef6f7d9a615419b35c6a"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

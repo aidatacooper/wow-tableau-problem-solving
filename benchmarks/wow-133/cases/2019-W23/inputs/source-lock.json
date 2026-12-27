@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1923.twbx",
+    "bytes": 87261,
+    "sha256": "627371947dc930414a9de17c96939a4592dad0878682b54f02d24582708f21f2",
+    "url": "https://public.tableau.com/views/WorkoutWednesday2019-Week23-CurtisHarris/WorkoutWednesday2019-Week23-CurtisHarris"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Workout Wednesday 2019 - Week 23 - Curtis Harris.hyper",
+      "file": "inputs/Workout Wednesday 2019 - Week 23 - Curtis Harris.hyper",
+      "bytes": 196608,
+      "sha256": "8a74c2ca9b82fb2552f95ac23a9ebe7625c6158aa00b1e495e3d7bd6e218575b"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

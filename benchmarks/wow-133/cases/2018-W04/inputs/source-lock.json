@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1804.twbx",
+    "bytes": 348810,
+    "sha256": "7d363d6c32b1e7e620cba264eec5b9afd6a82303e99a571309299676ae7130f1",
+    "url": "https://public.tableau.com/views/IncreasingCustomers/IncreasingCustomers"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sample - Superstore.hyper",
+      "file": "inputs/Sample - Superstore.hyper",
+      "bytes": 851968,
+      "sha256": "862d69b77d653a4521b46dc7e2fcb7dc1c66aeaae251ca65cb21fae8c75e243a"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

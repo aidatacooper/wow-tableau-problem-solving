@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1913.twbx",
+    "bytes": 77583,
+    "sha256": "910701fc0c0671bb37818b62b82c6510f93384659ffafd5715932a3ae5f22c64",
+    "url": "https://public.tableau.com/views/WorkoutWednesday-Week13CanyoucreateadynamicviewofhistoricalDATAstockpricesWorkoutWednesday2019/WorkoutWednesday2019-Week13"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/tableau-temp/TEMP_10hoegi00vf5jj14m5px9152bk0o.hyper",
+      "file": "inputs/TEMP_10hoegi00vf5jj14m5px9152bk0o.hyper",
+      "bytes": 196608,
+      "sha256": "ac10883840d08f3a85ca11085d788f47e35a07d4bfea44ec7bb1b73130e13ab5"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

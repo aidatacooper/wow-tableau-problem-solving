@@ -1,0 +1,44 @@
+{
+ "schema_version": "1.0.0",
+ "prepared_on": "2026-12-13",
+ "source_workbook": {
+  "filename": "1742.twbx",
+  "bytes": 61059,
+  "sha256": "e11ed1a3f5ba285d4a9903506c38cd7cf27c023ba7571224e3b28d00f3b6c127",
+  "url": "https://public.tableau.com/views/WorkoutWednesdayMarketBasket/Whatproductsdoourcustomersbuyinthesameorder"
+ },
+ "extracted_data": [
+  {
+   "archive_path": "Data/Extracts/federated_08e9cgd1t57pi91arvvcf1.hyper",
+   "file": "inputs/federated_08e9cgd1t57pi91arvvcf1.hyper",
+   "bytes": 131072,
+   "sha256": "85b498007529fb0cda60ef5c0e8738d131277e61d133a83666d488b37ebfca35"
+  },
+  {
+   "file": "inputs/superstore-lines.hyper",
+   "archive_path": "Data/Extracts/Workout Wednesday Superstore Sal.hyper",
+   "bytes": 655360,
+   "sha256": "c03680ac50d2a7a098029c231e671fe75b554037649bfe68d5db8367c15d5fe7",
+   "role": "unjoined order lines",
+   "secondary_source": {
+    "filename": "1741.twbx",
+    "bytes": 424937,
+    "sha256": "53dbb8fb5b8c2f9785524d0f73631d0dc3cab3dc9bd8724a65da34a7b1afc0db",
+    "url": "https://public.tableau.com/views/DrillDownFromStatetoCityinOneView/WW41"
+   }
+  },
+  {
+   "file": "inputs/Orders.xlsx",
+   "bytes": 219759,
+   "sha256": "0f39b6aa383dd29e8b874b7c01d05ddd273e89c6cca55c97cee4e59cc43332e5",
+   "role": "Excel projection of the unjoined lines, sorted by Row ID"
+  },
+  {
+   "file": "inputs/pairs.csv",
+   "role": "ACE 12.0 ODBC result, line-level self join",
+   "bytes": 285435,
+   "sha256": "efd92a2b0a4f1d0856fdfd8f3564847b3d866730e8e1bce308ec6ad079f8d6d3"
+  }
+ ],
+ "source_workbook_used_by_builder": false
+}

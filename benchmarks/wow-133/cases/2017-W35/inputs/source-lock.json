@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1735.twbx",
+    "bytes": 428059,
+    "sha256": "119443ecb933ada23c20ca8881500c06dd11587c313b4564b8192833e64f268a",
+    "url": "https://public.tableau.com/views/SolarEclipses_2/Eclipse"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/dataengine_1ymrtxt1fpnqh1109134u.hyper",
+      "file": "inputs/dataengine_1ymrtxt1fpnqh1109134u.hyper",
+      "bytes": 720896,
+      "sha256": "48d1f67523041147ef30d860b343796e962c9ba4ce8da4c41abfb1e1ce1edae2"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

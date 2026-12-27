@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1812.twbx",
+    "bytes": 77415,
+    "sha256": "661a840a03b4090b0ea0c8b5777120494182bae1d7467684b5c62b65f46f8be4",
+    "url": "https://public.tableau.com/views/PeriodComparison/WorkoutWednesdayGuestPost-CurtisHarris"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Orders (Sample - Superstore (2)).hyper",
+      "file": "inputs/Orders (Sample - Superstore (2)).hyper",
+      "bytes": 262144,
+      "sha256": "042d4aee1522e45226fb8158750ae3a14f6c48201ff9b9ab88c03f30f5f0da70"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

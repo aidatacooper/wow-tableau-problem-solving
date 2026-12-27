@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1722.twbx",
+    "bytes": 12308,
+    "sha256": "97f38704cc4b9874482620c787f3611df5ab2a561b20c489241093c49521538c",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayweek22wines/WorkoutWednesdayWeek22"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_18l86wo07q0m3611jf1gk0.hyper",
+      "file": "inputs/federated_18l86wo07q0m3611jf1gk0.hyper",
+      "bytes": 65536,
+      "sha256": "1d7e4f4853bdcae4c6de1514ee4508d47c68f7f547a100b7076a8f6a99d3273b"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

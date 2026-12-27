@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "2052.twbx",
+    "bytes": 186686,
+    "sha256": "4049f6c7ba1b327493b4d39b7c48ed20a67f85c3cbdab33fb855d5bb75bd58fe",
+    "url": "https://public.tableau.com/views/WOW2020Week52HowmanyChristmasSongs/WOW2020Week52"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1j87v9c1t44dvh1cmxy7b0.hyper",
+      "file": "inputs/federated_1j87v9c1t44dvh1cmxy7b0.hyper",
+      "bytes": 393216,
+      "sha256": "1dded21cd876ae0cf206c176d2e3299d81180c6f8ef3a175730414a48fdb73fe"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

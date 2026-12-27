@@ -1,0 +1,33 @@
+{
+ "schema_version": "1.0.0",
+ "prepared_on": "2026-12-13",
+ "source_workbook": {
+  "filename": "1726.twbx",
+  "bytes": 108796,
+  "sha256": "35d3cfb6738ae1f86751747c0c9fe7d77d085de2ab44aea0d0ff8bc1084df738",
+  "url": "https://public.tableau.com/views/WorkoutWednesdayGeneralElectionResults2017/GE2017"
+ },
+ "extracted_data": [
+  {
+   "archive_path": "Data/Extracts/federated_1x0luln1gob1rn11sworp0.hyper",
+   "file": "inputs/federated_1x0luln1gob1rn11sworp0.hyper",
+   "bytes": 196608,
+   "sha256": "57f0535b6fae080c32bd54a30ca6e3052e71ff773b0843c7ecd8f2a66f9808ef"
+  },
+  {
+   "file": "inputs/HoC-GE2015-results-by-constituency.csv",
+   "bytes": 119240,
+   "sha256": "9901b5c553930fefa5db98c720f27be6baefdff5e6a25b0dd6ae2690c91a8c80",
+   "url": "https://researchbriefings.files.parliament.uk/documents/CBP-7186/HoC-GE2015-results-by-constituency.csv",
+   "role": "House of Commons constituency totals. Restore pinned challenge votes where the 2017 values differ."
+  },
+  {
+   "file": "inputs/HoC-GE2017-results-by-constituency.csv",
+   "bytes": 118338,
+   "sha256": "41229ec72f0a8da06befb242f69d1becc23e129557945a3007b6f23502d32d97",
+   "url": "https://researchbriefings.files.parliament.uk/documents/CBP-7979/HoC-GE2017-results-by-constituency.csv",
+   "role": "House of Commons constituency totals. Restore pinned challenge votes where the 2017 values differ."
+  }
+ ],
+ "source_workbook_used_by_builder": false
+}

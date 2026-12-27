@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1809.twbx",
+    "bytes": 12036,
+    "sha256": "790267a851d8f8f022e01cd924bf1ed230f957f0fa918a71c8389e5cfdb56896",
+    "url": "https://public.tableau.com/views/TheMLBDiversityGap/TheMLBDiversityGap"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/TableauTemp/TEMP_0s0yqgc0aoukyz18mf76u1unicvt.hyper",
+      "file": "inputs/TEMP_0s0yqgc0aoukyz18mf76u1unicvt.hyper",
+      "bytes": 65536,
+      "sha256": "18dff8f816d1c36f27d5c31928748de20657dee0dfdb2654fc90272786e62396"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

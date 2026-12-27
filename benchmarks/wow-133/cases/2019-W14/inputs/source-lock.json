@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1914.twbx",
+    "bytes": 135776,
+    "sha256": "3f291042910b092006823228cb1fa50f39cb078bb45585cbc48b0f46c7e925f4",
+    "url": "https://public.tableau.com/views/WorkoutWednesday2019Week14DynamicHighlightCompare/WorkoutWednesday2019Week14DynamicHighlightCompare"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sample - Superstoreww14.hyper",
+      "file": "inputs/Sample - Superstoreww14.hyper",
+      "bytes": 327680,
+      "sha256": "1f6803a86ef28412a092eb6251b727bfe33b0921ca2ca7c7735a71edb46f36a9"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

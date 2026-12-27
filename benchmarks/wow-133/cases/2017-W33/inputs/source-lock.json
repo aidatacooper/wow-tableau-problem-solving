@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1733.twbx",
+    "bytes": 230881,
+    "sha256": "4c2ea5afb5d43444e324c6c3d4912d23de0da4becad88fee1378e8c096b4a8b2",
+    "url": "https://public.tableau.com/views/FreddieMac/HomePrice"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_099jgon0f313f7123w1n01.hyper",
+      "file": "inputs/federated_099jgon0f313f7123w1n01.hyper",
+      "bytes": 327680,
+      "sha256": "d1fe4c1ffe9d3c82de0498a166e58ae193381d0f2c401ba703bc05786cc19fa7"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

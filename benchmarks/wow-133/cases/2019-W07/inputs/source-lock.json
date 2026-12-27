@@ -1,0 +1,25 @@
+{
+ "schema_version": "1.0.0",
+ "prepared_on": "2026-12-13",
+ "source_workbook": {
+  "filename": "1907.twbx",
+  "bytes": 110246,
+  "sha256": "a0519998bf276744d6bb6790928b646cb393d76753ad2e370cacbb24c2f17035",
+  "url": "https://public.tableau.com/views/WorkoutWednesday2019Week7/WorkoutWednesday2019Week7"
+ },
+ "extracted_data": [
+  {
+   "archive_path": "Data/TableauTemp/TEMP_1d6c81v038k5zj115fqju1wsro3g.hyper",
+   "file": "inputs/TEMP_1d6c81v038k5zj115fqju1wsro3g.hyper",
+   "bytes": 65536,
+   "sha256": "e5b1f0ef1751a02fceafdf2cf445633d8b5ee3b663a444e2ea42b24e15283d49"
+  },
+  {
+   "file": "inputs/arrows.csv",
+   "bytes": 3963,
+   "sha256": "7e0c30619b477cc681f7ad01ae0712d3014e066b93e48d5013ecb623f2ee4d40",
+   "origin": "Local My Tableau Repository/Shapes/Arrows 1-3.png and 1-7.png requested in 2019-W07"
+  }
+ ],
+ "source_workbook_used_by_builder": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1711.twbx",
+    "bytes": 47397,
+    "sha256": "fcb0cb77c06a9ceb2d42e9facf022d86aabc3be4ad10fc45361052dd797674e8",
+    "url": "https://public.tableau.com/views/HeatmapCalendars_0/After"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_152z9gh18j76ol17g5o631.hyper",
+      "file": "inputs/federated_152z9gh18j76ol17g5o631.hyper",
+      "bytes": 131072,
+      "sha256": "96aecb2c33d7e6a5795a7856056207a79d269da6b3d90e352c234db2909d0468"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

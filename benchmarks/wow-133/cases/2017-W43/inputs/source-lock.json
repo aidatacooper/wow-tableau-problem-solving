@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1743.twbx",
+    "bytes": 425859,
+    "sha256": "736bb76d4c23bf49f10cc9467b3d1b9df48f38be45ea4452bfff2d05cdde8946",
+    "url": "https://public.tableau.com/views/SeasonalityofSuperstore/WW43"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/Workout Wednesday Superstore Sal.hyper",
+      "file": "inputs/Workout Wednesday Superstore Sal.hyper",
+      "bytes": 655360,
+      "sha256": "f18ece9fe6085bf8fa9c5aa3892e2422c76c269c945eac66956e6d6743cdd1cd"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1715.twbx",
+    "bytes": 9271,
+    "sha256": "381291efb8ed896dc8f69d0c167ff06e3d5a2cf74d0b5819131732e135eb8dd2",
+    "url": "https://public.tableau.com/views/EPLPoints/WW15"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_199qljl0fo3mte10j81fc1.hyper",
+      "file": "inputs/federated_199qljl0fo3mte10j81fc1.hyper",
+      "bytes": 65536,
+      "sha256": "4b2a165f2928205ab3f2afd2135fd0ff395f9f487f5e9240aeeca92520a83caf"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1926.twbx",
+    "bytes": 303415,
+    "sha256": "8bb0d1cd7908e057ef50821f5710df662c3a1ee8b56fb27e15264e655052c5e0",
+    "url": "https://public.tableau.com/views/WorkoutWednesday2019Week26KPICard/WorkoutWednesdayKPICard"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/Sample _ Superstore.hyper",
+      "file": "inputs/Sample _ Superstore.hyper",
+      "bytes": 720896,
+      "sha256": "658d84970ada443868147d5c58c11106bd4d8e7bf212a5123d293894e8931cf6"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

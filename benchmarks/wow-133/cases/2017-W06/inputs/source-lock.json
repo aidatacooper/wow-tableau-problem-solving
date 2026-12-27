@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1706.twbx",
+    "bytes": 448335,
+    "sha256": "c25a5bda85ec3c4ae1405d9c97a729fafb98d9747447ca05df3cd62170199b80",
+    "url": "https://public.tableau.com/views/workoutwednesday_week6/UKPopulationProjections"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/textscan_0vyh8t41wimzu5155215d0y.hyper",
+      "file": "inputs/textscan_0vyh8t41wimzu5155215d0y.hyper",
+      "bytes": 786432,
+      "sha256": "d608315d1de7f2fad6dd9f01ea7e16361ebfb197877effd5027890768937e32b"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

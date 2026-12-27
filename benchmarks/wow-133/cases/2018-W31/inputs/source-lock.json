@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1831.twbx",
+    "bytes": 118740,
+    "sha256": "eff259d530dd746efe76314aed46f930f4bca300eb54ded8a88b207929b9ba34",
+    "url": "https://public.tableau.com/views/ShowHideLegend/Answer"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/tableau-temp/TEMP_0bjacpb0sxrj3l1fcah9r1qvw5bq.hyper",
+      "file": "inputs/TEMP_0bjacpb0sxrj3l1fcah9r1qvw5bq.hyper",
+      "bytes": 327680,
+      "sha256": "3d34d8937802be99e87ef24ce655ec0dfc0906200e86aea55ea786e33a4db011"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

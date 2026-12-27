@@ -1,0 +1,1332 @@
+{
+  "2017-W03": {
+    "challenge": "https://www.vizwiz.com/2017/01/workout-wednesday-state-of-us-jobs.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "27057524e19af8eee051294668d00f3bb21b9b62c87bb785739d0b5b040d4bc1",
+    "files": {
+      "build_replication.py": "b8da650ef7054f799e1ab69ed1a4618509aa1574c25a07d567a7a65f598a8920",
+      "verify_replication.py": "5e0eab1f357d5f5cd26858287ba70a2409f99164be1c84a143760e8176099103",
+      "inputs/source-lock.json": "4bf3e878b1bd99907a270afb9beb579a965187cd82037eae12bb28cf427004dc"
+    }
+  },
+  "2017-W06": {
+    "challenge": "https://www.workout-wednesday.com/2017w06tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "0f9be8393b64392ce3c8bc7022bbab9fae5ac322f31c0e7f379573e96949de6f",
+    "files": {
+      "build_replication.py": "eeffec37abdd03fb2516b713b7007473402e1acaee107af7a933c9809d84dd1d",
+      "verify_replication.py": "781522440852e0688011fdfb8a989c74e25e7ed01e198ffbf38ab1cf5c5ce545",
+      "inputs/source-lock.json": "f0171d2ea50e92feb00983dfb6698afce6e452ef5ef8b8b323b3e04be4c980eb"
+    }
+  },
+  "2017-W07": {
+    "challenge": "https://www.vizwiz.com/2017/02/ww7.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "81516df79da4fab3fa98b1fc9b1c3a7c07180c349f743a9aad3ee918a36503e6",
+    "files": {
+      "build_replication.py": "cef178a45407111f7ef8c2424d7ab69315115c1a99797b888bc50327ad310698",
+      "verify_replication.py": "84c7297ae417f9394cbcb9254a92d0887cf8f4985fc9462913dd9afd257f69d4",
+      "inputs/source-lock.json": "37d318f35c898f06e8b7bbaf487881de662a6a796a7d302fd1d2b557dbfe4341"
+    }
+  },
+  "2017-W08": {
+    "challenge": "https://www.workout-wednesday.com/2017w08tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "97c0886d4f320a02e985083a516bae18055d903dab2105e7cc1ac7d352f2a585",
+    "files": {
+      "build_replication.py": "608b3e4d6d4fee6cd37c2d8e61e1e4191ed3bf43c1fb10700d97a86217b927c5",
+      "verify_replication.py": "b9476871a6c86b815a2e4e72163f6c6cb96cc436a5fda0f793555b0ba6e512f4",
+      "inputs/source-lock.json": "bd96de58d8a815bb0dadb8b28193c56aa4fc53e3a8f090d53963eb522e088855"
+    }
+  },
+  "2017-W09": {
+    "challenge": "https://www.vizwiz.com/2017/03/worldseries.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "714281942942e32f32e63bc1ab9d9411c9cc926c5d22051b001a89ea7502d79a",
+    "files": {
+      "build_replication.py": "252b9c600d5975a1ab856c0e082a965c45dbca65c22961303e4739a2e7aff118",
+      "verify_replication.py": "e7f84504f1d9fad182b51e4723802fc4d7dc8b710e8fce1349ee5a7e77551a4e",
+      "inputs/source-lock.json": "20565b09c66e13937883576c11b1ee2c35564e12fa86795e69754493dd6b4119"
+    }
+  },
+  "2017-W10": {
+    "challenge": "https://www.workout-wednesday.com/wow2017-10-uk-home-prices/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "f3cb5095f8c51b0f8cfa83ca5b25b4e4e1f02bd03e19e1630320b99599312eb9",
+    "files": {
+      "build_replication.py": "037df4f40f139e1480f853cc795211184a9c5112923ba757b7d1bf2049d0d4a1",
+      "verify_replication.py": "f1dc3da12dee3ad3226c7da213ba77d84e86648987a6e5e9fc56b1f486d21157",
+      "inputs/source-lock.json": "53615c75331aeef87df59e0f523bf86aa192369e048e46f2b4d364069e97b9b1"
+    }
+  },
+  "2017-W11": {
+    "challenge": "https://www.vizwiz.com/2017/03/heatmap-calendar.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "8113d2676222c6165d1372135a1908312228b33b73143131108472d358251ec4",
+    "files": {
+      "build_replication.py": "675356d6a94c57f77f05af25ce400184fd6344e212794e85d41ee3bff0728321",
+      "verify_replication.py": "f5a5c92395ffcba411f46c85ebf703ea2c17b0d9c15f03ec0dd9e2226220da4c",
+      "inputs/source-lock.json": "26dfc066c3e03c7d9ef227656458c97b9a0ef1d87f7ccd75a4296922ebfbd969"
+    }
+  },
+  "2017-W13": {
+    "challenge": "https://www.vizwiz.com/2017/03/benfords-law.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "2a6deda5622faeb0c31ecf20b608c8c80525fedd0a2cd8d96fcf9bbce32a3564",
+    "files": {
+      "build_replication.py": "4e22ba633107228c42af1678adf1ace3ec5d803aebd90ecaaa13417a23a080df",
+      "verify_replication.py": "216f74b0b87ce516457c57cdc632e12ae04f7a63517fc30a4558a254c5c61ff8",
+      "inputs/source-lock.json": "ce43b09c56165e9957fa3ef79f19830dbc85fa296b6934850fa7dbf3a232644c"
+    }
+  },
+  "2017-W14": {
+    "challenge": "https://www.workout-wednesday.com/2017w14tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "7af1f6c95cc4b671ad5ed209efbaff4174c3b4091c20a355eb8c61662655ee2d",
+    "files": {
+      "build_replication.py": "57b3990222e57361de3e05885dfefb1c0cfffa5e6a369dcc14ff2f57ac7a1750",
+      "verify_replication.py": "af153b80e2d5e8c13677a4146e88d4078f447986c9ba0e14bb796b04b5920bab",
+      "inputs/source-lock.json": "e487a4b4576f6191754aedcd0aa5790c496e20b77852535040c8c12536c98716"
+    }
+  },
+  "2017-W15": {
+    "challenge": "https://www.vizwiz.com/2017/04/epl-points.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "9b1b6d840fad30406bcb17ac90a4d82776e42617b77630c94c8c42d230e9ad99",
+    "files": {
+      "build_replication.py": "dfe28c0fc6fcf9d70f42f14997c67b2d27b0647c2a625c9ec83aeac2d282a595",
+      "verify_replication.py": "f8ea156db541ad64f67d288aa5d7c068da2e0ae2974e875e32fe20fa6ad5fb1f",
+      "inputs/source-lock.json": "dab7b94eac6ece76830701f2b04c4d06a626c10d84dcd997ee3d0fbe02098b88"
+    }
+  },
+  "2017-W16": {
+    "challenge": "https://www.workout-wednesday.com/2017w16tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "02946f40a229260ac73254543620b5a558fe1f866067f955a9179cee2ba74c99",
+    "files": {
+      "build_replication.py": "6db45af2559a6982f249ed8c6327165b1be3a5a09500f56b0ed30cb66f007820",
+      "verify_replication.py": "8afe56b127c323f3cb6eca227990ea4cbf1067fbeeec4f67f81736e798fc590f",
+      "inputs/source-lock.json": "33cde9afa5f13916f27df92987dc544ba468fa10c774b581c06d6f9972aeb11c"
+    }
+  },
+  "2017-W17": {
+    "challenge": "https://www.vizwiz.com/2017/04/product-spread-1.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "1846f07a5ffdd92d439f829366e9ac777cfd6919c20674e873f9047a0c8cc29f",
+    "files": {
+      "build_replication.py": "c12d98dd3d0c278a9f4e69f04054ae37bcaba3d98582265b261389604317a658",
+      "verify_replication.py": "a3e75933a078f4cd0a531867f709c02afbb60e1a85c5ebe8fb82da67f7e3aa25",
+      "inputs/source-lock.json": "e8bb0c492269f4e33eec7b42af11a5885ceb7620ba1679607b6c690d7db79557"
+    }
+  },
+  "2017-W18": {
+    "challenge": "https://www.workout-wednesday.com/2017w18tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "131403569f62dd7787316c457d08a6eedb4540ada56a782d0c7c87d10bae7df8",
+    "files": {
+      "build_replication.py": "cad6b95b36e84d76147bb4c50904f9a78db274f1dc38e5926bbe55dc41561a41",
+      "verify_replication.py": "fb984815da9d8a72b05c929e34ecb38b6de4a53905a58332b9ace47b72015834",
+      "inputs/source-lock.json": "15a09f05da7ba51bf68b1cae927caf0b00f98e9c661114e69900c03ee2f6a09e"
+    }
+  },
+  "2017-W19": {
+    "challenge": "https://www.vizwiz.com/2017/05/product-spread-2.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "d888f921abfa42fecb62a9ebf2042dea3e6407716258f404be1a18105eeecb32",
+    "files": {
+      "build_replication.py": "c1310d645fe5b8eec078bcd8497b89b23bfa2fbb335b0ab3336edffb4bf99d69",
+      "verify_replication.py": "1c287d29e707d543ef34cc9a083aedddc466a971f91bc96c0a6b9afb420a4c68",
+      "inputs/source-lock.json": "4745a9abd5c033fa47e8d386b286068bf62208af28a7e1fe880e5b639b21a7ba"
+    }
+  },
+  "2017-W20": {
+    "challenge": "https://www.workout-wednesday.com/2017w20tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "14c319693b2b79bbd7a11e9b7dcfab59805607e4577d5b6885c26768e520eff0",
+    "files": {
+      "build_replication.py": "94728fb33a38f2c08eb768e56692819dff1daa40d009efff90aee9a6f45f192f",
+      "verify_replication.py": "b41ab16873cc2e6144dbb8d3fc5c29ffe2fda4dc8767240fa6d75ca4677f12b1",
+      "inputs/source-lock.json": "a645dd061b076e856b7d135500c99103dbcf221e915c7a046d681e02776d3af0"
+    }
+  },
+  "2017-W21": {
+    "challenge": "https://www.vizwiz.com/2017/05/ncaa-final.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "11a69da00a7184093654a48133b80950cc94652d6da90a3ce7cc71f66c954561",
+    "files": {
+      "build_replication.py": "798b66da35275d5c801aa97fef9fc5c71cab32dc5e2d0c46120132647567f1da",
+      "verify_replication.py": "be5f1d9f9dfe1bac43f0b4d2448488098ef1e3b1c0e06cffc8bbf28f966c3825",
+      "inputs/source-lock.json": "954807cc6434a05fbb00397be9210eb45060881d3e3d0cc13206f9d28a69a332"
+    }
+  },
+  "2017-W22": {
+    "challenge": "https://www.workout-wednesday.com/2017w22tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "102d3d23602710d30fe0da74db8b062c88b8b76c2c342befa8c827d5882efdca",
+    "files": {
+      "build_replication.py": "8a536ad309f2b8e639ab351188e2a5edb05ed273431288be184f43e3753d7a82",
+      "verify_replication.py": "3ea69562fea709864a3803e3de61772ec1d1a19a3c9f52ea29b6e7f6700f3d86",
+      "inputs/source-lock.json": "c56afc9ab14e240135a4d628020eb184d48b872375c58b43642f21f0e6d05d01"
+    }
+  },
+  "2017-W23": {
+    "challenge": "https://www.vizwiz.com/2017/06/ww23.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "05985ca3f012d8fc7ea7a9dbb57e6d0c81ec0d1bbca6d93a9837ac197275d9b4",
+    "files": {
+      "build_replication.py": "d822eed78cf0eeed1166cd0ed778663a8f965f20115d8e69d980ff70b5d4f1c1",
+      "verify_replication.py": "c7fd49445b7731f96fa363dad201be5bdc3689642b7889f379be4b6ff758ce9c",
+      "inputs/source-lock.json": "0c49e06e07e5194843516904a43579ead7f7c06fc1dcb14442fe3f03280469cb"
+    }
+  },
+  "2017-W24": {
+    "challenge": "https://www.workout-wednesday.com/2017w24tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "cc371989d53a7f595f22b8402829a25bc143770eefa5554c4c97d1ec8143a7f2",
+    "files": {
+      "build_replication.py": "d2d59c2949560a4242d34ac655c26a66e0bdef5e25ae8ef61e4027855f18567a",
+      "verify_replication.py": "669f89bc5d4cfc47b1017bab806baf7e382042766e4b897aa5d699d4c3d5fd22",
+      "inputs/source-lock.json": "ab34cfdc6d3c290aebe224849faccb78ef81b1ed0cfabdd1b41c99fd050c778f"
+    }
+  },
+  "2017-W26": {
+    "challenge": "https://www.workout-wednesday.com/2017w26tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "189f40f73cfb8a7f140211f04056a7534adc1fd51e2b483f7157fef9b2201732",
+    "files": {
+      "build_replication.py": "45dec2207bd8ec59eef784e4ba7282b0ca665bd5077b67eaae78dcfe0c0a5fa7",
+      "verify_replication.py": "2e30542eebf688f616b1e49df264ed6bc75e38fdbebfdb35181c243344d3854d",
+      "inputs/source-lock.json": "35a3775c76930ee97ee62970d348b552b95605d83544944524d8dd999ecd380c"
+    }
+  },
+  "2017-W28": {
+    "challenge": "https://www.workout-wednesday.com/2017w28tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "4a097e235660263ecf543a80de68b3ecc59e20bbe9011cc925eb3f4181430041",
+    "files": {
+      "build_replication.py": "19222d7703357b53d4800bc6cb7a2804c89434237d29e661a546f6eded7fec90",
+      "verify_replication.py": "3a5642c2bae55708a0b9ec42ce1e12196cb9700d551139506cfd5a6720b78052",
+      "inputs/source-lock.json": "f46ecf721146d99659b301c5c452d878d0bb1c22cad8a988445c441382b57bd5"
+    }
+  },
+  "2017-W29": {
+    "challenge": "https://www.vizwiz.com/2017/07/who-sits-where.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "7981a44aca3e2ac96db78fb8383face365ac99a7eb70eb1af795c05617824117",
+    "files": {
+      "build_replication.py": "7d066210cd9bcd28adcc2447667828ee27763a56ec360b895b9d34fb01a590ff",
+      "verify_replication.py": "47814c035649140c87ee125ed49f2e97499722645e172f990143880594bce13e",
+      "inputs/source-lock.json": "7124051c3e0ab45c1a181a4dd46ed266bfa6d8f7a4376417f8fcdf411c8e77a8"
+    }
+  },
+  "2017-W30": {
+    "challenge": "https://www.workout-wednesday.com/2017w30tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "62e70e97b7fb20c2fe336d470bf4b25e9c8e6647c26fd6a2e27a626ac83b90d8",
+    "files": {
+      "build_replication.py": "03de632bbf3b6caa0dc335ac79e085502bd7aaa09c2126fa37a560f70a080966",
+      "verify_replication.py": "900ddae7f4a71bfcccd043352db5c5886f26f28332e7016578b3be63b3711158",
+      "inputs/source-lock.json": "4ca4b71b8d354995c62915640d77dfcfa1bb74768a15bf4472ef221fc2551a26"
+    }
+  },
+  "2017-W31": {
+    "challenge": "https://www.vizwiz.com/2017/08/ww-baby-making.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "3f7d0fcacdb327b89745ebb75fc8a8a95eefa853e67da3c4500ba90ca26786ae",
+    "files": {
+      "build_replication.py": "b5cd78f13fe308ea9c0553eed5055d6886e6f1210204033623341356bc0a2765",
+      "verify_replication.py": "e96761dfede99e711ff969a72a1446d5e939cae8953beeab6993262a0de9718c",
+      "inputs/source-lock.json": "fcf14b7b1c073bafe06954e953984ab6508f30432537886523dfd1f3e369bc74"
+    }
+  },
+  "2017-W32": {
+    "challenge": "https://www.workout-wednesday.com/2017w32tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "8ff72d1ab6d3a2a866b8700b9fc5bf3cda5c29ea6fd7b76046dd9efc35d57a70",
+    "files": {
+      "build_replication.py": "8f78658fbc0b085f6a8894c3672e17579c958140567f51b9df34f61f8fc69a90",
+      "verify_replication.py": "4efb9199040cfd7dc3d2beeff1e1dc8a25a54dbc0d3eafeec309a2aa41425249",
+      "inputs/source-lock.json": "7b40895b7338748d508c88bbc07f40cf1a888e24e4dd4e473735b9c977cb92c4"
+    }
+  },
+  "2017-W33": {
+    "challenge": "https://www.vizwiz.com/2017/08/home-prices.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "e93df54f3a885354fbeafb7d5b431c2ec67244c23deb53f8ee1e55d8a70ed3fb",
+    "files": {
+      "build_replication.py": "0f3467eb992c1421fa631c1d9f74964c5539796c494ce4e9ba4bf19830343754",
+      "verify_replication.py": "b219a89bd7de747b65ac003b92a553e5a8ce0fcb5d8d13017b776686ed776855",
+      "inputs/source-lock.json": "0e93d5a35b60a8444732be51e2b9758ca55eeb3a3bb9f24129ce842dd73572e2"
+    }
+  },
+  "2017-W35": {
+    "challenge": "https://www.vizwiz.com/2017/08/ww35.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "3883b397b91fd270770aa2e691a9f95b9f7f58bf1a687bc6793d1b3331c59d5b",
+    "files": {
+      "build_replication.py": "926388659b37472c534d4463c4d9291e0e987fcb35e4df4aa82a3a78be6cb2aa",
+      "verify_replication.py": "0774f4e8ef0bc1b97738ac95b5967b6292254d22e5f31c7c5ea91a0fc6b48fb3",
+      "inputs/source-lock.json": "5b3e37fc42861db612829d799c92d3637946c49c6c56999174d158e6082ca530"
+    }
+  },
+  "2017-W36": {
+    "challenge": "https://www.workout-wednesday.com/2017w36tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "3c2e4489b994aedcddc3d9b8959271f29dad165521f0e1e8a59363ce82ab728e",
+    "files": {
+      "build_replication.py": "11ffb38fb69368a85bb30dc23815d9c2a746193f86805387697a676449a1bbe8",
+      "verify_replication.py": "9ddf9471026116cafe704d65235729b9af91c5bbf013cb87bff715b032488b68",
+      "inputs/source-lock.json": "65901b20f235ec43a6dfda4fea69ce5c72850423931382798da936336a7b1370"
+    }
+  },
+  "2017-W36-disney": {
+    "challenge": "https://www.workout-wednesday.com/2017w36tab-2/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "a42084fe28d930f9ae3a36e72f1b171c3c39aeab6f417d73dbecc46ff224c27d",
+    "files": {
+      "build_replication.py": "7e0ada25ac415611aadadc1655aef312aab60c1a24d5245c595a31304940b4ba",
+      "verify_replication.py": "cda61e10ae3a7367b748a9cff6c96647a2a9bafff2c0eed47ee7f6da97099bb4",
+      "inputs/source-lock.json": "cecc0262d5a5bf090dbf9ba80c8ce702bf3400c8ac85fd9b4aa80e64aa4c45f6"
+    }
+  },
+  "2017-W37": {
+    "challenge": "https://www.vizwiz.com/2017/09/ww37.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "1be2640f2eb9eabfea3ecbafdda56b8b4f816323484a99fd64c5f51daec98dd3",
+    "files": {
+      "build_replication.py": "7ea5cf90d48f654887d058a7667dcf33e447899903001605c4ba6bf8910b22dd",
+      "verify_replication.py": "a7755737ee69ba19b97c29c41a4c623f98f819f38bd3424ab442a33e3e0fa59a",
+      "inputs/source-lock.json": "35a634111d080a70a0f1b561bb2ac6ab4656133f209b6279062b6c86ab83a897"
+    }
+  },
+  "2017-W38": {
+    "challenge": "https://www.workout-wednesday.com/2017w38tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "8634dd6acca856862b2969d0032b8d92fe119acf6c72ca081cf6e168f8e18e0b",
+    "files": {
+      "build_replication.py": "097e829612d680a985245f8c593781a78f27e4fbbdf21de88eae37bfdd7aa1d4",
+      "verify_replication.py": "02c0ecdfc7166858051191eab5740ed65f2064953a9c6269f01207ab1a4b18f0",
+      "inputs/source-lock.json": "86e165348ba354617948c138450b885f4c624a5b3e1ade81bae13060d295cb6e"
+    }
+  },
+  "2017-W39": {
+    "challenge": "https://www.vizwiz.com/2017/09/contributions.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "f9798367eebe542270a65781c39afe3df3be27df535944b653d9d358e3a000a6",
+    "files": {
+      "build_replication.py": "cad599a4ec0ba16d396c855dc955b2b1635cd357fdb65bc9d76d95bd7405827a",
+      "verify_replication.py": "9288670105c4daf6c4f7c379f3d4c27444ee4ded84e0db69741802a0ffba974e",
+      "inputs/source-lock.json": "ad4677968a4a24964e247a96ae7fb60ac8fbd74ced213d101b79725976a41c8f"
+    }
+  },
+  "2017-W40": {
+    "challenge": "https://www.workout-wednesday.com/2017w40tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "25dc3f5ac4bee2a3b0642fb67e417343ef78932a48139c1e26b29f9c1d50f93f",
+    "files": {
+      "build_replication.py": "c7cdc9cde1c5a7f481655132d21f858074c34cfff71575db1ea85863730240e9",
+      "verify_replication.py": "3b7777d0f9ed6084ac1986aa59fa84605136234afb10689cb176dd18697f3d37",
+      "inputs/source-lock.json": "265163d20df331bdc45f3a4932a16064b525e9395b22df45ea91a4b4e4e0dcdb"
+    }
+  },
+  "2017-W41": {
+    "challenge": "https://www.vizwiz.com/2017/10/drill-down.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "59ceeb5733ae3383b408f8a4fc735af623e942613cd97a715d484de8c6be3b7d",
+    "files": {
+      "build_replication.py": "180cba24876bc6dae77118150c80d0d25a0d534cabe793831527032b081b167e",
+      "verify_replication.py": "e2047e6e9331d9c8ab8b52410ec54331bbd41660538a4b7c0abc594346c27e9e",
+      "inputs/source-lock.json": "a3295d505b78a77f026968e729db7611d520f393d21e313a656fd82ce89bc939"
+    }
+  },
+  "2017-W42": {
+    "challenge": "https://www.workout-wednesday.com/2017w42tab/",
+    "review": "excluded",
+    "reviewed_twbx_sha256": "6048e78ed4fb6a227741ed681c1afc577cd2b1fb5513168914e9b1ca8a92cd51",
+    "files": {
+      "build_replication.py": "3526e3431bb810ea422a81826db4262d01e279b25d276df5b72b0b27ac8d3ea4",
+      "verify_replication.py": "ea113c0c0a53128b66f98306c4a6dd447a280cbdd9374776958816f8844673d6",
+      "inputs/source-lock.json": "6d361f00707aafb43eca7b79d65d7f490fd5a5dec8ff759db7c6732e25e5102c"
+    }
+  },
+  "2017-W43": {
+    "challenge": "https://www.vizwiz.com/2017/10/seasonality-of-superstore.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "c5ec1b6196947dff4c9d0360adf9966eba4b688d847c333999e930f1f4657b90",
+    "files": {
+      "build_replication.py": "b30795a4e40bb030de7a9e801f8dfb4fb024e83f86b427e4dd1a2f8a2b06b4cc",
+      "verify_replication.py": "dabe2c4f7c2cd55ceafe242dffa116c0f157387b338e344dac9db54a8855b06b",
+      "inputs/source-lock.json": "ce48aa8545c2acd2cfc5a2e179fbee9320f3790f6c76c78ac2a2cbdb2b3f968b"
+    }
+  },
+  "2017-W45": {
+    "challenge": "https://www.vizwiz.com/2017/11/stock-portfolio.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "ec848dcbcd5c47226e7a9e531303ed94befc73abd0fac6b2845d126ff891a5f0",
+    "files": {
+      "build_replication.py": "312644b34a913643939a0c7a572f63be2b3f24979087a4a9b210101647cc009d",
+      "verify_replication.py": "0a27520537e032e1b240e31840cd4f90ef0e2689be8fc3c5b7913706359e0080",
+      "inputs/source-lock.json": "a8b2c5a676f3c575b460285a08a260f04de5e953649281eea45cd55226a73977"
+    }
+  },
+  "2017-W46": {
+    "challenge": "https://www.workout-wednesday.com/2017w46tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "ee3489a813a4860ea5197723dc9e8466dc932ef81c6febb4ffeeb4f1471acf68",
+    "files": {
+      "build_replication.py": "3519598377442ddecb2f0caf5913d4f292bd6acf9cabe01fe771e3615d8391f7",
+      "verify_replication.py": "c1ea4cb6857b08a9c40e70491f7b5c8a4b81052985c3076effe8378cddbdc4ae",
+      "inputs/source-lock.json": "81b5290f773d201cdc62199a2c303ec8fe262a4b1415095b05b65ceaff335850"
+    }
+  },
+  "2017-W47": {
+    "challenge": "https://www.vizwiz.com/2017/11/fun-with-formatting.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "dc937218945b2ebd77e2885608bcdde515608a001abadec89acc104431db9c2a",
+    "files": {
+      "build_replication.py": "6ff596cfea2283a91d8957e10ee3582bb9b5b8961a10d0b3fa75ccc7b1d125c7",
+      "verify_replication.py": "1ca3901fc7fb50c853af4ac311ad27c5b9f6e49c479930fb54efe872508b7229",
+      "inputs/source-lock.json": "a2ac4a618f72e26bb981c7b44d3ae4b2f0001240cef0a7a9328587d9e6dccb98"
+    }
+  },
+  "2017-W48": {
+    "challenge": "https://www.workout-wednesday.com/2017w48tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "08aa8fbcf7cd1b61488f2db50fe50e425e68966a4bb423276c253387d96bf8a4",
+    "files": {
+      "build_replication.py": "e3030d3882cd8b5b7db1bbcfc25463c5fd5670613b62648341d47c0d0f975169",
+      "verify_replication.py": "5ee3054c8dc373e3bbfde4046f9b63020d80e9dce224ac4bfc768815da98c4d0",
+      "inputs/source-lock.json": "09fe0469351db03586437e7ddf75518587956b8c6c16dd38e460f57c550a4105"
+    }
+  },
+  "2017-W49": {
+    "challenge": "https://www.vizwiz.com/2017/12/letter-position.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "516e1475a861514913777f8dc4efad2cc54357dcf943694892b7c5b6e2ef09ff",
+    "files": {
+      "build_replication.py": "4a8f12c79b7c79fa9605be5963a4594c5601dce58c8409c0e85cad19917147d2",
+      "verify_replication.py": "48eeaa0f003e4fd72661074bfdd5ae32471dcbba99c116e3990faa07d6833933",
+      "inputs/source-lock.json": "c33a3918e3b981762e3219a406145d35cec56f9e244ccefc54c8fa6fcf94756d"
+    }
+  },
+  "2017-W50": {
+    "challenge": "https://www.workout-wednesday.com/2017w50tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "5fdd97c192f11353dfd396993005b5f658f19004d3029e36d74a2f3d8bff5665",
+    "files": {
+      "build_replication.py": "d1caeccc9c029e52423e890945e653ca0fb8fcdee1efd812ab0f081db269e988",
+      "verify_replication.py": "cf7b8ada06a304b7160375284f97c97a4c34ddafd0f5796618053639f61a47e0",
+      "inputs/source-lock.json": "45540c330859b38841a58ba8121d472ba0c8576881ed0b741c8075c7b80af5b0"
+    }
+  },
+  "2017-W51": {
+    "challenge": "https://www.vizwiz.com/2017/12/ww51.html",
+    "review": "passed",
+    "reviewed_twbx_sha256": "9b37ab62e2db78d3e78ade880f6dca1ce67302b33b5c712325b44ec9ff4d15d2",
+    "files": {
+      "build_replication.py": "cc5f03d038e98ea3517c2ca3109c1e872f95477eba72cb3ecb2a0f08f83adecc",
+      "verify_replication.py": "982ceb77b69aace25b4b138cf7f362c331ae875e4cecfaf32b52cc9f44d94895",
+      "inputs/source-lock.json": "7b6017665801af334ee79fbe828d5ca3e4b5da62b9128da50efbdfddd04b3f1b"
+    }
+  },
+  "2017-W52": {
+    "challenge": "https://www.workout-wednesday.com/2017w52tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "e49c90afdf2caa63430f426f0c7ed7985a654431f8d3f630bd40f51b44f8a60e",
+    "files": {
+      "build_replication.py": "7a707e4c7979ce63c5e9f9957400670c25b0d2508e649caa44dd1ee23952ec81",
+      "verify_replication.py": "0fd1590f83856c4e09c9180867a2089d66371b5adac2c8c0f656380045773457",
+      "inputs/source-lock.json": "588356780699fab579537533b1291f941081ce56e406635fef56a5f1905fa32f"
+    }
+  },
+  "2018-W02": {
+    "challenge": "https://www.workout-wednesday.com/workout-wednesday-2018-week-2-year-to-fiscal-date-running-totals/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "15952ba42eaa2741ba67eb0b5fc6816cb99dc17f5d4cc889081a13d094d60845",
+    "files": {
+      "build_replication.py": "966bd3ba9c073da7aebef0c6fe4a2ae1c2e19e0bf510692237a83bb10b6f9b28",
+      "verify_replication.py": "9180f47305cc5c05a8d9a6a1b0ea29078303f6cadcdd014639cdae25d6f7d9ca",
+      "inputs/source-lock.json": "7ac467ea180ac320c7fb9762c0e752f81abcb953d3189a952514099bbb4934a6"
+    }
+  },
+  "2018-W03": {
+    "challenge": "https://www.workout-wednesday.com/week3/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "f043549be5a2ddf5e5fbccf4a1e6bf0471987c512dbfa9f0f23f60e2d1e69e8f",
+    "files": {
+      "build_replication.py": "4fbec11a30cf18c79f3327239f11d81474dd3e430b2dde26c546285f9b73ff5b",
+      "verify_replication.py": "1a4cbbace64f67d53f1ec2bd7998bc0a4a0d773daf5a10e7e093fbf14a78ddbd",
+      "inputs/source-lock.json": "f92a0d30807076ed1686534ba6b7a7178774152359a8767e39f8156f0dfa6820"
+    }
+  },
+  "2018-W04": {
+    "challenge": "https://www.workout-wednesday.com/workoutwednesday-week4/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "64c8dca200afba93d4732e73df99b6cd73bdc426340c93c9814eca674985d2f2",
+    "files": {
+      "build_replication.py": "beb09aa9573a582bdaf7ee120a405595f214106283d2fda461fa530c3534c288",
+      "verify_replication.py": "5b99460c94abd44ce226bafb7b434d4d338726488a6160c0e8e94c3d9c838b5d",
+      "inputs/source-lock.json": "cf48835a6421c48851c2c8da66d4d924b5608bc7af615a7a4b3a7b1d5068a3ac"
+    }
+  },
+  "2018-W05": {
+    "challenge": "https://www.workout-wednesday.com/workoutwednesday-2018-week-5/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "5eb13ab181bf55cb1f87765f598525307f424cfdc6642a86acbcc45b903d411f",
+    "files": {
+      "build_replication.py": "2f9d60c92f4c82b5a2a55ed83bfb07e3313a1042405ff0f42580cef230a0050d",
+      "verify_replication.py": "81ab64ff55a6c94db896c07542982a7859d8b96356c0e35d5d6968cf2fd94961",
+      "inputs/source-lock.json": "07289cca16f8944827a393ec8b50839391c2310d1ac75714b939a7be006aba0b"
+    }
+  },
+  "2018-W06": {
+    "challenge": "https://www.workout-wednesday.com/workoutwednesday-week-6-regional-sales-across-the-product-hierarchy/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "e3ff32510f33f7498489b8b169420a558f31dc2c0081dde49a417092c4f56ef5",
+    "files": {
+      "build_replication.py": "01707fb2e5fbb4c8be1a1d72d074501f5e5d8943782302dae4e3a5fa1d0b20b4",
+      "verify_replication.py": "81859d995ebdf06be21eca86c35a4303a58bc3a811d11d1bdff807e9eb1d87a4",
+      "inputs/source-lock.json": "4a122a85761426df648c73c5aa400bfbfdde14f89c404b2baa3bbfa486ed708a"
+    }
+  },
+  "2018-W08": {
+    "challenge": "https://www.workout-wednesday.com/week-8-is-it-a-trending-baby-name/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "6963c47c20410394e922a0f12f5bcabe067a8dbeb181e481bf17b990c43101f5",
+    "files": {
+      "build_replication.py": "ca21a8c0d129651485c8fa1b4b5a8ee002f56afc1f0e510caad1dfd19a650ef1",
+      "verify_replication.py": "1312952e3c776c61a20660a2bea1ba33c6c17825fc800b7863bf403249d1c950",
+      "inputs/source-lock.json": "5a220733602d13256f917b1f9c61f4a2a8edb991b6c6ba5633d487b263e27fae"
+    }
+  },
+  "2018-W09": {
+    "challenge": "https://www.workout-wednesday.com/week-9-highlighting-all-points-in-the-year/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "3407646d958e6dfbfa0debf4c092271bf3d375202881dd5d702e594e541dffea",
+    "files": {
+      "build_replication.py": "664f8c281eb96d56e79da72b3d62e14987d01bd7c1783dc320a28ec9afeae3b2",
+      "verify_replication.py": "9bae45637d13018717fe04211d9cd273b6b0a5820c175e0d7dbc5e7586ba8dc3",
+      "inputs/source-lock.json": "a5be7612778217fcb922328ee61c7c93f7b48b8c5c3cc03a8e42dfaba08466e1"
+    }
+  },
+  "2018-W10": {
+    "challenge": "https://www.workout-wednesday.com/week-10/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "6b8e819b0654cb10eff893f52b71363c97de5ca60f4e1c43c6712e3c97cc57db",
+    "files": {
+      "build_replication.py": "3fd0365c3b56a58b061f871901eb766f7c527cce7a334b8a995b30878392d1c6",
+      "verify_replication.py": "646d63339e95b758d56ad56d24adf513b7a5a7112a19fa4a0d24c29192179a54",
+      "inputs/source-lock.json": "35040618bc35758eaabe7b0898fd779f1b024be88457258a787946fe83db886e"
+    }
+  },
+  "2018-W11": {
+    "challenge": "https://www.workout-wednesday.com/workout-wednesday-week-11/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "53c09f5fc9c3678cdb1946615f078ab368449c027b35235b26ef3b7d339bfd14",
+    "files": {
+      "build_replication.py": "a3147cc1f6b8b0435075457d7f495777f4a5bf5344d9099fdaaa74ac9ca815b8",
+      "verify_replication.py": "5dc6b69e79b8792212f5bab10a51d73942619fd14b7f56620dcb702b0823caf3",
+      "inputs/source-lock.json": "47a6f7b0196bfcb62244b6f9077fae54915a3c13707987df92a89b84dedca2fc"
+    }
+  },
+  "2018-W12": {
+    "challenge": "https://www.workout-wednesday.com/week-11-sub-category-sales-change-in-the-last-two-periods/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "80ec0a89f93c72b9bc1a5db70b167a02e5dda56f33d438044dbf4aa062693676",
+    "files": {
+      "build_replication.py": "bf8960a5c704d6135fe4fc481391082bd19ffcd2f797695965a22dbd1a51aa17",
+      "verify_replication.py": "71e62f26db900678d49ffcdcad61314038f145def9b8d22dd29bea778df61910",
+      "inputs/source-lock.json": "cd44927a8ed3389035adac81a0fc7274ab0aa576d5a7fd10ecd31e435fea19d5"
+    }
+  },
+  "2018-W14": {
+    "challenge": "https://www.workout-wednesday.com/week-14/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "c7a6f07a1f7dd6da14dbecd7bb49e1bb1f9dd54207fbb1a4478820902b8962fb",
+    "files": {
+      "build_replication.py": "51f533fbafc50d8d3b2e7b378a82d283c276e18e19c025dcc1d27748dba598b5",
+      "verify_replication.py": "d97262ecbfd86cc384a89ba793adfa523a28f21a811c273830544cf8556c59d4",
+      "inputs/source-lock.json": "d0aaf26eb42b186539a7ea6dadeafe4b881abda69abb8808e7f52de81b5044ac"
+    }
+  },
+  "2018-W15": {
+    "challenge": "https://www.workout-wednesday.com/week-15/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "c8d9de9e445b51e7d288cf4054c7da482732b7aff7f18f4d4a3a0836a1a436a9",
+    "files": {
+      "build_replication.py": "3a55d2c53e0764138ceeb743da41e92df88dad4a0b22996fac27f1c830ec23d1",
+      "verify_replication.py": "daa742bcce6cfa5f01c01e8048fbadee00677005866ab446ec0feacb4e55aed3",
+      "inputs/source-lock.json": "549c53783840e58b5cd9e76aed8bcf7a15d0b1cf82fb3bcfcdd30da9db69285d"
+    }
+  },
+  "2018-W16": {
+    "challenge": "https://www.workout-wednesday.com/week-16/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "bd19b31caf26eacce03979977fcdba9c30eba6e019436a6427de881a2761c85a",
+    "files": {
+      "build_replication.py": "8f5cc0f4287398144078e2c5e82b1cb5bc30c468b2b1da7c8fc3dab893602abf",
+      "verify_replication.py": "0eb1b3c17118097b22aed0adb83d51f7e65ed8a2d5c6906f5a0c6d32d53df02a",
+      "inputs/source-lock.json": "3c5f1583e2bfb8c8b561a5286b4d40f87cc471c08e8a32553cc0401912c5bf54"
+    }
+  },
+  "2018-W17": {
+    "challenge": "https://www.workout-wednesday.com/week-17-step-jump-or-linear/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "edd449f5426a99f9c9cf6cb9ce2f86b453e7298f27aafbd7243dc7a38af6b2e6",
+    "files": {
+      "build_replication.py": "0ecbaa0879343996da7bcf559491eca0d9ebaf695bb26be40b1a40fcbe8d1ea6",
+      "verify_replication.py": "1dd5bbf273501e4baae4fa08d7f1b5458004dd048dd84cf7a91e1b6058bcaa04",
+      "inputs/source-lock.json": "2a7b2508c2f9bd396e485a95980190b7eb348303e16470e6e38e67f88883c807"
+    }
+  },
+  "2018-W19": {
+    "challenge": "https://www.workout-wednesday.com/week-19-dashboard-presentation/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "36cd74400fe29f14f9c07af13da72f81c44c40ce5bda1e458502a47771e58eb3",
+    "files": {
+      "build_replication.py": "47f375c9158cdf85a1862ba032580786a73d78aa5cdf8650aebb456edb021628",
+      "verify_replication.py": "672997111f76c9dac28ccc223d6b8a83b83a1854b83387eb4e707211eb1e1af6",
+      "inputs/source-lock.json": "2178962a3212c6c9a4e58a420ec0b80b91e256d8334ff685cd98abf053ff7277"
+    }
+  },
+  "2018-W20": {
+    "challenge": "https://www.workout-wednesday.com/week-20-all-about-distribution/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "fda4e8021798c08f79474a3618bb76ac0b62dcd2f9a6e9e05c0128c5307903ab",
+    "files": {
+      "build_replication.py": "53873aadc7f297d9f2d64ee5cb51b35a3971517534b2fcb608b2f4d78230363f",
+      "verify_replication.py": "c847e29af22c3a03f386813b1f9fa727483e4c230de120046de861886ad222af",
+      "inputs/source-lock.json": "ec8fa349d49742c748a293bdf1612d7930f9a7f25777bcdf9cadcf2156aed735"
+    }
+  },
+  "2018-W21": {
+    "challenge": "https://www.workout-wednesday.com/week-21/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "d5e8ca4774fa8f2e47c1aee534fc6e956df2f0bcc42ae958d09da4c6a4ba06a4",
+    "files": {
+      "build_replication.py": "a8a21270c1bc270d89462b7cf267e0f85f48fe826496a03192efc4eb52c19de6",
+      "verify_replication.py": "e7d15c7f700bec603034b33a1172a1b8b3d76418b91367dc191a0258625732d7",
+      "inputs/source-lock.json": "f152fc25aef76212cd55cef111e826163126350a8837cbece68aca55c837f61f"
+    }
+  },
+  "2018-W22": {
+    "challenge": "https://www.workout-wednesday.com/week-22/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "82fa57770239d3e84e2c74cd4ef8d964f8fd73f06c8e942ec69adffadeadb0d3",
+    "files": {
+      "build_replication.py": "fa1cc6ef94ff53a639f6210222ada1c272ff179eb0a52c2d8c9bbc898bf66e46",
+      "verify_replication.py": "2fb01ed393d727c1838b533ebcda12ccaffdd77eea71b97eadbd533891ec85b7",
+      "inputs/source-lock.json": "2c8b232b3ce7b33a16239bddf55eec98212c90acba0ce26baac1214dbd850e45"
+    }
+  },
+  "2018-W23": {
+    "challenge": "https://www.workout-wednesday.com/2018w23/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "d110b7c0df0529cf8ca035b9de13a62441569bf116b360d82f020eccb1939071",
+    "files": {
+      "build_replication.py": "24e91f473a68d9afa72895dbc890875f4e168666b5d790f8664bff8bae1f4d37",
+      "verify_replication.py": "019271d98247539d2b65188d0816e862f2e9d25e2ab12de12e5afb58fff82eab",
+      "inputs/source-lock.json": "63b7e511f824d36374e1165b027669b19c3d6451c1986d76d9c7b63ccaa9419a"
+    }
+  },
+  "2018-W24": {
+    "challenge": "https://www.workout-wednesday.com/week-24-do-customers-spend-more-on-their-first-or-second-purchase/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "11ce466ffad3245b63f5e57c9067c9ebf0b6160a085ee54099c7b6e48770ef83",
+    "files": {
+      "build_replication.py": "c7ed57e28b377df2ac362f0ce1c06a5331939c90c9451359c3595b9640523549",
+      "verify_replication.py": "ab6de46b33730a5614f59ec1a6b70d2689670f9d9c22ef5ec946b6e37a0c4385",
+      "inputs/source-lock.json": "c555e7fef1dd0ff1a180b47e676c2cdd73a6327920e5b8313ec9811894423eff"
+    }
+  },
+  "2018-W25": {
+    "challenge": "https://www.workout-wednesday.com/week-25/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "ddda327d63b9898658144d137e2b4cf2d049242dec284beca0761acf9e72db5c",
+    "files": {
+      "build_replication.py": "4159df20b100ac445e8f350485282818951476e8fc76ba02aeedfa0c564032cc",
+      "verify_replication.py": "81f15ed1cdcf012c41f715e6a2fbb3287463c3b4289138c59ae96e8d0f9e725f",
+      "inputs/source-lock.json": "f8200853501253b585d293a6f0f57ce2b5b76b7714bcb5300ff52e0a2e7dab07"
+    }
+  },
+  "2018-W26": {
+    "challenge": "https://www.workout-wednesday.com/week-26-single-sheet-drilldown/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "5fd2c163dad4d419dcff9548a7d00bd2951e5fb1456b5b3bb66c08781367f6c7",
+    "files": {
+      "build_replication.py": "00fa96ee3ff46d69b2f3e212c7459c147d16254d1e871e18200b68641bd8a449",
+      "verify_replication.py": "f90894123e4b96e11616cf53a222c59859fa0216af1a0bbc0f6958611c8e03c8",
+      "inputs/source-lock.json": "ad4cfd0dab79cdc1904e5c596179e3afcf20283d104e9384c1b170194dfe8805"
+    }
+  },
+  "2018-W27": {
+    "challenge": "https://www.workout-wednesday.com/week-27-how-do-current-year-sales-compare-to-previous/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "7428640eb470f5b2d7eaa212163fc777e52294c6a3882e0c25b6eb8da67bfaf2",
+    "files": {
+      "build_replication.py": "6b62c974d86f6e957be01d4c184034d6f959bf325c329d7c65e8f9751685dd87",
+      "verify_replication.py": "28fd8696801463bd97168770a6a60267412e73f6592ad00f2eb171061c0a4353",
+      "inputs/source-lock.json": "33759fee7079acf594b8e3e8b444e283e9899f6038c6b2564585b3f04ff25eff"
+    }
+  },
+  "2018-W28": {
+    "challenge": "https://www.workout-wednesday.com/week-28/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "fc125d53d43744e86a6c36f0925da9a8c5782a11b4738239755869bc41d840a6",
+    "files": {
+      "build_replication.py": "79e4ca49555dec2890f9c6e6238673e0d16d4b3747aa4d78905e01d56f1feb54",
+      "verify_replication.py": "6bdaf47e46ca9e1612ec5c0ef79756f77c958b3d1a57e31bf40dc28d9a339c03",
+      "inputs/source-lock.json": "728ffb4323090250fb096dae8eef767fadc376fe54dd06e7c841a302ba1237d0"
+    }
+  },
+  "2018-W29": {
+    "challenge": "https://www.workout-wednesday.com/week-29-connected-scatter-plot-on-hover/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "a8d48e8d466572784331286617c69d55cbbc01da25bcfd3481ea8e35d33984ef",
+    "files": {
+      "build_replication.py": "b8b540e44b969ae9683c4dfee454e6cdec3171dd0e3285c891e7f5cc704e48a6",
+      "verify_replication.py": "022ca33ffd8537e36661d1abc6c48881b6650e04e62d0b4f321cac40150d1f74",
+      "inputs/source-lock.json": "4e634a17172c487974f513a6cd168f7bade0e9eebe2d58cab053476ec094069d"
+    }
+  },
+  "2018-W30": {
+    "challenge": "https://www.workout-wednesday.com/week-30-statistical-signals-in-superstore-sales/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "f08cbd5227d89ec4e95cb82f8447b0bd69e5f34232924d94f2c2392d5fdbd9fd",
+    "files": {
+      "build_replication.py": "5f866a65ea533f32e5c76cbf2f59725ad4eb3422c822911227a12269335e3511",
+      "verify_replication.py": "b501cb261aa2423cb21576a89cdcd3fb5cec3efd0461136dcfbe5d3750809726",
+      "inputs/source-lock.json": "bb371a6bd5dd18f445993658e314c38252e596fa63b694798b227e7d96139f00"
+    }
+  },
+  "2018-W31": {
+    "challenge": "https://www.workout-wednesday.com/week-31-dynamic-color-legend/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "a8c867a87a84aa2522d0b1b38eb6bd4361c364fc212eb6e9e1de4a10832f1a98",
+    "files": {
+      "build_replication.py": "f7a6179ba5d280980b5c434b17e9bfbee864d2c0d78013642fcf613bee50ff3d",
+      "verify_replication.py": "dc30a5911dab3ef4a5919b73a14c9a9fcc698fefc2904ed14cb9b8ae0576c736",
+      "inputs/source-lock.json": "0d5c84876779c7dc41978697a0a276fd210dc561d6f5002f4017c50291454086"
+    }
+  },
+  "2018-W32": {
+    "challenge": "https://www.workout-wednesday.com/week-32/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "2c6826d820d06cab5f5e230981cd4179ca40305463708f3d719acf19e3d938b3",
+    "files": {
+      "build_replication.py": "003aa65a846aebec3fc9626b31069d6297c026a443da7870f8bceeac3db494fe",
+      "verify_replication.py": "5a210cd21952b840516f8ba22078232947e6c44885f6e0e5520ba8d024514cf0",
+      "inputs/source-lock.json": "b2028082e21a3519615c6859e1772d5de76b4a106e4c7648bf1c77d530e7ce8c"
+    }
+  },
+  "2018-W33": {
+    "challenge": "https://www.workout-wednesday.com/week-33-what-customers-make-up-xx-of-sales/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "83ef7688e393e86234350363bcb47f34ec89dd47c6cc793799edcae030330842",
+    "files": {
+      "build_replication.py": "15f2292c90c2b44ebe4cc19a277852c2da5eaedb0d13c62b9912ec5523cc1032",
+      "verify_replication.py": "91383877de4c274e7761b811a6d3be427dcf7926c214451660c1235de5db331f",
+      "inputs/source-lock.json": "c9d7ed843db2d43393860bed296d2f7b6524b5b86ef8325baf0fa945e06919a7"
+    }
+  },
+  "2018-W34": {
+    "challenge": "https://www.workout-wednesday.com/week-34-building-an-interactive-display-to-visualize-violence-in-the-drc/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "6156bee6653142436c43d0d603c7c8d98d62001d1c99b561feb33cc1ce6d72e1",
+    "files": {
+      "build_replication.py": "73fc4f312c226bd030e3108dce24722707e514126a0359f4310614cfccbce11e",
+      "verify_replication.py": "bd5850ac383922c6c0338d33067cd4f52212b7d41eca598b1fb98f56d06e8003",
+      "inputs/source-lock.json": "ec8dbe1c49f3b0e0dfe15956e5a6d5c6e4e2fba09e21bf6a4a34a6e71fb88ae5"
+    }
+  },
+  "2018-W35": {
+    "challenge": "https://www.workout-wednesday.com/week-35-superstore-small-multiples/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "1a2d5226bf25e8bb73cdebb234a2869a7e891ff6f367b90b55dbfa90fa5f575c",
+    "files": {
+      "build_replication.py": "7d836fd0bff18400d7a3ba46c66f1f660d7e83ddb30d585e5438d9eb76878f9c",
+      "verify_replication.py": "3fa3514cd2229df06ec371b3a00bcb001c6865501bebc6a96e22c607b4184c03",
+      "inputs/source-lock.json": "27bde7d905f91d0deff97e12ff33e055a60eceda8a1a8b3ce69aa0e8af4ab5d0"
+    }
+  },
+  "2018-W36": {
+    "challenge": "https://www.workout-wednesday.com/week-36-scatter-plot-reference-bands/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "409f16048331834adfae91d928bb5243493db0ba0f6bd5d47587b2f2e9af867e",
+    "files": {
+      "build_replication.py": "221a01424c9f26245ed5ccadacc23387b71ed312b03a9a2b302e8788661cd0f9",
+      "verify_replication.py": "8d2c77f9d1e8f4b678dd7a75da5eef793aea9753a49e8baad19940cb9c52d799",
+      "inputs/source-lock.json": "1f0d3521700eae53e537c44c9afabf203d77a957443d10976a00e7ad1acf7e26"
+    }
+  },
+  "2018-W37": {
+    "challenge": "https://www.workout-wednesday.com/2018-37/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "12562a43f19fb1b05daa845cf552772b215017ec61fd7b58f381ac359520034f",
+    "files": {
+      "build_replication.py": "9c0bc044c43bd4f52bdfdc1d4e6a77a204435e7f5d9403e56b23a90f7c022737",
+      "verify_replication.py": "0c873a3132576424c1f3c09fbfdde2db5f6b5429d4d9e1bee95f29fcceb6b866",
+      "inputs/source-lock.json": "d90c8952105c2849f779b1cc4a78c28dbfe8207686d03423f6be042f53d79db3"
+    }
+  },
+  "2018-W38": {
+    "challenge": "https://www.workout-wednesday.com/week-38-discovery-dashboard/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "df64d0868d583849fbb4db8a151a97c970617f380136823eb6f9c8303233e070",
+    "files": {
+      "build_replication.py": "cd284697b334d3fdf3a399a07410695899ed5214877d42ffb1af897f9d4bdf4f",
+      "verify_replication.py": "2d452aaaa32f6c4ea2173199cb0009d61827c164e54e0587ff4fba7764b8ce34",
+      "inputs/source-lock.json": "2392a7c802c66d6035e1af852a5d82af9cc22075a18203fef5d96d6fb6e3d033"
+    }
+  },
+  "2018-W39": {
+    "challenge": "https://www.workout-wednesday.com/week-39-vertical-label-and-3-marks/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "841bef04e6aa49074772b470d505eaa946dbe1be69e953ea64aa993ce8bbdce1",
+    "files": {
+      "build_replication.py": "b16aaad9580928d511aea53a71210137f37f0327609c9ef94d5e3a635dd45bc5",
+      "verify_replication.py": "e67c55290c2aceb593129a764c0249bc031eaad2bb0f467c6670b8d2f828a302",
+      "inputs/source-lock.json": "a49c09b45e716139f4b8167369ef9e351a2afc75d58e4683079e6591e626a8ba"
+    }
+  },
+  "2018-W40": {
+    "challenge": "https://www.workout-wednesday.com/week-40-where-are-sub-category-sales-down/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "627ad45ec3f2695abda7998fa1f34ecc6d6d2276ba9579c04e4d9a7857071e0c",
+    "files": {
+      "build_replication.py": "3b824faf8c4848df962bba54eb4a99fc0b4517ec858faff6f947a60ea0268438",
+      "verify_replication.py": "17f0cc741fa0aea70b8f22b55dbdf3c05679e1e2d4983953d8118e3bfac6a7f9",
+      "inputs/source-lock.json": "6fb44766fc48fb0024bbb9386d97c8908dce2bb00a77179bb9f1dc034f2e1943"
+    }
+  },
+  "2018-W42": {
+    "challenge": "https://www.workout-wednesday.com/week-42-radial-mapping/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "5dc3b49e14cf272f1b863029ad89e4a7e0e0769b18071a2b884cb354ab0920af",
+    "files": {
+      "build_replication.py": "71982336993595b9dc6332a1117ed7d9af202696aa2af18563351bfb2b46aa6b",
+      "verify_replication.py": "ed634af9fdee2118a43f8c38f81be05992f9334791b1f15f2a19422c885d7c95",
+      "inputs/source-lock.json": "033aff1dec3fb3cbb4cb28ba243d9d713a5e153f32667b3ffd61900bcc6e2cf8"
+    }
+  },
+  "2018-W43": {
+    "challenge": "https://www.workout-wednesday.com/week-43-where-should-we-focus-our-sales-effort-tc18-edition/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "6be0cdb128475c00f4cf42ff2c074484bbd341ae65767f74a9598dc8c8f15dc1",
+    "files": {
+      "build_replication.py": "c2a9cf4ace9626e1bfda35ab044767de4ef48b2fa8158013614d91474a033df5",
+      "verify_replication.py": "2e63a8553ac3677667b28ffb92a601a44d9c76ef52c50861d25a9ea63ff41d3c",
+      "inputs/source-lock.json": "c56dac045276c38c8bbcd7a554629803dc4fbd5f7799d6181b94288ba7f59f80"
+    }
+  },
+  "2018-W44": {
+    "challenge": "https://www.workout-wednesday.com/week-44-ready-set-lets-drill-down-on-sales/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "4596a61480b8eeec1dd3697fec2d4b3ba53ff2bda2c8a200917e78a30db4704d",
+    "files": {
+      "build_replication.py": "c34740c88799ef5aded8d9f680ffd1ab75dab008961c28b149b508ed97004f43",
+      "verify_replication.py": "db3109bbff75f6a481c7b803a0fbc551c4c7a74872d9a59cc3258601cbd70f94",
+      "inputs/source-lock.json": "2b7ffa3e4b63b007d60683525a9f9b8d33cdb00672f0339c7dee3b436ef1ae0b"
+    }
+  },
+  "2018-W45": {
+    "challenge": "https://www.workout-wednesday.com/week-45-cross-highlight/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "0bfbe3cf617903d28a634d5981a71b1e24e9e027cdf98c5bcd7ec9a023846f6d",
+    "files": {
+      "build_replication.py": "d5fdde0b8ce9ca0038e4ff7a864a8b38c5867b33aa564b8d766edf1a2aae3e19",
+      "verify_replication.py": "d3a6b9a2831971bc8972f0411ebe8034a36fa9d7fafd5abed57212e84e67ddf9",
+      "inputs/source-lock.json": "7c04eca848d1711bfffda1b0b91ff3ac387fa2ca915202acf1b6bfb04d784cc4"
+    }
+  },
+  "2018-W46": {
+    "challenge": "https://www.workout-wednesday.com/2018-week-46/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "18c1197023ae897fed117abf92f5a799e6711cfcbad90b57f0377fecda0f37f8",
+    "files": {
+      "build_replication.py": "fadda6ff6718c419d91d2a37a13cd0988d95b3ed8b103998a1cdf7cc1d37ac53",
+      "verify_replication.py": "93166ef6218080080db14752833322da1377c3ccba678613c535d32602ffb746",
+      "inputs/source-lock.json": "75dea3b15fb6add720dc96f91852d47fe5200fb7e89fb91f66c2e2c0a8f40c85"
+    }
+  },
+  "2018-W47": {
+    "challenge": "https://www.workout-wednesday.com/week-47/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "2b5ee54996a2de52dc75b2f50194502ef9983f64683c0937ed92d58c2efd9485",
+    "files": {
+      "build_replication.py": "dba6abacd02eb412136c266078d239f6799689a113fc2da06cc93f25c5429ea9",
+      "verify_replication.py": "e6f5a5a78496baa921c7a6a1cecc80faed40a6a4ada188e71034b5db41fcd110",
+      "inputs/source-lock.json": "6da9efddccefc65bc57dab3b1a71866d73584598af1e0a5a0eda49e4dae764e0"
+    }
+  },
+  "2018-W48": {
+    "challenge": "https://www.workout-wednesday.com/week-48-profitability-bridge/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "a7fabfb32447ccd5831982c181ce4efe7ad8edce46a041b507e4712c68b54d28",
+    "files": {
+      "build_replication.py": "1229c2dcf7a053465fe4c582b4bf976e3d272429a5b4bb811c2b590e5976129e",
+      "verify_replication.py": "e990b498a19f27b71bf4fa8573df480093572d29be11c3dc6a4f38434a0def6a",
+      "inputs/source-lock.json": "eb439683110774b6e2b3b794390d7da94d42f8d010ffeea0b265c09e2c40865c"
+    }
+  },
+  "2018-W49": {
+    "challenge": "https://www.workout-wednesday.com/week-49-where-do-sub-categories-succeed/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "42b566fa6268c6652a3a566a08b41e6c8bf26667bddb5b4406d88c0683777569",
+    "files": {
+      "build_replication.py": "f74b969b1e481710cefcc5370e975f4a9e9a221da56ef459e0e2bfc17ece4ad5",
+      "verify_replication.py": "8d94ef69612d412c618c827d6224d3e984a3505f7508348e3fd464ebe8fe5b0f",
+      "inputs/source-lock.json": "bf9dc403fd38fa2545c84c859919417fdd9c0c9f29bb9ff7b31b0c57f9a29e75"
+    }
+  },
+  "2018-W50": {
+    "challenge": "https://www.workout-wednesday.com/week-50-what-is-the-makeup-of-sales/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "b6ee67fe8d25372e3e7aa0590867afee815e71e6a486072106c87753ed9fa762",
+    "files": {
+      "build_replication.py": "09aadc59b716b05f4f839eefd30cbcd0c24bcacb25df933dcccbcf72b37c8ea8",
+      "verify_replication.py": "a0f96fa6c0324755dde1a29b7c4423f609325916e15e79b31ce70e8361542604",
+      "inputs/source-lock.json": "c0c6bdd0d5807b32f377be2fd19b2eb98da58b03b379296b906b3b0ceed3d35d"
+    }
+  },
+  "2018-W51": {
+    "challenge": "https://www.workout-wednesday.com/week-51-container-fun/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "e906363815a9697ac861546f913a6b361c3dba05653c276df37721912e42496d",
+    "files": {
+      "build_replication.py": "952355e2b246b28695f6f15682e306981bd7b808835496963f6bad34ecd76842",
+      "verify_replication.py": "e0b104cb6dcd3cf3bc3082097b7e925e8e16dd6b1832bbbb4679a79aa823bbb3",
+      "inputs/source-lock.json": "98c815a90f12c4544198575b9df7c7ea83f6135bdec3aced4df8e8d680a8d098"
+    }
+  },
+  "2018-W52": {
+    "challenge": "https://www.workout-wednesday.com/week-52-nobel-laureates-1901-to-present/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "3e5ee29d898e93faef13daaef414301cafb1d401a51c2ae6c5db417b7137ec53",
+    "files": {
+      "build_replication.py": "5ecc774e38b14d5727f244bcc1459096700c71b75bf28ac0b2c910d65922e42d",
+      "verify_replication.py": "8c01333d3150d486b9dab219c537e984ab7b95a12bd2957f16a42c053e2750cb",
+      "inputs/source-lock.json": "9a03365fa140eaec6dd882b89bee9beef49e1a82aeed14bd310a96fb330af355"
+    }
+  },
+  "2019-W01": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-1/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "408f38bd9550beb5ff5087c19ddb935bd7049a3520c9288f85cacada6d833e3a",
+    "files": {
+      "build_replication.py": "e36cbc240dc9fe275b943554d01d533c8313eb3e724c0e197a87ba72491325ce",
+      "verify_replication.py": "9cc070ed485b614912a1be517b27fb7646eb13808f17110ae7d4676d77ff65ae",
+      "inputs/source-lock.json": "4be45b39dda9f39104c61bf54e9bc039b6991215d26b55f3d2ea3f45145405ed"
+    }
+  },
+  "2019-W02": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-2-order-sales-spread-by-region/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "d096067c11497305282af2f3bbeaf661df4d49e2ae347d97b6b1489b134d2ef9",
+    "files": {
+      "build_replication.py": "97fdde47408a7f70370b2471e729b825dddeef04cf3a6ae9e0816b551bb8ffc1",
+      "verify_replication.py": "b454319921be4be1e128121c839a6a036e294295cf540d9f88072c0fda5f0dad",
+      "inputs/source-lock.json": "ffc8ebd9bc8e72d44499ef69a17d2b0e4bb3af0c791121a7feaccad1d3afb29a"
+    }
+  },
+  "2019-W03": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-3-rugby-league-2018-home-v-away/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "bfb45efdda975ca74c6f814243a3feaecabc2e2c1a0fa5ccff2187358c24e097",
+    "files": {
+      "build_replication.py": "c3aabf37f56284cd0ada3f374837df1e738018604b6ba308133bd7946e8575ac",
+      "verify_replication.py": "c730a5a882f8c31c662e9a73ce4f66e7a1370fb6c8f72aa295d61c4a1b4685f5",
+      "inputs/source-lock.json": "99c757c66c8a3789e47ab1d332fa1a31abf1c59c87a834830e8738bbb2a6d2f1"
+    }
+  },
+  "2019-W04": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-4-headcount-tracking/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "82d30c527432f09e4bf9c1bafa424fa1673e1feedfa0b67675982d105950e4b5",
+    "files": {
+      "build_replication.py": "e6d3f8b50ebeabb227d3a5a577fca1b822d71b71ea8a1c295542a2441afc862a",
+      "verify_replication.py": "f33935a6db043627c83a6f5d3e123bdee8ce1bf01f14464e23d3e6f036c0dd2c",
+      "inputs/source-lock.json": "0cb0065c5400978fca9ca314e61bfce363fdf89604140d2c27abb2e53e512fc0"
+    }
+  },
+  "2019-W05": {
+    "challenge": "https://www.workout-wednesday.com/2019w05/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "10cd8a01a1213d526d7dcea9cd406d52e1ae52dc09bf22da5f52c7c81686f6c2",
+    "files": {
+      "build_replication.py": "5d22fc2376361380df4d78b0e761f0bbef5b8e8c15a9eb912a92eba7937a8418",
+      "verify_replication.py": "d30bf7ac84ff1e115a5105c93d6280a6820f5398ab94a9273ec1dd3fa26c8c7e",
+      "inputs/source-lock.json": "fc84811400da68f078f9376669fa90a805f49d03e0e8cce41e0e8fcd74b93285"
+    }
+  },
+  "2019-W06": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-6-weekly-orders-sales-by-segment/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "69551a476a1d5841525240720dd1bc9840de934f39265c425be9f73bef3f2524",
+    "files": {
+      "build_replication.py": "b8c04ff1cacddba9cae732a0509dada66685996d46e23a51e4df976d9275327c",
+      "verify_replication.py": "a8ce44f3d24be4a51804a29313b50c5a5d502cf8523a871e2c9ad502d17a0a3e",
+      "inputs/source-lock.json": "2503fa61cd992b30e0bcf1b2aaee531c926ff6bbbd4eb1dc9175e8a19750779d"
+    }
+  },
+  "2019-W07": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-7-what-gifts-do-people-plan-on-spending-money-on/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "8abb02ac40b47f2dd334222b12ba6b86ee078fb6d34bb5ddc2f23776f5903729",
+    "files": {
+      "build_replication.py": "7c1a9f7c2850dc4cf179cc92a9620a89f7b055f09e0674aeb0a25d42eaaf46f3",
+      "verify_replication.py": "8d5eed3fe1ffd5f6c24762cca59f2a3626a4b3f2ded9b0b74ccd7981859749ee",
+      "inputs/source-lock.json": "e50a1cc8e9d7927c43a4c2e66b9d212cfb6fd1be21221bb8facb94cfd4754164"
+    }
+  },
+  "2019-W08": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-8-what-percentage-of-products-make-up-80-of-sales/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "11619882ba8fe450c4fd89dc6b07ce84ef6ab57cbd5695029ddb963e9cf1eb85",
+    "files": {
+      "build_replication.py": "b12b6dc01aa7cff7dad33cf54f3d17a690257d7d6ad5886fa86d0ca6af061e9c",
+      "verify_replication.py": "e6e1a1fccfe2b1384979549e95b12ec23302c47ae0cb3158fa5857987b47e03f",
+      "inputs/source-lock.json": "ddb7d141eeee99c858e92c273fcc19379e2427df8bebe28fcc85b21243dab072"
+    }
+  },
+  "2019-W09": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-9/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "c0ed1c42762836f2e6a7f28f307cd04b386dac68d3956cd9586d70389e3c66b6",
+    "files": {
+      "build_replication.py": "f7c8e21d267657ab7aab048ad6b7be358c132804661bf782842d632b8c4c1f74",
+      "verify_replication.py": "8bb6494c624a54a850a9ebfe7cfb5674740d3bc89eeca39fce351f244a812aea",
+      "inputs/source-lock.json": "9f49fd1012a0f3575b54fa87768dd1e02b156c2ace5f638fd6ddec7c27d48f55"
+    }
+  },
+  "2019-W10": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-10-how-has-our-profit-ratio-changed-nationally/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "c056046f6e981403f7d6f2383521b49520d348bb617ef33cbefc0d607a8247e2",
+    "files": {
+      "build_replication.py": "a1c845166b989fdec95573690dda6d8a5d48cfe6a36068f161332805c441d86a",
+      "verify_replication.py": "3d307606e9552fbee34cb586122fbf7d26532a08bae3e482108189f0a0e12111",
+      "inputs/source-lock.json": "ca7d08f20abc555616b2802ce3a6e3e1a8ac54b501528b2f2ebd5007e491bcf6"
+    }
+  },
+  "2019-W11": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-11-profit-where-and-what/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "f2f26bdc7e93b2575a04017736e11e2511d767aeab0d571a5512955275aa1e58",
+    "files": {
+      "build_replication.py": "a2089126ea4bb3c7ece3a378a7a6e5c7b26a42138e8203be23f61a01a30ad9ec",
+      "verify_replication.py": "c75fc21313ff2d822fc04b7f59f3b5ed852d68172345b7e9277e5f5a62628194",
+      "inputs/source-lock.json": "c4dccf91f48d3855b9d4e3451fd8c26670205aebccb70cb98d0264ecf2a3b3a4"
+    }
+  },
+  "2019-W12": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-12-customer-retention/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "3e9a957b6b2034ac99b92b7bfc2c74584302516cd905235e1a405c51fe7657a5",
+    "files": {
+      "build_replication.py": "74ffe0df5621f56df2146efa18509767d15b84012080ddd03e000cc5995f8a25",
+      "verify_replication.py": "18878056dc28481211b023cb1fc56170ea0a5cf5c7db8963e62091530cb34756",
+      "inputs/source-lock.json": "327d840fb0f481d2800601c78924c9329192a88c80e3baa446fadc3278cc8349"
+    }
+  },
+  "2019-W13": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-13/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "cdcfedd34da0bd8cad3294b4057dc05e93bce68dfc8709492c69b188cb6309ca",
+    "files": {
+      "build_replication.py": "0d455d130d769f3a14f0905588a531a933bbdc752406207a45748ef46fbefdbd",
+      "verify_replication.py": "51a3c9927abaa63a83b11bef5ed5017eac9e41ab77328e7eb3f78eb6e4da2c59",
+      "inputs/source-lock.json": "19a548b5528f7836f4d72a94acf6db69e4e864d4bd67879a29f9024d453b4465"
+    }
+  },
+  "2019-W14": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-14-can-you-build-a-line-chart-with-dynamic-highlight-and-comparison/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "e17dc33266a9538fbcbead62b61f57f5dd24204324c066fcae1cae23331f617c",
+    "files": {
+      "build_replication.py": "0b8986f7f71c483cd240c013b8aefe0750db0ff1b95512c8a7b5ef30e98e906b",
+      "verify_replication.py": "ea0e82f40fe82724f90f338195ae4e92071f2119ce3efbddc298f08f89f4e19b",
+      "inputs/source-lock.json": "65d1f9533f53897e8aaa2b93bad2891d5353b2d5b432a0ef2a24f9f599e2965e"
+    }
+  },
+  "2019-W15": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-15-tableau-stock-market-how-does-the-stock-compare-to-the-overall-average-or-a-date-selected-value/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "4fa36d3b543c11c9e67f0e588cb3721cfcaa8c9d96adc994b9b2e934f90e722d",
+    "files": {
+      "build_replication.py": "dfc731a5bb3f6c91394490dd3bb2bf26ed1abdb7b3ce957ce745b66ff37d8530",
+      "verify_replication.py": "0fc603af84698ddc7245792eccf26cfb778eec9328757eac7f97cf9a0f7e11f8",
+      "inputs/source-lock.json": "033a369978a1050de62e3b092acef53170b196fca5f3e48827c7af786701c869"
+    }
+  },
+  "2019-W16": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-16-was-it-busy/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "0960b83dd74e363061a06a1afb62c819a9be229f7a3f236e7e3354284c06e7ae",
+    "files": {
+      "build_replication.py": "365761a740fc70cb3d53b536a29b89626daf034c97e6c3739952852e60ad54f8",
+      "verify_replication.py": "2916ff2824d4e6503dca8c33ab04f536c62fd1dd0c6821017ae732dbeba737b5",
+      "inputs/source-lock.json": "3937c8e6c21a2b111deec323a60db897a7aad4c4bc8e18825e0e75da02b20123"
+    }
+  },
+  "2019-W17": {
+    "challenge": "https://www.workout-wednesday.com/2019-w17/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "628fb6bb82d87fb2a05001c3b71f54c6bf22530eb9c85b9b1f2b7fbff3aedc52",
+    "files": {
+      "build_replication.py": "f06d0c65d78326ecd3f52d8e4fd33e1a51e521cbdb00ec923b7293c15578996b",
+      "verify_replication.py": "19e370d2b3f6b0e360507bc90602b07c6b104d61ed89b6379ef182346b72d8d2",
+      "inputs/source-lock.json": "7f22d07f729dd65d37ddecad0d0213ef0309b64bab20dd3fad9e83e1be1fe9cc"
+    }
+  },
+  "2019-W19": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-19-sales-by-state-analysis/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "fa28999b34ecb89780080491c0a0078264c84e12455d0d76795145f5ce51264b",
+    "files": {
+      "build_replication.py": "254ad3dcca4c7a75d962bdd6c3e8d4e44b2c29eea08044aed5dd0ae1e96caa69",
+      "verify_replication.py": "683e7993601c666476eaaa65d76b3cf7de53576db3d19da9df2d092bb44f136a",
+      "inputs/source-lock.json": "d515365386285c5c5aa901fb61f3907c1956b6bc8448bfd8f0a2efe22a3aeb9a"
+    }
+  },
+  "2019-W22": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-22-x-percent-of-orders-make-up-x-percent-of-sales/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "4721679e79fc90850aa971cb64436151ad16a9ab82c7e6d5931271db014a8229",
+    "files": {
+      "build_replication.py": "7e73ca642d6ea9dda3653e7e7e65e701a8f0d20857f139a9fb4c5666ba34c1c6",
+      "verify_replication.py": "13a5666a9e3f5e00f3a2f7063d5e39fee294c9db14d6e78e9024eb8d57ba90e3",
+      "inputs/source-lock.json": "d4cf01261ed15f61ab7fcd7d60c815350da3c7d77244a01c24b4aa8ca863fd3d"
+    }
+  },
+  "2019-W23": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-23-can-you-get-creative-with-bar-charts/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "8380eb4cac2404788c4bed9c1b45500b6433d2f298018a4849a4d892c5ecbe8e",
+    "files": {
+      "build_replication.py": "34a2d6d6abd9a86887b63f72c39452d941e01a0de46bd7168fc0271ca42d7853",
+      "verify_replication.py": "5d218c8d1556f7baa32134cf0c622668e1dcf58b3648a7dc2dd4a0aec5358ee8",
+      "inputs/source-lock.json": "aaaf85f17650896786645df9786a96c0c4647e41c2b09b1f1bc63e9edd2e81d6"
+    }
+  },
+  "2019-W24": {
+    "challenge": "https://www.workout-wednesday.com/2019-w24/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "6cb5a962d39fec6bd60dbf4be40c687ca2531f7c9f9725bbfced7829870d5476",
+    "files": {
+      "build_replication.py": "633ee4cfae3ddbff492d7af4f259c0e051636ffa53c13fdc63306445a427a6d1",
+      "verify_replication.py": "536aa47d256c72fc6433a0d6539a5301da980aa68d27ed2dc0a6fe9c247c3998",
+      "inputs/source-lock.json": "801c1331eaa895b7a14d5f9ca3e4830680f204dd434c33d06396c862fd0fb880"
+    }
+  },
+  "2019-W25": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-25-tce-live-kpi-selections/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "a6b66ec23a0473da301095fcfdc52a237230a2c294e50cd196f0767693eb41b3",
+    "files": {
+      "build_replication.py": "b169a0cd24e11fc187c2ea9b4800a94c18c7e6ffe33eedbe39b15b27ed6cb16e",
+      "verify_replication.py": "6bc8647d11c59828d551ab45c83554ded5e235fedb363ea66e3d13e21741047a",
+      "inputs/source-lock.json": "3964973663c4c345c6dd87816f201286881d1359490b167703dcf62f95e385c5"
+    }
+  },
+  "2019-W26": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-26-kpi-card/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "9e6f3b985401908751e769124b314ee7307a4e9e3026a489f1623125b0843c93",
+    "files": {
+      "build_replication.py": "e82189b5f855e6bace926534721b5290f093a3ba9d543eefe19e2ef6503fe385",
+      "verify_replication.py": "9549d12a62747449abfc6df1d2ab18d49c9f90d9c646f9dacb68ce4fc7e4b83e",
+      "inputs/source-lock.json": "45f88a6c651f82bb05db94181e717245c825c05834530222001c8fff5a86992d"
+    }
+  },
+  "2019-W27": {
+    "challenge": "https://www.workout-wednesday.com/can-you-build-a-dynamic-kpi-view/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "0dc9b6d3baa4c51615bcf22293b16201e8f470e32ab16f51c7fed91d69275137",
+    "files": {
+      "build_replication.py": "f0e2ec1fe3099ea31f00c6ad84994e2e462b447e6a62a5277f5bd68332be714f",
+      "verify_replication.py": "dd86950caaad6d38aa67869beda07f663a141a7dd5a2ee3c5dc99d95989b464f",
+      "inputs/source-lock.json": "fed6e5cd7fc69def4d71c33cb00a222b94f2a6dfe46c8618bfe60ccff25051ea"
+    }
+  },
+  "2019-W28": {
+    "challenge": "https://www.workout-wednesday.com/week-28-workout-wednesday-weather/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "73a0b52a8b2e1d9e27e8d35194057501b116123ed9b92016ab5de0d479eaf435",
+    "files": {
+      "build_replication.py": "66e535556fc93675a9ccab1ddf3c72e9d216600a31d3d454b9b355c39c4de2c2",
+      "verify_replication.py": "4e3d0e7b323bbf618ae53656ca7950d840985f67e66b868fc2a90dd2696098d3",
+      "inputs/source-lock.json": "963f420cab068b995256cb320469773707044d15397b96c93177f9c6b4c81835"
+    }
+  },
+  "2019-W52": {
+    "challenge": "https://www.workout-wednesday.com/2019-week-52-can-you-visualize-ones-and-zeros/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "624405d52ca2765deb11b7b6b16e236b47688d9d3e3ed96e5a4af4a66a5ebfc0",
+    "files": {
+      "build_replication.py": "7210172c1386f73ce2cb346de46d84f90a0a07c8ff51fdaa36fdd54bf0cd55f0",
+      "verify_replication.py": "27d3f326cb9e29342bc2a4dbab2dacb2e5ad8fd42d34ee9345e864cb38473fa6",
+      "inputs/source-lock.json": "372766bc489adbe9dd1faaabae32f0a42a75e727ef06fff61bd0a5c0354a3fd2"
+    }
+  },
+  "2020-W34": {
+    "challenge": "https://www.workout-wednesday.com/2020w34/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "2fd91bf2cd5f972a9fa99b2c8719eaa0f1c82aff95fe6a40fa0603f1311b7be2",
+    "files": {
+      "build_replication.py": "f457896ca264741c40029f4dc35bb3aef2e3c70776223db0526677b18468a2da",
+      "verify_replication.py": "b0952e6bcc476c5287e70c31296d3a0d9a65012b82248ddc1817a8b37ed4cfc9",
+      "inputs/source-lock.json": "a94d8bbf40bbb5ef030a11d52379755668ab15c8765c7526e56b2d81a0fccaa2"
+    }
+  },
+  "2020-W35": {
+    "challenge": "https://www.workout-wednesday.com/wow2020-35/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "95dcee65e7da7e8d22dd68c40aaf78fe61a62672abbc919c83362304c8c765a6",
+    "files": {
+      "build_replication.py": "cdf6429a4cd984eb313c9487511af0ca445073c18482332514a89293ddcb64a4",
+      "verify_replication.py": "6943920f094249eeb5319dd1e75ca76099fc6fbb12bd4ddc7886be1b1da2aae3",
+      "inputs/source-lock.json": "98fc541bb0aaddcd8675eb1d915c7a415e18130601d4f9af7e18755114de7316"
+    }
+  },
+  "2020-W52": {
+    "challenge": "https://www.workout-wednesday.com/2020w52/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "31164ba1aff89e895e7f945b7c5960032027586926c45edb48e85dc60b853ecc",
+    "files": {
+      "build_replication.py": "c18a989a0a742c4706f908fe1f10c3d804608dc158eb106497f8e2ae1aea7854",
+      "verify_replication.py": "277d9bd2c13096f50303d379f213058cf2fe74ea4b629f774b45626a3b372bf1",
+      "inputs/source-lock.json": "a5378d28e05d18ab8cd1e10b6ad3c294a010fd46197d5b1968fe40577d8d9c9e"
+    }
+  },
+  "2020-W53": {
+    "challenge": "https://www.workout-wednesday.com/2020w53/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "395928b005dfbeaccd9fdcc48f8c1cb02ac0b693e60c71a6fd34919afc86ad37",
+    "files": {
+      "build_replication.py": "f45e26d3c05c9eb66c7166e7fcb04c7732bee2d6705e9398bf776a0dde5a0a79",
+      "verify_replication.py": "3a85f13876aa09f1367ea316b60d3a04e8f68d672b5f9a1240728628594edb2c",
+      "inputs/source-lock.json": "9eb864a689bb45292ae45bf05bbc8c18cbcadb3b6e8d0e7ecf9847daadb8243b"
+    }
+  },
+  "2021-W18": {
+    "challenge": "https://www.workout-wednesday.com/2021w18tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "f3cbbd31b81104ee58df10346d022cb0afa92a963e9c7e44322586b694028694",
+    "files": {
+      "build_replication.py": "051e4a7ff874f4d58ff712ba453b811500b62f3d10341f07d56ef45765455eb0",
+      "verify_replication.py": "e1d1e7ef524f15f73e5607559f2986aa1aee2dcc38644b2d3fd50f1d50ffa8a1",
+      "inputs/source-lock.json": "c48095a33d2ddd280097e7e60e293c8345e8a963505f4b914c2a37a77ea3967b"
+    }
+  },
+  "2022-W34": {
+    "challenge": "https://www.workout-wednesday.com/2022-week-34-what-is-the-average-occupancy-by-weekday/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "07d19e33f72f39743c44d3052f1024836a5e56bcdba3a02b88e86d145d50bf4e",
+    "files": {
+      "build_replication.py": "cf6c2eecf2fc987cabcde61416c743ff42ae19c3ddbe8fa5a2b6045810d6d974",
+      "verify_replication.py": "5760cdf56ef3684c158ad55de013467db3d51d19ea0cd94d432212094f66495e",
+      "inputs/source-lock.json": "66361ff245e262f652dab7000dad8138920512202194d96b3347c07877cd78bb"
+    }
+  },
+  "2022-W35": {
+    "challenge": "https://www.workout-wednesday.com/2022w35tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "26bfad09d185c994db9f76111e519e5fb0ab75ec59ca228b7b657dfcfb8b732d",
+    "files": {
+      "build_replication.py": "875c2dfc470406749a378ee665fe582433f96913c9409a75c639cd4002d916bb",
+      "verify_replication.py": "e7631655c551c6d8fad467f5b681133fcf5bf18d68562e2f557afe5fe79417d3",
+      "inputs/source-lock.json": "eebc2fda516409d77008602f2279cceb08f7e7d706143a772c882e0d95d3c2fd"
+    }
+  },
+  "2023-W32": {
+    "challenge": "https://www.workout-wednesday.com/2023w32tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "ca9a695536360a6073c10c9f878213dea314cc620915fe8fd15bf92e5166a6c9",
+    "files": {
+      "build_replication.py": "b666dfdef611538386256d72013b5819d5e555c7e47bf7c40c4552300091199a",
+      "verify_replication.py": "6f9773159c04f58bfa88e18dea223f87a7f4d4ff15002db3bf0114a4511afa15",
+      "inputs/source-lock.json": "19f2ece960a552fa39900afb770eee5efecd4ff23afc4a28af3a1735431cdc2a"
+    }
+  },
+  "2023-W33": {
+    "challenge": "https://www.workout-wednesday.com/2023w33tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "880cc3e4812b288f0c5bc6e95e51b4c4a53067163941fa0d323fbf22becfbce5",
+    "files": {
+      "build_replication.py": "6ea0e1de3f7c7de84399770f627b18f63406a28d861197829b60d0c277344049",
+      "verify_replication.py": "414c2a8ff3db5f536ca11a189ccfaa83b7045cb52aab5edc3abbee5cf221be4c",
+      "inputs/source-lock.json": "d6bd00fb93665c4d4eee94e89e540b8cf14fa863ef60e12d6097629cd0512c94"
+    }
+  },
+  "2023-W40": {
+    "challenge": "https://www.workout-wednesday.com/wow2023-40-lets-analyze-new-product-sales/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "36b20c585cf6813fae34049bc97341f6cce9b7a00196b2122b90b0397ae6a0c0",
+    "files": {
+      "build_replication.py": "4fc8b12d3ec2ade9178bc70b121f84ca1b64b2ddcb605df70a8984b700bf5dbf",
+      "verify_replication.py": "a7aee26665a570fbf4b956848d38cb4a99f4178536c137da8a4a8f34b99fd2fe",
+      "inputs/source-lock.json": "c914373bf919991c7abb1e3f7aa0ec09215cb93e4690050dad731b3f9e97b49c"
+    }
+  },
+  "2026-W31": {
+    "challenge": "https://www.workout-wednesday.com/2026w31tab/",
+    "review": "excluded",
+    "reviewed_twbx_sha256": "d4a80dcb75b7ab31188d0ab2e3ac29d72a2b22dcd9ffb4290175353fe41a5283",
+    "files": {
+      "build_replication.py": "75737723932d9212cdaae924d39e01a83003865b22a368e628b388419bfb3471",
+      "verify_replication.py": "20d253969a320dcf14522767e4cb97a353fa7de614fd42ec44f53062b98b44cb",
+      "inputs/source-lock.json": "45711e38d7f6f93834611d43c14075143a4e3d5c2871f21c09b7cc24359485fc"
+    }
+  },
+  "2026-W35": {
+    "challenge": "https://www.workout-wednesday.com/2026w35tab/",
+    "review": "excluded",
+    "reviewed_twbx_sha256": "dfe5bdc8e2397ba6dd4f1ae7518b01bda6225f27dc1cfcecdce37078ea30378c",
+    "files": {
+      "build_replication.py": "bdaad747ba77302b7bb9a9be56319c3529ab6be767baa164d5432a8e90f5a65d",
+      "verify_replication.py": "7fbf6695b028145ebfc3cd62b19e3162bf0c883247e99a53372a5e295e93244e",
+      "inputs/source-lock.json": "a7e4638ab75feefda6520f105e98605ce2e7f7c6e783844d765055a68281c8bc"
+    }
+  },
+  "2026-W43": {
+    "challenge": "https://www.workout-wednesday.com/2026w43tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "dc30f9fb7087b15e82321d2abf0009b0940150d926d7f76f8700c2ed3be7dd2b",
+    "files": {
+      "build_replication.py": "4554651c610c61a3d86018daaaaf43436b008f3371562366d2be4a1d6a5a0dc9",
+      "verify_replication.py": "593a8308bb172875c57f9a7a71d5451227ca7309d9e6121d0be045819c14e7c7",
+      "inputs/source-lock.json": "0c612be49b9c4f9ef709249f833e5ebc7cf59aabeb76f002f640165004214cfa"
+    }
+  },
+  "2026-W45": {
+    "challenge": "https://www.workout-wednesday.com/2026w45tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "4b5eeae24496173eeecc4f24ac150623f2555b40f417464f04cd7827550e37a3",
+    "files": {
+      "build_replication.py": "60b412c721be02dbd3de28538391e76a4656d86e90686ef887459f136971de66",
+      "verify_replication.py": "05da01335c70f360656e162903a41cda1d3afb97c3fbf97b93786e873ab3533f",
+      "inputs/source-lock.json": "6c42fb4f53242744bf89c835f73131a91027fd53a14dad1c9c4725830ef0b0fa"
+    }
+  },
+  "2026-W47": {
+    "challenge": "https://www.workout-wednesday.com/2026w47tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "d574108c2eaabfb6d8cc180aecfc879a5faad6e3314f7fc2543ef0dc3d2f97f3",
+    "files": {
+      "build_replication.py": "4b70bb7175abf87e01dc41d2082f63dd791169befaf1d01fc050c02848232a05",
+      "verify_replication.py": "55ca2ca415bac738233755712e3273b4244e00e5fd71b85d6305643b7eca6a90",
+      "inputs/source-lock.json": "dfd64c15247f12a6b9ccc40037df3cfc9eb34f3bb9d76b063887213f99ae995d"
+    }
+  },
+  "2026-W48": {
+    "challenge": "https://www.workout-wednesday.com/2026w48tab/",
+    "review": "passed",
+    "reviewed_twbx_sha256": "47a9fcfdb53ed532ad1524b2d4502d4941e30b38885bc9fc303b8edf600c686f",
+    "files": {
+      "build_replication.py": "5c6647fe7eb3a80fc5879a02387358312612f557fa24ae1cd4932e2a9a611818",
+      "verify_replication.py": "bffafab06070ae770cfffb17fae0df8abb0d4656e98b4dee92a471dffe793268",
+      "inputs/source-lock.json": "9fc0ca02c695d1529921eff5c6c1fce1582c4fed6ba5dae3eb0759c175a69511"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1730.twbx",
+    "bytes": 103219,
+    "sha256": "14e9d1187f1bf8dd3b26174474841e05d1fe7b7787fa675c9ffa5d70537b2c12",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayOrdersAnalysis/OrdersAnalysis"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1pcjyzk019xple10sctf01.hyper",
+      "file": "inputs/federated_1pcjyzk019xple10sctf01.hyper",
+      "bytes": 196608,
+      "sha256": "2af300bd7825763a5284990a34c0c356939b1d263b871aa587994a8e4427af45"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

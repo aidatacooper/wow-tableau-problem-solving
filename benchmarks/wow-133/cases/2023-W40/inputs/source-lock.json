@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "2340.twbx",
+    "bytes": 207250,
+    "sha256": "73bad9efef96238167963880e19b32a91da7a3a545e45d64f48cf87398321e81",
+    "url": "https://public.tableau.com/views/WOW202340NewProductSales/Solution"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/tableau-temp/TEMP_03hvufd1lk4foa12tfpjx1gjk0pn.hyper",
+      "file": "inputs/TEMP_03hvufd1lk4foa12tfpjx1gjk0pn.hyper",
+      "bytes": 524288,
+      "sha256": "d50b46ee808ffa52b29ee4aea11fe1acf0aeb1804c164e7956f18163a84ed35a"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

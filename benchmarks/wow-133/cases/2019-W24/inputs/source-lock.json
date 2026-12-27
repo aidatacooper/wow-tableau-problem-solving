@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1924.twbx",
+    "bytes": 143155,
+    "sha256": "fa62b3c1ceb9a19cfe02ad6179ee2257bef638ad444b32d0c3cc9931b3829a74",
+    "url": "https://public.tableau.com/views/WorkoutWednesday2019-Week24Canyoumakeaside-by-sidebarchart/Advanced"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sample - Superstore.hyper",
+      "file": "inputs/Sample - Superstore.hyper",
+      "bytes": 327680,
+      "sha256": "9357d7125e615bdfb6efe1569a837d5ecc8035763452dabb9b22bb187dc4b7a2"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

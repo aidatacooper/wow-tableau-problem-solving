@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1740.twbx",
+    "bytes": 430613,
+    "sha256": "3e3d2f4606746957cf7af35d451efc402600e128a1b0bbcbd873130e5e83ceb8",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayAllSortspart2/AllSorts"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0wta1pw19kkwur1akby010.hyper",
+      "file": "inputs/federated_0wta1pw19kkwur1akby010.hyper",
+      "bytes": 655360,
+      "sha256": "f4866ee4ba122e73cc107521ef40ca8bcee2e4d25293362e961a3a065c5525cf"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

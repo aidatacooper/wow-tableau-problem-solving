@@ -14,6 +14,10 @@ visual difference changes the answer or makes the workbook unusable.
 “Training” in this repository means improving the case workflow, skills, and
 tools through evidence from real cases. It does not mean model fine-tuning.
 
+## [133-case reproduction benchmark](benchmarks/wow-133)
+
+Explore 133 Python builders and verifiers, input fingerprints and a local replay tool. The December 2026 review recorded 130 passes and three exclusions. Third-party data and private evidence stay outside this repository.
+
 ## Contribution loop
 
 The case repository supplies real challenges and acceptance evidence; the

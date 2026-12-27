@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1728.twbx",
+    "bytes": 125405,
+    "sha256": "87eb6f91b55dc7c3f1814b19786408123c8accb53adfa614c4d187ce26185df6",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayInsightsandAnnotations/SalesInsights"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0wy9f1u06fuvce1gr45ko1.hyper",
+      "file": "inputs/federated_0wy9f1u06fuvce1gr45ko1.hyper",
+      "bytes": 196608,
+      "sha256": "24770e11b53c027aa0fb2c5fc29481a1eae2d1868a32cc01dfee295d69b96ab5"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}
