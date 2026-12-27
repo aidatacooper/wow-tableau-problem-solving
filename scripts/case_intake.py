@@ -130,6 +130,27 @@ def resolve_challenge(title: str, year: int | None, week: int | None) -> dict:
     return {"candidates": candidates}
 
 
+def from_catalogue(reference: str, path: Path) -> dict:
+    """Read a generated row by official post ID, official URL or Donna URL."""
+    import csv
+    from urllib.parse import urlsplit
+
+    def identity(url):
+        parsed = urlsplit(url)
+        return parsed.netloc.lower().removeprefix("www."), parsed.path.rstrip("/").lower()
+
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        matches = [
+            row for row in csv.DictReader(stream)
+            if reference == row["post_id"]
+            or any(url and identity(reference) == identity(url)
+                   for url in [row["official"], *row["donna"].split(" | ")])
+        ]
+    if len(matches) != 1:
+        raise SystemExit(f"Expected one challenge, found {len(matches)}. Check review.csv.")
+    return matches[0]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("article", help="Article URL or posts/<file>.html")
@@ -139,7 +160,14 @@ def main() -> None:
         action="store_true",
         help="Print a ready-to-run prepare_case.py command",
     )
+    parser.add_argument("--catalogue", type=Path, metavar="CHALLENGES_CSV",
+                        help="Look up an official ID or either article URL offline and emit JSON")
     args = parser.parse_args()
+    if args.catalogue:
+        if args.command:
+            parser.error("--catalogue is read-only and cannot generate a build command")
+        print(json.dumps(from_catalogue(args.article, args.catalogue), indent=2, ensure_ascii=False))
+        return
 
     article = find_article(args.article)
     workbook = find_workbook(article["file"])

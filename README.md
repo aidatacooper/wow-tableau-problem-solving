@@ -14,6 +14,16 @@ visual difference changes the answer or makes the workbook unusable.
 “Training” in this repository means improving the case workflow, skills, and
 tools through evidence from real cases. It does not mean model fine-tuning.
 
+## Tableau challenge catalogue
+
+[Latest catalogue](https://github.com/aidatacooper/wow-tableau-problem-solving/tree/challenge-catalogue) · [Backlog](https://github.com/aidatacooper/wow-tableau-problem-solving/blob/challenge-catalogue/backlog.csv) · [Refresh history](https://github.com/aidatacooper/wow-tableau-problem-solving/actions/workflows/refresh-challenges.yml) · [双数据源说明](challenges)
+
+The official Workout Wednesday Tableau feed defines the challenge list.
+Donna Coles’ posts add walkthroughs and Tableau Public links. A weekly job
+reconciles both feeds with existing cases and reviews, including multiple
+challenges in the same week. Run `python scripts/refresh_challenges.py`
+to generate the reports locally under `scratch/challenges/`.
+
 ## [2026 Week 50 · Customer profile](benchmarks/2026-W50)
 
 Select a customer to compare six KPIs, ranks and medians, inspect order dates,
