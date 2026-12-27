@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1750.twbx",
+    "bytes": 38506,
+    "sha256": "fe038061bd20740151b0152e4362223e649f0c69b831c4d96dba7ba67b268d61",
+    "url": "https://public.tableau.com/views/WokroutWednesdayUKBoxOfficeTakings/UKboxoffice"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0u57klt0d8tdh612lkegf1.hyper",
+      "file": "inputs/federated_0u57klt0d8tdh612lkegf1.hyper",
+      "bytes": 131072,
+      "sha256": "1bf6aee3dc7ce2d45d9267728cb02e14e3f97c228456943fc44e13a68b660548"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

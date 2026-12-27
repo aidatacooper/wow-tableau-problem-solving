@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1708.twbx",
+    "bytes": 10670,
+    "sha256": "206152c9dbab6df17dffc412af0966ba5d08a3e6f074c9609d25892d09657263",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayWeek8/MarimekkoMakeover"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_15u2jhu0ybq4ah1djid7k1.hyper",
+      "file": "inputs/federated_15u2jhu0ybq4ah1djid7k1.hyper",
+      "bytes": 65536,
+      "sha256": "3dc0c5ec0320a14a896233d6d0c1c973439dcf9ab287c6d1fd89d9831cbe68a1"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

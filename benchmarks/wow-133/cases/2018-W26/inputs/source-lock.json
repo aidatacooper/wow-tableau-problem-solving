@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1826.twbx",
+    "bytes": 394092,
+    "sha256": "e99aac71162dd176c5e76d714303a5e5d9eed2d742c07c9c6350afe77f173502",
+    "url": "https://public.tableau.com/views/SINGLESHEETDATEDRILLDOWN/SINGLESHEETDATEDRILLDOWN"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/TableauTemp/TEMP_0cql1b71ibnjb51a2ky080p7o0zo.hyper",
+      "file": "inputs/TEMP_0cql1b71ibnjb51a2ky080p7o0zo.hyper",
+      "bytes": 1048576,
+      "sha256": "6c92bdedd893c6646aedf6892290922d03481db2cd210a49c546ecc594c3e6be"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

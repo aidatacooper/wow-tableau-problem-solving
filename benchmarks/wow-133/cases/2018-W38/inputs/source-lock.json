@@ -1,0 +1,22 @@
+{
+ "challenge": "https://www.workout-wednesday.com/week-38-discovery-dashboard/",
+ "source_workbook": {
+  "sha256": "aeddfe6f57ce1d1150ecb613647d06a95623982bbc168a645f717059684087e8",
+  "file": "scratch\\last18\\source\\1835.twbx"
+ },
+ "extracted_data": [
+  {
+   "file": "inputs/raw0.hyper",
+   "sha256": "520b7585b56309371b3839e4e8ece9967021ede9fc46e991e28d5122f73c3a97",
+   "bytes": 851968,
+   "role": "Full-precision amounts from Sample Superstore, matched against the challenge file"
+  },
+  {
+   "file": "inputs/Sample - Superstore 2018.csv",
+   "sha256": "04c29e31d0948c2b7c210baf19ef7154ade2f67f37b4ceee906c5b9d2ac483f0",
+   "bytes": 2072452,
+   "url": "https://drive.google.com/open?id=1x6xi2II5tt8W1H1hlAGtgRLuDfHeYIwo",
+   "role": "Challenge data: geography, category, manufacturer, year, segment and whole-dollar cross-check"
+  }
+ ]
+}

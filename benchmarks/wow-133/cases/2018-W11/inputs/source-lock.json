@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1811.twbx",
+    "bytes": 377895,
+    "sha256": "032037fbf35f3f470f45b33d71b5434c35db47e62fc39a67148bfab5667cd963",
+    "url": "https://public.tableau.com/views/SmallMultipleGrids/SmallMultipleGrids"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/TableauTemp/TEMP_1t7fi910a2gapw12vm5j504ycgav.hyper",
+      "file": "inputs/TEMP_1t7fi910a2gapw12vm5j504ycgav.hyper",
+      "bytes": 983040,
+      "sha256": "2a824d9bc11201b5ec391bea17b9bda5bf966acf9d1e8bcdcf3796a53b99ada6"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

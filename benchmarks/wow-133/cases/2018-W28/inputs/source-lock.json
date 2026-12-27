@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2018-W28.twbx",
+    "bytes": 354104,
+    "sha256": "f26219ea9cbe83bdcd72c27ec6266e2c18d577dae3bf59d4cbc3d966105f0215",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayWeek28ProfitVariance/ProfitVariance"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/tableau-temp/TEMP_1ucv2xe1ookqr4188xf4o1h736o2.hyper",
+      "file": "inputs/TEMP_1ucv2xe1ookqr4188xf4o1h736o2.hyper",
+      "bytes": 851968,
+      "sha256": "7311b20b559c7fa05570f7e25c176189128ed3f3bc16e3ee20c756c2269c4682"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

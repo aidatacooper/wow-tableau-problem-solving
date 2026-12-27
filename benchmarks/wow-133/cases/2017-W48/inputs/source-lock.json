@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1748.twbx",
+    "bytes": 424781,
+    "sha256": "ad525df0975d307820812ea0453c4830067c8eae76dabf8e30a5af87247c5008",
+    "url": "https://public.tableau.com/views/TreemapDrilldown/Treemap"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/Workout Wednesday Superstore Sal.hyper",
+      "file": "inputs/Workout Wednesday Superstore Sal.hyper",
+      "bytes": 655360,
+      "sha256": "38c4563eebf514144b45dbf8a07fe40ff6c6de020a6584fb72384db0805008b8"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

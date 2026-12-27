@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1808.twbx",
+    "bytes": 8452430,
+    "sha256": "47153b7af0e4d15de5bb05d9ccfe8fd9ae27e0331e192010fb73a271202220b6",
+    "url": "https://public.tableau.com/views/WorkoutWednesday-Week8Isitatrendingbabyname/WorkoutWednesday-Week8"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/babynames2.hyper",
+      "file": "inputs/babynames2.hyper",
+      "bytes": 16711680,
+      "sha256": "0bbbc11469c6ba9d483130887f15bc427decd376df8eff7553c8edba63fac678"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

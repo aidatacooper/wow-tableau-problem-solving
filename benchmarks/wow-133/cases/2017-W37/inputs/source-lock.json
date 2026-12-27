@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1737.twbx",
+    "bytes": 30850,
+    "sha256": "46ddd1ca964172bd4482f7f689d4b512cb28a20796e80ba16f6a22664d7f450b",
+    "url": "https://public.tableau.com/views/KillingsofBlacksbyWhites/WW"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0t4oumq171bciv1427ix90.hyper",
+      "file": "inputs/federated_0t4oumq171bciv1427ix90.hyper",
+      "bytes": 65536,
+      "sha256": "2a176f5cf16db495bc1e991f3111a63964b328f2c1379835901bfc2de23da710"
+    },
+    {
+      "archive_path": "Data/Extracts/dataengine_0auj94j0mt2pgl1fu915r.hyper",
+      "file": "inputs/dataengine_0auj94j0mt2pgl1fu915r.hyper",
+      "bytes": 65536,
+      "sha256": "3a94c7526b0761a4be65188cd878e357a87f9d36faf1716408978ad5be15dec5"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

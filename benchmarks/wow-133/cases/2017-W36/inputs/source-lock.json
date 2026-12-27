@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1736.twbx",
+    "bytes": 338461,
+    "sha256": "95d487258f2a8e916f24faf2f3de8c05b3db0b89da0951936ad0ff128366e593",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayWhichairportshouldyouflyfrom/Whichairportshouldyouflyfrom"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0hduhif0q2k7mh1h4ky5c0.hyper",
+      "file": "inputs/federated_0hduhif0q2k7mh1h4ky5c0.hyper",
+      "bytes": 458752,
+      "sha256": "9a7fca16b91b775829149ccfab0b9ceb7fa9051a5677673169144b7c94e2a0dc"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

@@ -1,0 +1,6 @@
+cases/*/inputs/*
+!cases/*/inputs/source-lock.json
+cases/*/outputs/
+*.twbx
+*.twb
+hyperd.log

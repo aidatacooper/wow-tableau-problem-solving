@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1741.twbx",
+    "bytes": 424937,
+    "sha256": "53dbb8fb5b8c2f9785524d0f73631d0dc3cab3dc9bd8724a65da34a7b1afc0db",
+    "url": "https://public.tableau.com/views/DrillDownFromStatetoCityinOneView/WW41"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/Workout Wednesday Superstore Sal.hyper",
+      "file": "inputs/Workout Wednesday Superstore Sal.hyper",
+      "bytes": 655360,
+      "sha256": "c03680ac50d2a7a098029c231e671fe75b554037649bfe68d5db8367c15d5fe7"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

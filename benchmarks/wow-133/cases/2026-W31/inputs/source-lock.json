@@ -1,0 +1,27 @@
+{
+ "schema_version": "1.0.0",
+ "prepared_on": "2026-12-27",
+ "challenge": "https://www.workout-wednesday.com/2026w31tab/",
+ "extracted_data": [
+  {
+   "file": "inputs/Orders.hyper",
+   "bytes": 983040,
+   "sha256": "f5c4f6253a8c3988fcfb8cb3275d54d0ac9ddf6f377ce38906c4840379e657cc",
+   "role": "Ready for Tableau. Orders worksheet only.",
+   "url": "https://raw.githubusercontent.com/Workout-Wednesday/data/main/2026/Sample%20-%20Superstore-2026.xlsx"
+  },
+  {
+   "file": "inputs/Sample - Superstore-2026.xlsx",
+   "bytes": 1362567,
+   "sha256": "3b0a126876219a9a1af02f2973b883be82050d03a8b9b2472193ddd4a3d3ee86",
+   "role": "Original data",
+   "url": "https://raw.githubusercontent.com/Workout-Wednesday/data/main/2026/Sample%20-%20Superstore-2026.xlsx"
+  }
+ ],
+ "source_workbook": {
+  "filename": "2631.twbx",
+  "url": "https://public.tableau.com/views/WOW2026DashboardforMCPApps/WOW2026W31",
+  "sha256": "5ebccb8996fc6fb1bed300e7ae842cc1443a9a5ef9a0c8d14478acb3dde00762",
+  "bytes": 13001
+ }
+}

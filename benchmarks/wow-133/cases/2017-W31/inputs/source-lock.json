@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1731.twbx",
+    "bytes": 1832968,
+    "sha256": "7c5cfce4a6a5364871feca866dbc10d9593c3ce44d5590d16544b3a5ce031038",
+    "url": "https://public.tableau.com/views/TimingofBabyMaking/BabyMaking"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/dataengine_1d9ich9149z4v816v5768.hyper",
+      "file": "inputs/dataengine_1d9ich9149z4v816v5768.hyper",
+      "bytes": 2490368,
+      "sha256": "f1df8382f50b6027e71ee3a4dbce285e566c7b54ee0687fcd6e8d23eab9059ec"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

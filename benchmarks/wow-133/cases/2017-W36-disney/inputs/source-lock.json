@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "waffle.twbx",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayDisneysDomination/DisneyDomination",
+    "bytes": 44377,
+    "sha256": "1e0cf530225634bc2ddbc021884dcc3fee3203702725401991efb2a77c8617ec"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0vxlu0i1hn16te16tnvv10.hyper",
+      "file": "inputs/federated_0vxlu0i1hn16te16tnvv10.hyper",
+      "bytes": 65536,
+      "sha256": "a335414768dd78f923ca7399af05cece6c3a16102429d1e237499de8165e5dec"
+    },
+    {
+      "archive_path": "Data/Extracts/federated_1ff51xa1r889a115z5f671.hyper",
+      "file": "inputs/federated_1ff51xa1r889a115z5f671.hyper",
+      "bytes": 131072,
+      "sha256": "5171aec57e6db13eb16d6af6def9310af88351428b2113b6d3d9e07062416f7c"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

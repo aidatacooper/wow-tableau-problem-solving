@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1718.twbx",
+    "bytes": 230989,
+    "sha256": "765bab5233836a4f861bf6963cd086680c85cc590b7cb8aaacc1010b3ad4ae16",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayweek18/MySalesPortal"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/Sample _ Superstore.hyper",
+      "file": "inputs/Sample _ Superstore.hyper",
+      "bytes": 262144,
+      "sha256": "c883e19280ad88430a1cb05478a522f7c4d75859a5e692b096f69cea6484310f"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

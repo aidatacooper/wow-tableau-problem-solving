@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1847.twbx",
+    "bytes": 61932,
+    "sha256": "47373e0b3e9709866ff1108072c36e6308527eb5802e057448ee483a448256d1",
+    "url": "https://public.tableau.com/views/WorkoutWednesday2018Week47CH/WorkoutWednesday2018Week47CH"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sample - Superstoreww47.hyper",
+      "file": "inputs/Sample - Superstoreww47.hyper",
+      "bytes": 131072,
+      "sha256": "629b952bcfc2b16b60da7212d6be91f4bf72167876b504b4908a49dbed0966b5"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

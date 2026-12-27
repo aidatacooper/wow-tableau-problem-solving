@@ -1,0 +1,58 @@
+{
+ "schema_version": "1.0.0",
+ "prepared_on": "2026-12-13",
+ "source_workbook": {
+  "filename": "1824.twbx",
+  "bytes": 35223,
+  "sha256": "90f9656cbb656966ba5d5346d2a0cd772c8f80e942004c347255ac8758b0b050",
+  "url": "https://public.tableau.com/views/WorkoutWednesdayWeek242018/WorkoutWednesdayWeek242018"
+ },
+ "extracted_data": [
+  {
+   "file": "inputs/purchases.hyper",
+   "bytes": 131072,
+   "sha256": "e403c1e238f7b30ebc749ec2983a156f34e5462b839cb45ee5592953a60df5ec",
+   "role": "781 customers, direct output of Tableau Prep on Tableau Cloud"
+  },
+  {
+   "file": "inputs/expected.hyper",
+   "bytes": 131072,
+   "sha256": "5f4bff0ba60ad2a3faff9410b9e2106bdbaed271ddcd382f950b80317e47281b",
+   "role": "Original date and totals for independent checks"
+  },
+  {
+   "file": "inputs/order_lines.csv",
+   "bytes": 573671,
+   "sha256": "e13728687b0e5de0f1ddd3403cc702bd91e851c1038b0f26832aa816885046a3",
+   "role": "9994 order lines with exact identifiers, see lines.json"
+  }
+ ],
+ "source_workbook_used_by_builder": false,
+ "flow": {
+  "run": "RunFlow",
+  "id": "480ec94a-179c-4a2d-ab4e-266886fd7d62",
+  "code": 0,
+  "start": "2026-12-26 21:23:20+00:00",
+  "end": "2026-12-26 21:23:26+00:00",
+  "flowid": "d6ed5696-9a01-4b58-9a2c-ff985a57ea74",
+  "source": "bca87470706346a9a2129fa7569d0ec69b8a44b482993da10f754f77d7bd9840"
+ },
+ "alignment": {
+  "checked": 9994,
+  "customers": 793,
+  "matched_ids": 9994,
+  "order_lines": "e13728687b0e5de0f1ddd3403cc702bd91e851c1038b0f26832aa816885046a3",
+  "amounts_and_dates": "520b7585b56309371b3839e4e8ece9967021ede9fc46e991e28d5122f73c3a97",
+  "product_and_customer_ids": "50469fcefbe1b2c5715d6f7efc4246180806692aef54a953ef595881ce0815e7",
+  "source_tsv": "WOW2021_Superstore_Orders.csv",
+  "output_customers": 781,
+  "matching_key": [
+   "Customer Name",
+   "Category",
+   "Sales (4 decimal places)",
+   "Quantity",
+   "Product Name without final period"
+  ],
+  "same_day_sales_and_distinct_counts": "all 781 customers match author, before exclusions"
+ }
+}

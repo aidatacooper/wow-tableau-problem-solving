@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1844.twbx",
+    "bytes": 396163,
+    "sha256": "261f3a91b561e26ab06b637ee93fc55004fbcf61d4725e8ff37cd21e14b87315",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayWeek44ReadySetLetsDrillDownonSales/WorkoutWednesdayWeek44ReadySetLetsDrillDownonSales"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sample - Superstore.hyper",
+      "file": "inputs/Sample - Superstore.hyper",
+      "bytes": 851968,
+      "sha256": "caf7a4fde62bd3a7e92c7f9187cb57730468431a85308d664c48dda722f560c6"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

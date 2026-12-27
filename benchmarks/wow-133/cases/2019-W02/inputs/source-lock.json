@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2019-W02.twbx",
+    "bytes": 149174,
+    "sha256": "ff8110036c0a4ad4db423cbf25a16bf3556d826a26accc6511ed4fc443484719",
+    "url": "https://public.tableau.com/views/WorkoutWednesday2019Week2OrderSalesSpreadbyRegion/WorkoutWednesday2019Week2OrderSalesSpreadbyRegion"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/2018.3/Sample - Superstore ww20192.hyper",
+      "file": "inputs/Sample - Superstore ww20192.hyper",
+      "bytes": 327680,
+      "sha256": "9d8c7ade0a854f893b29104842b20db9502365b9dddc312526541e3135ac4187"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

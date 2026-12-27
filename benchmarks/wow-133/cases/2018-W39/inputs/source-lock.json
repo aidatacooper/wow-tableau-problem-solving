@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1839.twbx",
+    "bytes": 355871,
+    "sha256": "32cde5ac13f0b59739992864bf99e8f21c50d82b6e3099f67acf14a110dc8932",
+    "url": "https://public.tableau.com/views/WoWW39/WWW39"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sample - Superstore.hyper",
+      "file": "inputs/Sample - Superstore.hyper",
+      "bytes": 851968,
+      "sha256": "610c9f282caf8337cb6725a0ec1ce8a954470aab8ac90e440e68be22b6a8fc15"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1724.twbx",
+    "bytes": 8258103,
+    "sha256": "b82a3bd562bbd18cc62bc3dccf9132b3e572ca430b44e3e759d6ccb45d86b333",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayUniversityRankingsandSpineCharts/NSSComparison"
+  },
+  "extracted_data": [
+    {
+      "file": "inputs/NS.hyper",
+      "bytes": 12124160,
+      "sha256": "1bfe00b3e8a919071d19c00f18472ea46b17a8d9d8a62bdd2a63c026544a76a5"
+    },
+    {
+      "archive_path": "Data/Extracts/excel_41647_490503460649.hyper",
+      "file": "inputs/excel_41647_490503460649.hyper",
+      "bytes": 65536,
+      "sha256": "a04581b7584f738af924339fc4a91d2328d0506a206556960ee840768b5dcbb8"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

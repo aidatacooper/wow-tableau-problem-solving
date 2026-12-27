@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2018-W14.twbx",
+    "bytes": 288577,
+    "sha256": "6cef59388957601590584364baea227fa5b816d017da50d35462371152a57af2",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayWeek14FrequencyMatrix/WorkoutWednesdayWeek14FrequencyMatrix"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Workout Wednesday Guest Post/Orders+ (Multiple Connections).hyper",
+      "file": "inputs/Orders+ (Multiple Connections).hyper",
+      "bytes": 786432,
+      "sha256": "0406bee64cee5022ba5f2f63c093040dca34fb324ec266e8bc7bd20739d4f1f0"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1714.twbx",
+    "bytes": 11796,
+    "sha256": "ccb059c42fb606d01182cd90fe1f65c3d73d1e5f4c7171c27237b54612375154",
+    "url": "https://public.tableau.com/views/WWweek14/Week16"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1s14qwq00ljqkc172rj0h0.hyper",
+      "file": "inputs/federated_1s14qwq00ljqkc172rj0h0.hyper",
+      "bytes": 65536,
+      "sha256": "ec36a57eccedfa1fedfcd0578be80e5dbdb54f905689bcc5198a2bb8458f8ea2"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

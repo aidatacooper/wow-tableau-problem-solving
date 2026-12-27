@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1832.twbx",
+    "bytes": 444412,
+    "sha256": "7122808c7efe1f9bf4ec5ec88ca4c72cdc3cf775f9cb2dba6929ea190ca25da4",
+    "url": "https://public.tableau.com/views/Coloringbetweenthelines/WoW-32"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Week00-Shading two colors between lines.twb Files/federated.hyper",
+      "file": "inputs/footprint0.hyper",
+      "bytes": 327680,
+      "sha256": "39518975f87886ac72700b68c93161e779fda5fd139f17836dd8fdc0038435ac"
+    },
+    {
+      "archive_path": "Data/Coloring between the lines.twb Files/federated.hyper",
+      "file": "inputs/footprint1.hyper",
+      "bytes": 327680,
+      "sha256": "3f931d5a10a349c9ccc3a1c3629ff57cd57bd8ae120a8b227334382256584bf7"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

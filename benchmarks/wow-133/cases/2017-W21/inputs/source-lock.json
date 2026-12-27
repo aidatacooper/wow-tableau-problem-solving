@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1721.twbx",
+    "bytes": 21148,
+    "sha256": "6d28223decb413a20047ea4ac59c24f158ef5a6c82061214871c1621de263e8c",
+    "url": "https://public.tableau.com/views/NCAAFinalScorebyScore/NCAAFinal"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0c85xkk00gseti15ki5ts0.hyper",
+      "file": "inputs/federated_0c85xkk00gseti15ki5ts0.hyper",
+      "bytes": 65536,
+      "sha256": "ebe47b657d9d8495935a4cb378f6ef35763f0ad3631d5f5cf749407bf7ae701c"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

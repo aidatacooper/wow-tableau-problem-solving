@@ -1,0 +1,27 @@
+{
+ "schema_version": "1.0.0",
+ "prepared_on": "2026-12-27",
+ "challenge": "https://www.workout-wednesday.com/2026w35tab/",
+ "extracted_data": [
+  {
+   "file": "inputs/Cyclones.hyper",
+   "bytes": 23265280,
+   "sha256": "8960e001edd5cca1e60baab1acdbd6bb56ff6e51e5d297a59af6ca8171ac7d21",
+   "role": "Full dataset with explicitly parsed timestamp",
+   "url": "https://pub-cee805df54de4b6c8f93bee984e3c725.r2.dev/datasets/historical-tropical-cyclones/ibtracs_lite.csv"
+  },
+  {
+   "file": "inputs/ibtracs_lite.csv",
+   "bytes": 63770611,
+   "sha256": "b83f516c421314133d077db2df14dd6c5fc32bb8fd0b6dd3d02f00877c8f5e56",
+   "role": "Original data",
+   "url": "https://pub-cee805df54de4b6c8f93bee984e3c725.r2.dev/datasets/historical-tropical-cyclones/ibtracs_lite.csv"
+  }
+ ],
+ "source_workbook": {
+  "filename": "2635.twbx",
+  "url": "https://public.tableau.com/views/WOW2026Week35/Dashboard1",
+  "sha256": "224f0dd678d2e5080224bbc7a939b4c99254286eff8af6d22ac982cffaba705a",
+  "bytes": 25570
+ }
+}

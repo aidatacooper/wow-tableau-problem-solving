@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1815.twbx",
+    "bytes": 357457,
+    "sha256": "6fb4dedbf671ee43494d0b1964cbe59ece32e019d7c8885d2d201d96612eb0d5",
+    "url": "https://public.tableau.com/views/WorkoutWednesday-Week15TotalProductsBySub-Category/Jedi"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sample - Superstore.hyper",
+      "file": "inputs/Sample - Superstore.hyper",
+      "bytes": 851968,
+      "sha256": "6f15e7298580f0774cda615bcd8da589acc6e2864a029e9e527dd2b5bb59655b"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

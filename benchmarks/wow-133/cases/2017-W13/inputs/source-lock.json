@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1713.twbx",
+    "bytes": 489155,
+    "sha256": "6d73e005ed71e4fba36edb5a6e63406fff18e8895c8c8aab8397fa07f735dfc8",
+    "url": "https://public.tableau.com/views/BenfordsLaw_4/Benford"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/World Indicatorsleaf.hyper",
+      "file": "inputs/World Indicatorsleaf.hyper",
+      "bytes": 393216,
+      "sha256": "8cfa3b930c9d6f1289d2d1bb163934764c524dc281bb1b22e9228379d66663c8"
+    },
+    {
+      "archive_path": "Data/Extracts/dataengine_0tp4ebg082i4mj19bhl9p.hyper",
+      "file": "inputs/dataengine_0tp4ebg082i4mj19bhl9p.hyper",
+      "bytes": 393216,
+      "sha256": "7e054a9975fd22867bdd29db822176960ae66a1bc5d9bcc1b1f4ba7e50a76297"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

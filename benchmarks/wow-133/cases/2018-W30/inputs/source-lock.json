@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1830.twbx",
+    "bytes": 372181,
+    "sha256": "325b6eb3d0ebff27680bc3f2ceca1e937e7bc3f069cd079d50f47f97ad3e8e98",
+    "url": "https://public.tableau.com/views/StatisticalSignalsinSuperstoreSalesWorkoutWednesdayWeek30/StatisticalSignalsinSuperstoreSalesWorkoutWednesdayWeek30"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Week 30/Sample - Superstore.hyper",
+      "file": "inputs/Sample - Superstore.hyper",
+      "bytes": 851968,
+      "sha256": "4d45b797143f8cba7e937416675570deed32c2f34a96976ae8f4333e8217b4ee"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

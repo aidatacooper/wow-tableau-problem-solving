@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1703.twbx",
+    "bytes": 81000,
+    "sha256": "49b1e666f3f9023a9027a4be0b3247c18c4cc70741f667d2893377968e7edcb6",
+    "url": "https://public.tableau.com/views/TheStateofUSJobs/USJobs"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0d559j11wsz89112ql7420.hyper",
+      "file": "inputs/federated_0d559j11wsz89112ql7420.hyper",
+      "bytes": 131072,
+      "sha256": "39f4068c97c5ce7511f3d2b7708a41fb02f1ddb9ab4ecdc23c16f1e5e8d0d488"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

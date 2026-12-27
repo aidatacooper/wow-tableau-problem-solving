@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1915.twbx",
+    "bytes": 118364,
+    "sha256": "b136645552adb7216b7f6e7a2ed09d3ba64d4dc65fc4394bf92992c42afd8d8a",
+    "url": "https://public.tableau.com/views/WorkoutWednesday2019Week15/WorkoutWednesday2019Week15"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/federated.09viy3x137madv1cov9i11bsaoba_0atlbd919gpsfk145ajc80417ucy.hyper",
+      "file": "inputs/federated.09viy3x137madv1cov9i11bsaoba_0atlbd919gpsfk145ajc80417ucy.hyper",
+      "bytes": 65536,
+      "sha256": "408d69306a5da0f600fe149a83fed0f067a02f6a0883de6362d99364738b6bca"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1827.twbx",
+    "bytes": 388292,
+    "sha256": "75ff4cab77c41cef5e187feeb36d546669d2a2a31fc3c0b0250bcaaa7414005a",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayWeek272018/WorkoutWednesdayWeek272018"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Week 27/Orders+ (Multiple Connections).hyper",
+      "file": "inputs/Orders+ (Multiple Connections).hyper",
+      "bytes": 983040,
+      "sha256": "52d3da2e6282f405f95d8d03e5a3d7825b8fef1733d691b91935a7111ae49ee4"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "2035.twbx",
+    "bytes": 205776,
+    "sha256": "5aa4ff6f2f09ba91e7e9e4df60ad6fc87921e174c0e1f14e96901f7ea69d38cc",
+    "url": "https://public.tableau.com/views/WOW2020Week35BivariateMap/Dashboard1"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/tableau-temp/TEMP_0f51o9f14t4rih1cvdeyp0vj7s7r.hyper",
+      "file": "inputs/TEMP_0f51o9f14t4rih1cvdeyp0vj7s7r.hyper",
+      "bytes": 65536,
+      "sha256": "019f80784390fb9f1514f9742c4f522abec5e61d0be2d55ef3607aa43d743999"
+    },
+    {
+      "archive_path": "Data/tableau-temp/TEMP_07ntl7x0zr8a65156qh6n02bj1s9.hyper",
+      "file": "inputs/TEMP_07ntl7x0zr8a65156qh6n02bj1s9.hyper",
+      "bytes": 393216,
+      "sha256": "8ca109418ed74f8a24933f21473178d83ae54b2b82b9a6402fa7f0760b75a6a0"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

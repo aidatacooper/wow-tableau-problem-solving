@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1749.twbx",
+    "bytes": 537981,
+    "sha256": "15197f4876b074d6e748a679712854b7599ced58ad7049c28c7c3fa3b9c0a78f",
+    "url": "https://public.tableau.com/views/PositionofLetterOccurrencesinBabyNames/Names"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1mggaz718hpt4a1b4acd40.hyper",
+      "file": "inputs/federated_1mggaz718hpt4a1b4acd40.hyper",
+      "bytes": 917504,
+      "sha256": "6076df951cfbc50356fe4b31b38147af78fbf11603b7ce6fe0bb10f0ce09acf1"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

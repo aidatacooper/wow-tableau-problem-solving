@@ -1,0 +1,31 @@
+{
+ "schema_version": "1.0.0",
+ "prepared_on": "2026-12-13",
+ "source_workbook": {
+  "filename": "1904.twbx",
+  "bytes": 14009,
+  "sha256": "89d51b9556dd0d31930375c3c708f88387df3e86cf5a795375f5dfd5068c1e46",
+  "url": "https://public.tableau.com/views/WorkoutWednesday2019-Week4-CurtisHarris/WorkoutWednesday2019-Week4-CurtisHarris"
+ },
+ "extracted_data": [
+  {
+   "archive_path": "Data/Datasources/employees+ (Workout Wednesday 2019 - Week 4).hyper",
+   "file": "inputs/employees+ (Workout Wednesday 2019 - Week 4).hyper",
+   "bytes": 65536,
+   "sha256": "5f19c22876d896ef783a5fcb8522d8631394cac1f02390392cf8bca3f7535a39"
+  },
+  {
+   "file": "inputs/source.xlsx",
+   "bytes": 15920,
+   "sha256": "cfa8df8be98126663e0d52149f7a265a4ae01b23c57ff5ac879581107700d0e3",
+   "origin": "https://docs.google.com/spreadsheets/d/1DO9bKM4dFVc4q_cID3VACoxVn3mQ5ipbd8owNXXprrY/export?format=xlsx"
+  },
+  {
+   "file": "inputs/desktop.hyper",
+   "bytes": 65536,
+   "sha256": "339ec68a697b7afdb7410f6fd66d3341b27237c1202b3008aa1b84efcc66c0c0",
+   "origin": "Tableau Desktop 2026.3 physical join of employees and dates in source.xlsx"
+  }
+ ],
+ "source_workbook_used_by_builder": false
+}

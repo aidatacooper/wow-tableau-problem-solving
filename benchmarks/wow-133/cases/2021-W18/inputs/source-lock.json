@@ -1,0 +1,26 @@
+{
+ "challenge": "https://www.workout-wednesday.com/2021w18tab/",
+ "source_workbook": {
+  "sha256": "c6a070656cae76fbb47689f29b5ea22aa6ee9e0d9adca0eafe2ff8eb5726078b",
+  "file": "scratch\\last18\\source\\2118.twbx"
+ },
+ "extracted_data": [
+  {
+   "file": "inputs/raw0.hyper",
+   "sha256": "5388176d1d70f0ebc656d24a982c01c7aca984bd5fad1a2f752348ef9010e4a6",
+   "bytes": 221708288
+  },
+  {
+   "file": "inputs/raw1.hyper",
+   "sha256": "8ed8d910bd472c6aa1022328f93ae6da8783a91791b98b68e54f340e74b4d16d",
+   "bytes": 65536
+  },
+  {
+   "file": "inputs/desktop.hyper",
+   "bytes": 1376256,
+   "sha256": "8f36db9bcbd8adfa94823f989ed5b963631a4194df49e76ba9bd85b5ac575575",
+   "role": "unmodified Tableau Desktop 2026.3 extract, OB/GYN, left join to Census state populations, nine fields",
+   "archive_path": "Data/2021-W18/desktop.hyper"
+  }
+ ]
+}

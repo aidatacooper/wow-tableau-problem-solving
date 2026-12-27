@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1851.twbx",
+    "bytes": 385367,
+    "sha256": "7466704eecb87535b4a855526bbae21b711eb3cfd18b33ecef31e860da78223c",
+    "url": "https://public.tableau.com/views/ContainerFun/ContainerFun"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/TableauTemp/TEMP_1pp2gv11oez5tj1ggqjhk0mlb5sr.hyper",
+      "file": "inputs/TEMP_1pp2gv11oez5tj1ggqjhk0mlb5sr.hyper",
+      "bytes": 983040,
+      "sha256": "6e4217187c7e322a3bdb036f21b1c43d4a572266a013fd67d6fc730a20e123d7"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

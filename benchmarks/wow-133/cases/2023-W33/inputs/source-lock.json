@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "2333.twbx",
+    "bytes": 1770369,
+    "sha256": "f06e07d660acd00a94124534f5f7a7a75dd701009065fe67f24db9e64a0a3d2f",
+    "url": "https://public.tableau.com/views/WOW2023W33/Dashboard2"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/#WOW2023 W33.twb Files/federated.hyper",
+      "file": "inputs/federated.hyper",
+      "bytes": 3538944,
+      "sha256": "b90241f5034d742f9491559e7583c5b7f396d767cfef116378940c4cb881b995"
+    }
+  ],
+  "source_workbook_used_by_builder": false,
+  "derived_data": [
+    {
+      "file": "inputs/counties.topojson",
+      "bytes": 842143,
+      "sha256": "145aaf5d1433352a6a1d8e86b5f149c7c653f9171baf14aaf75ee66575def1b0",
+      "url": "https://cdn.jsdelivr.net/npm/us-atlas@3.0.1/counties-10m.json",
+      "source": "https://github.com/topojson/us-atlas"
+    }
+  ]
+}

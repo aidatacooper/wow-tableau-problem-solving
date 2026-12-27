@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1912.twbx",
+    "bytes": 75543,
+    "sha256": "9da9e83db025997c7085a5f473f6fd64164f89f2cd4f5dacd98d2b851520fc76",
+    "url": "https://public.tableau.com/views/WorkoutWednesday2019-Week12-CurtisHarris/WorkoutWednesday2019-Week12-CurtisHarris"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/RetentionSample - Superstore.hyper",
+      "file": "inputs/RetentionSample - Superstore.hyper",
+      "bytes": 196608,
+      "sha256": "1cbd74d22d2d92e33c9febbd50f13419de23a75152922b18f06286478756defe"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

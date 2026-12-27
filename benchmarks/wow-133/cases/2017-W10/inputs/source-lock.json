@@ -1,0 +1,34 @@
+{
+ "challenge": "https://www.workout-wednesday.com/wow2017-10-uk-home-prices/",
+ "source_workbook": {
+  "sha256": "c28df25b207f78d1b6d4bd79b027206c28ab7eec9407e89761daec8d90156592",
+  "bytes": 18327600,
+  "filename": "1710.twbx",
+  "url": "https://public.tableau.com/views/UKHouseSalesWorkoutWednesday/UKHousePrices"
+ },
+ "extracted_data": [
+  {
+   "file": "inputs/original.hyper",
+   "sha256": "7605a6d1bf676520c4149e9882cec780e1498a811307835c9e76565a5d0e7dc1",
+   "bytes": 35258368
+  },
+  {
+   "file": "inputs/source.tde",
+   "sha256": "4d2193aeb547898e28850feacf3f39709873c197eff19cf78ffe918e07a1918b",
+   "bytes": 41638842
+  }
+ ],
+ "tde_detail": {
+  "original": "Data/WorkoutWednesday/UK House Prices (to Nov 2016).tde",
+  "reader": "Tableau 2024.2.23",
+  "legacyReader": "0e36aa33ea66518c5cb604acb610a964398f783d373216e8d174a65f9714c596",
+  "source": "4d2193aeb547898e28850feacf3f39709873c197eff19cf78ffe918e07a1918b",
+  "rows": 471716,
+  "columns": 22,
+  "exceptAll": [
+   0,
+   0
+  ],
+  "hyper": "7605a6d1bf676520c4149e9882cec780e1498a811307835c9e76565a5d0e7dc1"
+ }
+}

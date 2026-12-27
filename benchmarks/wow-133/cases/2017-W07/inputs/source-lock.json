@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1707.twbx",
+    "bytes": 428398,
+    "sha256": "4ccee8bb44846fedca741ca38b5dbea7a4f4bdc606b7e74e3e08b9c95ff7d780",
+    "url": "https://public.tableau.com/views/PanelChartSample/Trellis"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/Workout Wednesday Superstore Sal.hyper",
+      "file": "inputs/Workout Wednesday Superstore Sal.hyper",
+      "bytes": 655360,
+      "sha256": "663e23ccd91f126e2b90a4e8ff328e36b284ba1eecf81d2430b12f3fe14db488"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

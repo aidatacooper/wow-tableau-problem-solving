@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1842.twbx",
+    "bytes": 48163,
+    "sha256": "240b15b46e1c9a9aa73c75f202252cdd4637d82c01848539c8bb46a918bc6415",
+    "url": "https://public.tableau.com/views/SuperStoreRadialMapping/RadialMapping"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0pfshk70yjq1so1dn92cd1.hyper",
+      "file": "inputs/federated_0pfshk70yjq1so1dn92cd1.hyper",
+      "bytes": 131072,
+      "sha256": "6653aca39fb7b88d7bb548adfe5b6e2711c2314a19eb1dfba48a02e4d286bf83"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

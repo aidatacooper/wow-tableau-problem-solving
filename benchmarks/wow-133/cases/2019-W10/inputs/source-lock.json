@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1910.twbx",
+    "bytes": 357386,
+    "sha256": "1758b8c8629f54f25262e96802387654e07c43220db809ab557204a4ebcf13eb",
+    "url": "https://public.tableau.com/views/WorkoutWednesday2019Week10HowHasOurProfitRatioChangedNationally/HowhasProfitRatioChanged"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sample - Superstore modified.hyper",
+      "file": "inputs/Sample - Superstore modified.hyper",
+      "bytes": 851968,
+      "sha256": "1c3823eab611cc1ab3f579f8d5d64e6fa1334293864c492ab24d520da44172fc"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

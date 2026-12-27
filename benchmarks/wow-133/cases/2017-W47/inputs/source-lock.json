@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-13",
+  "source_workbook": {
+    "filename": "1747.twbx",
+    "bytes": 10812,
+    "sha256": "506323afb045548b9172a6c95ddb3c031ee4426faa4ef39af419a7998b1c8046",
+    "url": "https://public.tableau.com/views/FunwithFormatting/WW47"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_00imyi61mp1xqt1b528vx1.hyper",
+      "file": "inputs/federated_00imyi61mp1xqt1b528vx1.hyper",
+      "bytes": 65536,
+      "sha256": "02b35345d5ef61164c0bc39d58967f4ea9d9c4a825bfacfad68eda67e1a2500e"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}
