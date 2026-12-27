@@ -14,6 +14,13 @@ visual difference changes the answer or makes the workbook unusable.
 “Training” in this repository means improving the case workflow, skills, and
 tools through evidence from real cases. It does not mean model fine-tuning.
 
+## [2026 Week 50 · Customer profile](benchmarks/2026-W50)
+
+Select a customer to compare six KPIs, ranks and medians, inspect order dates,
+and explore sales and profit by subcategory. The [builder](benchmarks/2026-W50/build_replication.py)
+starts with an empty workbook. Its [independent verifier](benchmarks/2026-W50/verify_replication.py)
+checks all 800 customer names. This new case is separate from the frozen benchmark.
+
 ## [133-case reproduction benchmark](benchmarks/wow-133)
 
 All 133 workbooks rebuilt locally and passed their Python checks. A separate

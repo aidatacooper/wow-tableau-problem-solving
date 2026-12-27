@@ -1,0 +1,57 @@
+{
+  "case": "2026-W50",
+  "date": "2026-12-27",
+  "cwtwb_source": "702057dd48073c39d6bcf70f52e3b4efc5c3d0f1",
+  "workbook_sha256": "85068f08e6ce79d18570a3b7f6f8688cef8105f54721cb40bd995b5007940a65",
+  "desktop": "LOADED",
+  "xsd": "pass",
+  "lod": false,
+  "kpi_triples": 4800,
+  "order_lines": 10194,
+  "orders": 5111,
+  "customer_days": 5066,
+  "customer_subcategories": 6014,
+  "cloud_export_sha256": {
+    "default": {
+      "png": "a5b54eae987e3d8b5ab7b312c567d366191509a90509eee84b5b75fc016112c4",
+      "csv": "f30f1c4c67ad1b72760b11323c22bf6fed103db784c838620299ed8a37705cee"
+    },
+    "Aaron Bergman": {
+      "png": "178dc6cb992ae8feee1fac824139829d24b419b84c7e69a85324ca0fd5d0e4e7",
+      "csv": "4fcd15007a70050734f7eec3c52d65224a0802bfff06fdd851f5409d3dd26f72"
+    },
+    "Emily Phan": {
+      "png": "749e45c600b1aabdc501e84f315d1b1b610d1dfeacf4e18a407bf864bf21cde3",
+      "csv": "8c462563cdca2d001fcc1377f858490716b69d5d72f5f024bab0d1ff65f44e1e"
+    },
+    "Harry Olson": {
+      "png": "af8ffe68882e7005a5052413e8be3635bad6e76ad10ecfef5426a4bd73c1db3e",
+      "csv": "aa5f99c500b5fd244f2a4027ba4131d477deb39d6df4aec7208102ae519330f2"
+    },
+    "restore": {
+      "png": "a5b54eae987e3d8b5ab7b312c567d366191509a90509eee84b5b75fc016112c4",
+      "csv": "f30f1c4c67ad1b72760b11323c22bf6fed103db784c838620299ed8a37705cee"
+    }
+  },
+  "screenshots_sha256": {
+    "aaron": "b5eeaf91fb1ee51ab407c4d1cc72f39d3f8f39061d6851809e67e80929dc6857",
+    "aaronFirst": "efd1a0e83c7cc2ec03ef0aaba3c10c2af00a6b1bf9965968d27bfa543f7f555a",
+    "emily": "6d61f531affefd4bb6b2d87e2b730b731f2ff5f92ac1c6546af6b350d1728e9e",
+    "emilyFirst": "300e33d7feedd0d2ea62321c27a37e770fe2c7558701739d73bfdbe37fe484a0",
+    "emilyMenu": "d54f5b3ba0d1ecb80506e1336c658983089d03aa765c9126cf290a25d8924c84",
+    "harry": "1322ac0b08e3956c12d78ee28ff00fd974120c2b4d3c31c32c8311cb567c3bf1",
+    "harryFirst": "fd74c1c2e2b2c3aa8878568c53d88161d444879ea25f596b192fd08a3c31054d",
+    "harryMenu": "7cac02847cd5c6666e708f53ae46c330fe6227cf13663c2e325d13d79f92c641",
+    "initial": "cdba653433177789d2713ad81b1e61c719499f0520ee9fe35c78a0d3ac524713",
+    "menu": "83c026bbc6c8f2f8aa8a26564f0f1b8c3e641516707e43ca59c807705a06cf79",
+    "reset": "cdba653433177789d2713ad81b1e61c719499f0520ee9fe35c78a0d3ac524713",
+    "resetFirst": "bde37c5fa0696e08f33745f96d0bc7d9dd8538d8e088e751d39267bfe18ee320",
+    "resetMenu": "47553f3d5e882aa45f237b1d866a50a21f099eda8c85e365818f5d8c383aef80",
+    "restored": "cdba653433177789d2713ad81b1e61c719499f0520ee9fe35c78a0d3ac524713",
+    "table": "28ea61efd44de158b1dee964414f625b09e4ef6eed1389b8510b083be3b991b1",
+    "timeline": "092e5e523aca1cdb089f6d3ec1b576332060f260c4571f57676e153b837caf74",
+    "tree": "6419e1e61ed692ed40fa88aca722df53366ba39d35e7fabe6bb1b6481a04134d"
+  },
+  "functional": "pass",
+  "visual": "acceptable_delta"
+}
