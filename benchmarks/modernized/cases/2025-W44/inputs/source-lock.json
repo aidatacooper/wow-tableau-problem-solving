@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-03",
+  "source_workbook": {
+    "filename": "2025_11_05_WW45_Satellite_Chart.twbx",
+    "bytes": 15632,
+    "sha256": "b61e7b07743bedfac48889494dbca09a844ca82f0d766646d2993df88fdabea6",
+    "url": "https://public.tableau.com/views/2025_11_05_WW45_Satellite_Chart/2025_11_04_WW45_Satellite_Chart"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0xty4u61bprbag16d5h0g1.hyper",
+      "file": "inputs/federated_0xty4u61bprbag16d5h0g1.hyper",
+      "bytes": 65536,
+      "sha256": "0741ab6d61b41bd047a5c2a4af81f6b3f9bf72b4ebd31de3c014e2bca9f7f0ac"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

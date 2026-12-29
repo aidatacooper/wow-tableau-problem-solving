@@ -1,0 +1,1109 @@
+{
+  "sdk_commit": "76540a5ca80eca7605c4d3972f6820c34b007d2f",
+  "counts": {
+    "verified": 453,
+    "modernized": 47,
+    "xsd": 10,
+    "none": 1
+  },
+  "cloud_views": 49,
+  "cases": {
+    "2017-W43": {
+      "change": "原生 WINDOW_SUM 替换 45 个预计算列。17 条产品线、45 种窗口、128,205 个值一致。Cloud 3 个窗口各 2,849 点。",
+      "old_sha256": "c5ec1b6196947dff4c9d0360adf9966eba4b688d847c333999e930f1f4657b90",
+      "workbook_sha256": "ced1d8b77f2f92bd5c421d646f65c0f25441f0d2d7587f76da6707524ae4fe68",
+      "previous_bytes": 166140,
+      "bytes": 10689,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "a6ef1963ecf34f9e342f9fdd0a9301f7bf9137b35fbff51789dad4f3c91a37a9",
+          "csv": "c3ff326697e336e6b292061806eefffa9b4f8f68f8e56b24232d67d6627f98ce",
+          "repeat": "a6ef1963ecf34f9e342f9fdd0a9301f7bf9137b35fbff51789dad4f3c91a37a9"
+        }
+      ],
+      "extra": {
+        "weeks": [
+          13,
+          8,
+          52
+        ],
+        "unique_points": 8547,
+        "last": [
+          65,
+          15,
+          252
+        ]
+      },
+      "timing": {
+        "old": [
+          1.723,
+          2.648,
+          2.282
+        ],
+        "new": [
+          1.776,
+          2.522,
+          1.581
+        ],
+        "old_s": 2.282,
+        "new_s": 1.776
+      }
+    },
+    "2017-W44": {
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "old_sha256": "5f95742886f27916410de3eb04d0e6dd7578874a65e80ac4221a33c8bad96827",
+      "workbook_sha256": "bbe326e3a8872f61118e9dc7fdf14012f263df5d4daae5a7b1cd1eeac05ad0c7",
+      "previous_bytes": 57048,
+      "bytes": 55345,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "ea6efbae494626c56f23b927b0ab76eee2ddf3822dd5bbe5f4d73f7e8a56e33a",
+          "csv": "8f26c526546d887710d75a9c7fa9e9b601a703bbd7db02daf8fde200137c4e44",
+          "repeat": "ea6efbae494626c56f23b927b0ab76eee2ddf3822dd5bbe5f4d73f7e8a56e33a"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2019-W04": {
+      "change": "50 名员工与 387 个日期按区间连接，逐条对齐 5,947 个员工日。使用锁定的 Sheets 导出。",
+      "old_sha256": "82d30c527432f09e4bf9c1bafa424fa1673e1feedfa0b67675982d105950e4b5",
+      "workbook_sha256": "385c4d02f906757ecf867bbf98dfcd90b9352e7f6adbbde6546925296f18630c",
+      "previous_bytes": 9903,
+      "bytes": 9106,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "06ca8f3837dd76de381ce98377b7a95e7212559525a73cc3f931aa3cdc23e7ac",
+          "csv": "e4775e555ab47c96cbc1d36513a25dfead4e714ae4d2e3f12e8728115edb2672",
+          "repeat": "06ca8f3837dd76de381ce98377b7a95e7212559525a73cc3f931aa3cdc23e7ac"
+        }
+      ],
+      "extra": {
+        "days": 328,
+        "final": 29
+      },
+      "timing": {
+        "old": [
+          1.168,
+          1.021,
+          0.98
+        ],
+        "new": [
+          1.818,
+          1.698,
+          1.764
+        ],
+        "old_s": 1.021,
+        "new_s": 1.764
+      }
+    },
+    "2019-W35": {
+      "change": "使用原生手动排序，取消生成后的 XML 排序改写。",
+      "old_sha256": "67a11d14d0aecdb0231b1e7dc2526619897574c025ad970fa2b4667db05823fd",
+      "workbook_sha256": "61ff00bab1dd5f5ba40337b95c0e536615c560edf666cca27b87be35f91996a9",
+      "previous_bytes": 321639,
+      "bytes": 305647,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "ee412b1d4002a343ea6d9fc42ddded5025736568544307b365da038d32a03a39",
+          "csv": "6806488a3c41238e58bad8923e56a9073ed62b387f09fb51909e6b2d5a0ecccf",
+          "repeat": "ee412b1d4002a343ea6d9fc42ddded5025736568544307b365da038d32a03a39"
+        }
+      ],
+      "extra": null,
+      "timing": {
+        "old": [
+          1.901,
+          1.312,
+          1.439
+        ],
+        "new": [
+          1.674,
+          1.21,
+          1.287
+        ],
+        "old_s": 1.439,
+        "new_s": 1.287
+      }
+    },
+    "2019-W37": {
+      "change": "使用原生手动排序，取消生成后的 XML 排序改写。",
+      "old_sha256": "f6d146d8f95c9a704a40f985ab9b1b7eae1aec9452488c655a5f39f9ea2a1ff0",
+      "workbook_sha256": "cc5f15041d7bc6601de37161cdf5c08d51df0fb579d39880b2be375baf8af175",
+      "previous_bytes": 380036,
+      "bytes": 360274,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "c1070fc54d05aa9adabe4cdad9b621d243f70b4aff8e3e1fa096566290859b22",
+          "csv": "3ae34b94fbbe3186a67f9c4763f7cd418793552ded1d7e52ddc18f3f9e4035d5",
+          "repeat": "c1070fc54d05aa9adabe4cdad9b621d243f70b4aff8e3e1fa096566290859b22"
+        }
+      ],
+      "extra": null,
+      "timing": {
+        "old": [
+          2.82,
+          1.325,
+          1.297
+        ],
+        "new": [
+          1.136,
+          1.145,
+          0.988
+        ],
+        "old_s": 1.325,
+        "new_s": 1.136
+      }
+    },
+    "2019-W41": {
+      "change": "使用原生手动排序，取消生成后的 XML 排序改写。",
+      "old_sha256": "7f30077ec5f0e136c2e316545636b58ed7f6bfd44a0c069398581eefa10ec9a7",
+      "workbook_sha256": "635d3d2eddb53eb5a89f9f519bc4c1f73268de0f307ac74be559bbc735f9139f",
+      "previous_bytes": 380185,
+      "bytes": 360410,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "1e9291d9d7c53ab26f1a560c9404cf330765346d70623b67127145d99d27803c",
+          "csv": "63755ae507048f47af7b1b572db9332eee64ba5f4060bd3d8b97f76a5133ca16",
+          "repeat": "1e9291d9d7c53ab26f1a560c9404cf330765346d70623b67127145d99d27803c"
+        }
+      ],
+      "extra": null,
+      "timing": {
+        "old": [
+          1.294,
+          1.446,
+          1.259
+        ],
+        "new": [
+          1.248,
+          1.005,
+          1.01
+        ],
+        "old_s": 1.294,
+        "new_s": 1.01
+      }
+    },
+    "2019-W42": {
+      "change": "使用原生手动排序，取消生成后的 XML 排序改写。",
+      "old_sha256": "857ad82d9f8e900a813a8b6d24c03564b7706c2df2eeef495292cd7a937c191a",
+      "workbook_sha256": "350ae89865d2d2df539d912efe29ee54ce9b1d721cc4a172e9f9dcd655374008",
+      "previous_bytes": 381889,
+      "bytes": 362214,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "92880239f793af314272807161ec9f13fe0574f229c5786e80028d851529fcf0",
+          "csv": "bf337ed0a34d4e23f45c629ac4bad24162df823ba2884007d83bad1fa11836b7",
+          "repeat": "92880239f793af314272807161ec9f13fe0574f229c5786e80028d851529fcf0"
+        }
+      ],
+      "extra": null,
+      "timing": {
+        "old": [
+          1.298,
+          1.394,
+          1.488
+        ],
+        "new": [
+          1.03,
+          1.15,
+          0.984
+        ],
+        "old_s": 1.394,
+        "new_s": 1.03
+      }
+    },
+    "2019-W46": {
+      "change": "显式设置嵌套表计算寻址，复算 2,826 个标记和 48 种坐标组合。",
+      "old_sha256": "113ebe52c0e25e15e08cf4286191f88a065b65fa8225e51e86df33fefe818f89",
+      "workbook_sha256": "2b2be3e228c73283d44bfee01bf8bd4bb38360396170bf71dff78a7afd0aa068",
+      "previous_bytes": 376794,
+      "bytes": 376821,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "f9fec6452464272c7c606c6a05feeaf5ba1eba5f2bc48357693858a721be3edc",
+          "csv": "8e368fbac5c95115de2442a3ff7ed29196b0538420c592745fb277a6dbfa4603",
+          "repeat": "f9fec6452464272c7c606c6a05feeaf5ba1eba5f2bc48357693858a721be3edc"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2019-W49": {
+      "change": "按州字段实例排序，核对 49 种选州场景和 1,225 个格位。",
+      "old_sha256": "3a098e64c6044c5a881a0d4205cdd7cefca8f2cb9e273e0d7b8aecec3b169761",
+      "workbook_sha256": "47bfaa7582a51ba9cf5b2ffbe82b24cbecfe1700d3ce407a0cede192cdcf4d82",
+      "previous_bytes": 361623,
+      "bytes": 361673,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "fbddab1b14be8b4ebcdc231b80e5218b5e0dbf38098d1b1f1c2ebd3ae26427ec",
+          "csv": "7e3e4b0b3c4aff5d3b8dd95de63b71b8eae2e39b1cff39cbe7c89bc9cd13aad4",
+          "repeat": "fbddab1b14be8b4ebcdc231b80e5218b5e0dbf38098d1b1f1c2ebd3ae26427ec"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2020-W25": {
+      "change": "按形状名称核对 4 个图标和选择器，去掉对旧 palette 属性的依赖。",
+      "old_sha256": "3e8b06123bf07594720df861f8a1f896431ecc3d6fc7f9f032ffe3efe8ec4d57",
+      "workbook_sha256": "dcabd6e66fe12eeb921e822d395361cfd94837dfac725d0d8c83efb30808e139",
+      "previous_bytes": 73168,
+      "bytes": 73506,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "9de5adfc1341151b6f465b1fe7ddbe1f93cb79817974104a80a65d6830fd013d",
+          "csv": "6426ea2668c447363962183096bda67303a8851f0d8f6e37ce2a0fa3c107c72d",
+          "repeat": "9de5adfc1341151b6f465b1fe7ddbe1f93cb79817974104a80a65d6830fd013d"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2020-W46": {
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "old_sha256": "939c2210723255e049c9727caeca18af831c108d15a7f0ed4fd336e765f393d9",
+      "workbook_sha256": "723266e93390e4045a42230a5b6799c8ef40c3f5351da7ea7b6c86f607236003",
+      "previous_bytes": 13905,
+      "bytes": 13942,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "a4942ed580e17850f6c528099d776334d372afa1e15d2e4ac97006048f065e8d",
+          "csv": "d342f12ba1723eb8324f4c77d956caf5c709ed7a0c1a7e1b9fd74c8810242661",
+          "repeat": "a4942ed580e17850f6c528099d776334d372afa1e15d2e4ac97006048f065e8d"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2020-W48": {
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "old_sha256": "90fcf9ff916639a44c0663f781ab194a91855e6b937ae7cb77e7630a70540b01",
+      "workbook_sha256": "3a71c9382b63d804bf49dcef2478521a536d74cba4e9b5153d68cca5477f5a02",
+      "previous_bytes": 20109,
+      "bytes": 20145,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "1fd407c4ba2108b48487b5d78b7eabd838f93a989a140d6e6f61ce3317acc51f",
+          "csv": "0a3741c91b4b58ff0b907dfd132aafb181e48586ed33a59f662451ae1cb4affd",
+          "repeat": "1fd407c4ba2108b48487b5d78b7eabd838f93a989a140d6e6f61ce3317acc51f"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2021-W15": {
+      "change": "4 张趋势图改用原生周轴，修正验证器为周日起算。Cloud 核对 67 周、268 项指标。",
+      "old_sha256": "fe44d625ebd8505bed39d7b09a3db120188858b66e032b8508ec7653c5c89404",
+      "workbook_sha256": "3e62e7ce3675340df186bdb11c9013587980e3881daadeed3c2ea2a47cb20f58",
+      "previous_bytes": 130540,
+      "bytes": 131600,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "f4ea68df7fa9e03d49fc8030ac4c8989cc12e1b5fe6d5f83bc1175aa28455d1c",
+          "csv": "4d2132813548a1796e3a37a7fba0ebee94f4e0a62d0580b6a67762841b2593d9",
+          "repeat": "f4ea68df7fa9e03d49fc8030ac4c8989cc12e1b5fe6d5f83bc1175aa28455d1c"
+        }
+      ],
+      "extra": {
+        "weekly": 268
+      },
+      "timing": {
+        "old": [
+          1.046,
+          1.03,
+          1.05
+        ],
+        "new": [
+          1.023,
+          1.027,
+          1.061
+        ],
+        "old_s": 1.046,
+        "new_s": 1.027
+      }
+    },
+    "2021-W41": {
+      "change": "标签和提示共用同一个销售小计，去掉单独的 Tooltip Sales。",
+      "old_sha256": "24efe3e9a935f16bb61f438b8bdb92dbe0db0b8a1d7126d578efbf555809386f",
+      "workbook_sha256": "3395effb8d8ee4d20dab7a70fb68b530279b216c2c0c2c2ae763fa8330497a69",
+      "previous_bytes": 46182,
+      "bytes": 46110,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "3db9e09f844b591c235e95d7be6f343baaf15251b51eb9f14f8d7b84fd566370",
+          "csv": "00523f8a02523da32bb34fc93dfee2b88e6a04d20f2f74be8a41418ca64ef045",
+          "repeat": "3db9e09f844b591c235e95d7be6f343baaf15251b51eb9f14f8d7b84fd566370"
+        }
+      ],
+      "extra": null,
+      "timing": {
+        "old": [
+          1.43,
+          1.313,
+          1.891
+        ],
+        "new": [
+          1.275,
+          1.289,
+          1.618
+        ],
+        "old_s": 1.43,
+        "new_s": 1.289
+      }
+    },
+    "2021-W52": {
+      "change": "直接设置总计位置和非对称色阶，移除两次 JSON 转换。Cloud 核对 251 格。",
+      "old_sha256": "5de44f56ba808155b9d808b8f94e280ed64bffb541b3c30fd0a793083beca2e0",
+      "workbook_sha256": "4d1b4c9e1ea46a3e963d1f67fbd259e82813e3ebd4a7c853acb7939e6f29962d",
+      "previous_bytes": 63607,
+      "bytes": 61813,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "70342c208eb46d088a72423987038bb96c6dbf94161aebad6d48b99b2051f2b5",
+          "csv": "60c3b8a8d1f55df072140f7e1a944d2c6562273140669728fafde705ae2f2044",
+          "repeat": "70342c208eb46d088a72423987038bb96c6dbf94161aebad6d48b99b2051f2b5"
+        }
+      ],
+      "extra": {
+        "orders": 251
+      },
+      "timing": {
+        "old": [
+          1.038,
+          1.016,
+          1.092
+        ],
+        "new": [
+          0.995,
+          0.96,
+          1.01
+        ],
+        "old_s": 1.038,
+        "new_s": 0.995
+      }
+    },
+    "2022-W02": {
+      "change": "原生连续周轴替代手工截断，Cloud 对照 151 个标记。",
+      "old_sha256": "7677c562d1b5b457f30dda25ac7258ff527e77559413389f13dde4e4dfde5cb5",
+      "workbook_sha256": "7d602076669ee031a563afb04f9b36a6797bbeec3790798785d775efa67f8e38",
+      "previous_bytes": 44470,
+      "bytes": 43209,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "2766af303ecf0552b4692cb2acb6babc20d441510fad54b5518e18dd4611f330",
+          "csv": "f918df895e42d441c1edf96db3750381c6429e124b46ccbe24245f886b5c9102",
+          "repeat": "2766af303ecf0552b4692cb2acb6babc20d441510fad54b5518e18dd4611f330"
+        }
+      ],
+      "extra": {
+        "observations": 151
+      },
+      "timing": {
+        "old": [
+          1.314,
+          1.278,
+          1.321
+        ],
+        "new": [
+          1.039,
+          0.981,
+          1.085
+        ],
+        "old_s": 1.314,
+        "new_s": 1.039
+      }
+    },
+    "2022-W19": {
+      "change": "使用下载按钮和发散调色板，移除对内嵌旧 SDK 的依赖。未点击下载。",
+      "old_sha256": "06636c7827d5d1af2312a716db0ffd58d99d5931d8f6d332226f0e7db551fccc",
+      "workbook_sha256": "d795f43491068c649f597c70a98fe544928561c912b96f166ba7c2978fd7780b",
+      "previous_bytes": 270418,
+      "bytes": 258924,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "8187d165320a66c9d3693584013c99ab69925cbe4a8283e69f88ead93cba2cac",
+          "csv": "949bea6b54bad3f96be359973003a38cb11a980a2728b8a9e85293b938571b05",
+          "repeat": "8187d165320a66c9d3693584013c99ab69925cbe4a8283e69f88ead93cba2cac"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2022-W22": {
+      "change": "直接保存原生工作簿，去掉模拟 UUID 及二次解压重打包。",
+      "old_sha256": "2381b2636500923969dd747e10aa0e822b8949895aa11ea79e8a63e72fa07919",
+      "workbook_sha256": "19985f8a2790eeb2ac008d4739c00afa3ac81334110af9ca721f991165907c3c",
+      "previous_bytes": 12330,
+      "bytes": 12264,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "c2c7953552413ae7070c5ffc932200f342f9176bd8e46b69697476cf11ee0322",
+          "csv": "7e115145bd6ec159f071b1edea9b7c7a119f0e3408621b9ebab78bfe5670f2bc",
+          "repeat": "c2c7953552413ae7070c5ffc932200f342f9176bd8e46b69697476cf11ee0322"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2022-W26": {
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "old_sha256": "2b17f48e4598323b1f08ee6d11efd571d9e5129e4a3ce48eab101a939f41d4a4",
+      "workbook_sha256": "fff04f12598849184ac0bbd90ff5ce0bbe32b5ec6adfd4ec774ffe3b7ee618c8",
+      "previous_bytes": 114674,
+      "bytes": 105882,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "ff2484d5455bb11b55076a473eb2efc2dfada48a51630dd1b8638958ccf7a2de",
+          "csv": "ccc83c19749ded6e410b5b84b4191c2f11db25df024417795628ad76cdb0c69c",
+          "repeat": "ff2484d5455bb11b55076a473eb2efc2dfada48a51630dd1b8638958ccf7a2de"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2022-W29": {
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "old_sha256": "71f2f570b612c0ca766b485d97fe8d05a97feedd562586eb22ddb8ac9d3e942a",
+      "workbook_sha256": "d607d44f6a2de225f8710e4c90d58007e3f2c12d37148d79343f2fdb82ea30e0",
+      "previous_bytes": 8744,
+      "bytes": 8643,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "ec9353e2d8c40830e1648e0cc3942b905fd9b955dbd796bd4d51dbe8f2086327",
+          "csv": "a430370b19af140b8d02609b58891636af96a824b591f1f68a1ea5c1b83ed9fa",
+          "repeat": "ec9353e2d8c40830e1648e0cc3942b905fd9b955dbd796bd4d51dbe8f2086327"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2022-W41": {
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "old_sha256": "74136eedd03d8d37a8877f7edbf8f4badbfdcdfc030698a0b222e6d80dfcf8c6",
+      "workbook_sha256": "ebb630b2ebd220e0a37439baadba7a64b6e541e6a8752f54880d46e9685dad37",
+      "previous_bytes": 110095,
+      "bytes": 101272,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "d5149a91cd2557b2effbad727344a99914fc46b5b31da635bb1f1f5a16d3d927",
+          "csv": "89f7a98ec0eba794182c1c87ba06eb5fa745670c7c84d6f285fb388660ed77ad",
+          "repeat": "d5149a91cd2557b2effbad727344a99914fc46b5b31da635bb1f1f5a16d3d927"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2022-W46": {
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "old_sha256": "0f52f4065bbd0fdb7d112dab1a692359b51f1307cc7f51eb7185884d3540ea30",
+      "workbook_sha256": "7bd8b37cca06a42ac9f977e564620ae267aa1603ae46c2fbd7bf7742bf8e577a",
+      "previous_bytes": 147499,
+      "bytes": 144678,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "712ce59fb4610148f714aa4208fc8cbafdcace7753bac396cf2de31298703b71",
+          "csv": "d1c1360d00fe4057e759e251cdf096a262d804fbc9f41c8c5a63802de58d888c",
+          "repeat": "712ce59fb4610148f714aa4208fc8cbafdcace7753bac396cf2de31298703b71"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2022-W49": {
+      "change": "地图提示显式使用 ATTR(Segment)，保留原颜色粒度。",
+      "old_sha256": "61baab5a8383de31370310fddb01d2b17967bcb1e8fe9127b196b03c94cad9b3",
+      "workbook_sha256": "7573d3bf75f8841463a1afb98c910e38ce4c8209d8ad517f11a9c1f61ecc7a56",
+      "previous_bytes": 73975,
+      "bytes": 71705,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "421e14a4a46ca1fdca17620d74e2690315dd95427a13b61ed18a589bb637ff14",
+          "csv": "9d241ab7e2867d7dcd7449cc264f5826172fb8ab3a454c7536a527e9422ebb04",
+          "repeat": "421e14a4a46ca1fdca17620d74e2690315dd95427a13b61ed18a589bb637ff14"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2023-W01": {
+      "change": "Hyper 双键左连接及 URL 图片角色替代 CSV，保留 1,116 个球员场次。外链加载待验。",
+      "old_sha256": "be474c8bff17d54a477e181f6d31984788d33733e0e96554322c92c3d056a412",
+      "workbook_sha256": "77b712c1dddc43837285b2da2b05f20e14725e7da1680ddd76c39410b83ce922",
+      "previous_bytes": 21858,
+      "bytes": 28027,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "5e2c71bbe6cf3531ea524685c285f9f1efd172cd0bc2af5d57cb12c909c8f12e",
+          "csv": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "repeat": "5e2c71bbe6cf3531ea524685c285f9f1efd172cd0bc2af5d57cb12c909c8f12e"
+        }
+      ],
+      "extra": {
+        "marks": 1116
+      },
+      "timing": {
+        "old": [
+          1.168,
+          1.35,
+          1.325
+        ],
+        "new": [
+          1.33,
+          1.56,
+          1.363
+        ],
+        "old_s": 1.325,
+        "new_s": 1.363
+      }
+    },
+    "2023-W14": {
+      "change": "按年份字段进行窗口排序，64 根柱与作者颜色一致。",
+      "old_sha256": "b34ad079677352fc70ea787c3709b53961871a54941ffcf181ece5e8fe187a4c",
+      "workbook_sha256": "d09e8f42b94f756f198763d2db93f25008a9e1081779f96b8e250a9787e986d4",
+      "previous_bytes": 7458,
+      "bytes": 7287,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "589060f3a41821df59104887a35f4c4093db2a38d821c1698e203b15594cd447",
+          "csv": "b0f67a3b55b17fe3a3b30043a19f81dfa65b4ee5e8008579670ab645afd26a28",
+          "repeat": "589060f3a41821df59104887a35f4c4093db2a38d821c1698e203b15594cd447"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2023-W22": {
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "old_sha256": "806abfd62b751ca537f32657c24eefc7b20b1918e236e069815f122a4a8c878c",
+      "workbook_sha256": "40f38f41f70385d72389e750e3bf28b78eace451437cc23caf4d2a7b74ac81e4",
+      "previous_bytes": 163475,
+      "bytes": 154117,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "d9e9872c3daa0f399b48ad1cf9962ce0e8da648de28afa1b902752e584085a7c",
+          "csv": "c055e5f082c316422fc13188a7d76ad4a5d4606b915952f66fad0c2bf3c1c379",
+          "repeat": "d9e9872c3daa0f399b48ad1cf9962ce0e8da648de28afa1b902752e584085a7c"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2023-W25": {
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "old_sha256": "2b689d560bae0a8787861b62f09518d0c9f76edfd7e9a967c3ee8b2f990a2066",
+      "workbook_sha256": "97a11cae8df4ca7bdd663ac1d8f7b1a9f8bd5c307f72f46b9af1b0659e60a122",
+      "previous_bytes": 22497,
+      "bytes": 22086,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "7f9ef2d402cb49d5c2c3e8c1038e93cd79bec3edda278245e768de9346daa982",
+          "csv": "224e2ac790c6b20cac39fde0178886b4454cd7a603a4cfcf8e4cc3073dd99e87",
+          "repeat": "7f9ef2d402cb49d5c2c3e8c1038e93cd79bec3edda278245e768de9346daa982"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2023-W29": {
+      "change": "URL 图片角色替代文字表头，保留 336 个得分。外链加载待验。",
+      "old_sha256": "a55c8627d4ab0d274e9d774808d97f3580c0cfe116c7c0be27e96305f542a1ba",
+      "workbook_sha256": "16de16b9af56dac4e363dd71de2fd5c9ea9cbb47f613d6c35187890deb697488",
+      "previous_bytes": 7840,
+      "bytes": 7937,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "b82159f69e7a5acd9c98373415dc09bf126813dc026dc7c1133819f16a418b7c",
+          "csv": "4681cab75970f9141291157a29665f501ebc9fbd00fb42f99c53f287bb7db8ca",
+          "repeat": "b82159f69e7a5acd9c98373415dc09bf126813dc026dc7c1133819f16a418b7c"
+        }
+      ],
+      "extra": {
+        "scores": 336
+      },
+      "timing": {
+        "old": [
+          0.999,
+          1.179,
+          1.467
+        ],
+        "new": [
+          1.009,
+          1.043,
+          1.116
+        ],
+        "old_s": 1.179,
+        "new_s": 1.043
+      }
+    },
+    "2024-W02": {
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "old_sha256": "f9b3c772d53d4d21df1a9103b84544ab1a5291acf49c31a0bb4cd0fe9d3875b8",
+      "workbook_sha256": "57f43b39e168a68f6fe3a3e18f4502f1c81a36d63d6c6554545109fd318ca8dd",
+      "previous_bytes": 25395,
+      "bytes": 24765,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "1b19dd49dee44e672ef04ce568f9ecfc0948bd2515c2f6c7f39c82f652ab357b",
+          "csv": "d133ecafa6d74d15ae69239ceb8809f49d79b26a76aee8ecb9252f33cd4eccd8",
+          "repeat": "1b19dd49dee44e672ef04ce568f9ecfc0948bd2515c2f6c7f39c82f652ab357b"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2024-W06": {
+      "change": "日期选项由月份字段提供。默认 24 州，改到 2023 年 12 月且 N=1 后为 2 州。",
+      "old_sha256": "441523a2e84789efe74062aea55d413183c097d938f9fafcfe0fba7fc2739551",
+      "workbook_sha256": "71002118969616d29d8d4744ff617ab4491738476837bf9a69fd090022695e98",
+      "previous_bytes": 44182,
+      "bytes": 43301,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "7769914c3d06bc5d5bae50f75ebf0d63dffb949df2722d72f211e3ad29fd636a",
+          "csv": "39e513efeb73715d17978c4d035cf693369afd049536d223dd70fc586ba5b36d",
+          "repeat": "7769914c3d06bc5d5bae50f75ebf0d63dffb949df2722d72f211e3ad29fd636a"
+        }
+      ],
+      "extra": {
+        "rows": [
+          24,
+          2
+        ]
+      },
+      "timing": {
+        "old": [
+          1.455,
+          1.499,
+          1.443
+        ],
+        "new": [
+          1.447,
+          1.44,
+          1.472
+        ],
+        "old_s": 1.455,
+        "new_s": 1.447
+      }
+    },
+    "2024-W10": {
+      "change": "原生区间连接替代行展开，物理行从 20,047 减至 9,221。结果 20,047 条逐项一致。",
+      "old_sha256": "ba88af98b0aef8ad84fddb64c48d2cccb9d6c17688ee220bf6964ace73320659",
+      "workbook_sha256": "751ed4865817dc5e7c5424ddc4c417aab1e9261dd99dca92522b143bae6a988a",
+      "previous_bytes": 335444,
+      "bytes": 234514,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "71ba8a22baa36b74289f792584729651ddbd340d557609ee0147e962dff6fbcf",
+          "csv": "8f8d113d9620bfc630d6627e6c7e30341237cc57c2ddbad0626836b2d54324b8",
+          "repeat": "71ba8a22baa36b74289f792584729651ddbd340d557609ee0147e962dff6fbcf"
+        }
+      ],
+      "extra": null,
+      "timing": {
+        "old": [
+          1.856,
+          1.96,
+          2.006
+        ],
+        "new": [
+          1.974,
+          1.914,
+          2.205
+        ],
+        "old_s": 1.96,
+        "new_s": 1.974
+      }
+    },
+    "2024-W14": {
+      "change": "按导航目标窗口 ID 和按钮类型验证实际跳转配置。",
+      "old_sha256": "d49982a444362bf1cdd5438a8059b5c0653f9c7daa35bb516f64f01a030af416",
+      "workbook_sha256": "084c7ccae9c39bb330a297259738fd5e195d4b4b22ae7765ac4cba89378076d9",
+      "previous_bytes": 520699,
+      "bytes": 480495,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "fa1ff1d7fef50938f937de750e3c4d6b04b075fe0bd3a50a755207c9f151cd2e",
+          "csv": "4b6d3b2b48b43998d16982369a403f170c7c37c8cd32a9b29afeeaa15bf8a60d",
+          "repeat": "fa1ff1d7fef50938f937de750e3c4d6b04b075fe0bd3a50a755207c9f151cd2e"
+        },
+        {
+          "png": "5551fd45b1d4623b116f055f576d573e6188021d8ebc1ed87070bead624cb04a",
+          "csv": "c06a620b69702de9a211c42c96156e1ec19ebc0129374be1f3305f01c1256067",
+          "repeat": "5551fd45b1d4623b116f055f576d573e6188021d8ebc1ed87070bead624cb04a"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2024-W16": {
+      "change": "动态财年列表和最新财年初值替代构建时查询，Cloud 核对两个财年窗口。",
+      "old_sha256": "59caaa16b80969d3a433c5cc205be69460934d6fab841af32d301492096a5d26",
+      "workbook_sha256": "fb0a4378e16de31bf6cc641552fee39346e2cd476d316a51ca7e6343135dd510",
+      "previous_bytes": 62871,
+      "bytes": 61747,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "52c044d2b62019685507acaef2c606411c79d90f30cee1f0c98e89ee2556a1ac",
+          "csv": "540e3e6dcf58b3abc3490614dde146ba7440fb340a45dcfa56686f3b6630519e",
+          "repeat": "52c044d2b62019685507acaef2c606411c79d90f30cee1f0c98e89ee2556a1ac"
+        }
+      ],
+      "extra": {
+        "previous": [
+          "FY2023-24",
+          "FY2022-23"
+        ]
+      },
+      "timing": {
+        "old": [
+          1.264,
+          1.255,
+          1.334
+        ],
+        "new": [
+          0.997,
+          1.007,
+          1.038
+        ],
+        "old_s": 1.264,
+        "new_s": 1.007
+      }
+    },
+    "2024-W27": {
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "old_sha256": "c434894a617badc25b487d5ef892cdc7faea9f6d87692b64dc1c946b21f5ed48",
+      "workbook_sha256": "9fb216af2515dc7782a19c25b823528811a75a8b040386c0ccb78b3dd53ff808",
+      "previous_bytes": 57438,
+      "bytes": 55898,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "1d44a797a8ae67af4cf392f0b19b6b74a7871cd6732aaa055092fb252fb88611",
+          "csv": "12ac224af7940bcc13d45cc4c0479a1ec8fe9912843b5b8388f7b520ae7d5010",
+          "repeat": "1d44a797a8ae67af4cf392f0b19b6b74a7871cd6732aaa055092fb252fb88611"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2024-W31": {
+      "change": "原生 Pages 控制、滑块与嵌入图形，核对 51 帧共 306 行。",
+      "old_sha256": "8c55293f010e839adca503750b26ff839cdd0bad4d9f007b3f58e7c4ec016c08",
+      "workbook_sha256": "947fc6111ddfbcc6d1a396d5cfb87eb8ce4dcb9f8128164da4ef3f491bb96a28",
+      "previous_bytes": 71480,
+      "bytes": 71662,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "808e6f54534660f8e82155586fd46ad8d661ebfc2e4bbf9e2760d7b30ea5faac",
+          "csv": "1e468f111f34268bd6420867de09e6b215a1d6fdfbde4308bd8c963148237676",
+          "repeat": "808e6f54534660f8e82155586fd46ad8d661ebfc2e4bbf9e2760d7b30ea5faac"
+        },
+        {
+          "png": "58627f7cae0cc4c61ea7f79f709b8e8b9b24e032bf49e6f7d6c2a232304210b2",
+          "csv": "a2039905bdeda165dfca1cf40026beeccd5fcde4ba92a2f52f54ee04b200c304",
+          "repeat": "58627f7cae0cc4c61ea7f79f709b8e8b9b24e032bf49e6f7d6c2a232304210b2"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2024-W37": {
+      "change": "逐个验证 34 个运动图标的文件名、映射和内容哈希。",
+      "old_sha256": "453644538c4f0895628cbca6d70ac03963b86f9f4525fd21891ee7d745ee6032",
+      "workbook_sha256": "f765e899d2d788ed1247af6f4a9329af7bce0d5092cefbfb5fedbfafdc2cdd39",
+      "previous_bytes": 57165,
+      "bytes": 57160,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "de05668a13a5e039a512bf654090c05eb0bcf984dcb42a6f4f679a71414482f1",
+          "csv": "0d8fa21143469c30a786a49b493b7c0b3946b9110a96144fbdceb5042e4466a0",
+          "repeat": "de05668a13a5e039a512bf654090c05eb0bcf984dcb42a6f4f679a71414482f1"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2024-W40": {
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "old_sha256": "6abd0ca0ab086c06e94ea4ed7062418beafac3d8445fe9e4a44eb09b9bdd95b4",
+      "workbook_sha256": "1eaace6f17a1734b2d43f5a30730de114dbad6e2b6c7a8ada9e9c8b79873c4f0",
+      "previous_bytes": 59177,
+      "bytes": 57773,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "47e75ac62b73ded3b2f3d564079cdc8dc3c4cdf988a635eb1273cb2b58ab1112",
+          "csv": "9b6511cecc4222397576c27608c68d4109ea72c69f893a78cca650b76283c4bd",
+          "repeat": "47e75ac62b73ded3b2f3d564079cdc8dc3c4cdf988a635eb1273cb2b58ab1112"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2024-W43": {
+      "change": "起止参数使用数据源日期范围和最早、最晚订单日。Cloud 核对默认与单日。",
+      "old_sha256": "af5e682c15bb800717879008d2f7d2e1e278be2583586b5af55b8910a1f5684f",
+      "workbook_sha256": "c36af4de7475f64cfa297609d4006dd064fefde6533080b486d58430548d8f13",
+      "previous_bytes": 354216,
+      "bytes": 340482,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "86d175f8ec818faa33a589cb6311b8b7c0861663ee8f143d884ccfcef96e1c61",
+          "csv": "410bf1d04ec8b6704c33048a6a51a111748cf7e5d090e083e98182446a927246",
+          "repeat": "86d175f8ec818faa33a589cb6311b8b7c0861663ee8f143d884ccfcef96e1c61"
+        }
+      ],
+      "extra": {
+        "default_author": 51,
+        "total": [
+          691828.168,
+          0
+        ]
+      },
+      "timing": {
+        "old": [
+          1.202,
+          1.258,
+          1.185
+        ],
+        "new": [
+          1.233,
+          1.195,
+          1.206
+        ],
+        "old_s": 1.202,
+        "new_s": 1.206
+      }
+    },
+    "2025-W05": {
+      "change": "空间 COLLECT、参数依赖和几何明细。恢复华盛顿州 295 学区地图。6 条空间兼容警告。",
+      "old_sha256": "9779ae87db4d63157b75235009adbb52bdd01a761b7ff4c14235d435c0b83deb",
+      "workbook_sha256": "ea41662e154f073a74c532a4e024d94a54ccf0b3ecc5ffe753f97f1f453dc87f",
+      "previous_bytes": 86966916,
+      "bytes": 91343049,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "6f6980f5b12b7116c27b835700d8b825436b096101381344dabe0c873091ea7d",
+          "csv": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "repeat": "6f6980f5b12b7116c27b835700d8b825436b096101381344dabe0c873091ea7d"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2025-W14": {
+      "change": "列总计左置并保存 5 个气泡的初始选择，按数据重算选择值。",
+      "old_sha256": "b19751d748796315a6a7781c9c6858e46cb2d8bdcc219500e477861a695839c3",
+      "workbook_sha256": "3727d5cb06493d98d3fec8624f50a230af4a3e57d94359cb22c36ad975830022",
+      "previous_bytes": 171121,
+      "bytes": 167167,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "d9b03f028da48f2143849b9c11611123c112efa9cd50d775a1361d6b7601e94c",
+          "csv": "d59a5d35d1e548df3ee3d7f3bd98a81e571db0ca9945f48e87a613136aaadabe",
+          "repeat": "d9b03f028da48f2143849b9c11611123c112efa9cd50d775a1361d6b7601e94c"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2025-W40": {
+      "change": "参数直接控制四个坐标轴端点，保持边界辅助字段为离散维度。",
+      "old_sha256": "224150e5cc6861efac4432051cd74a0ab0229e96982dd3d498cf169b67cdbfa8",
+      "workbook_sha256": "0fef0a301d27a0c5800a855936fbc687c7b6794e65058c9f50d8b0cb6a030e41",
+      "previous_bytes": 28394,
+      "bytes": 27358,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "1623ca38566c5f4ac3233191283481c477ab40007c4a6053712805e04dd02d1c",
+          "csv": "21762b9a165b37c281ebcfb89591481c6e01afc4be2580e4a661823506102f05",
+          "repeat": "1623ca38566c5f4ac3233191283481c477ab40007c4a6053712805e04dd02d1c"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2025-W41": {
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "old_sha256": "1c43e90690dd1f92a58842150d01e95b42b3400945537430a05d44782d36a030",
+      "workbook_sha256": "a89ee7804301390da582419b2513d052af520521277bfffe21a184358c0e9eb0",
+      "previous_bytes": 59175,
+      "bytes": 57786,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "c2d575b6384dcecbc278adba02b9f8ac3662f2d39f40a35c037b965c37517397",
+          "csv": "8b65fc2e4d60464783454bc6efcf255ddf13deef9e03a5ecd36d466076c0dccd",
+          "repeat": "c2d575b6384dcecbc278adba02b9f8ac3662f2d39f40a35c037b965c37517397"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2025-W44": {
+      "change": "原生地图保留线层路径顺序。核对 47 个县、301 个坐标和 2,539 个有效点。",
+      "old_sha256": "a9761ae07c02d413aadb399f9aee17d522468b93d6adf8fe3f3198627dfa9797",
+      "workbook_sha256": "d3288496729bdc1ea3dca855ed2bc8c3f17f41aa6571740574a41b76fa838b0c",
+      "previous_bytes": 9197,
+      "bytes": 9077,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "ed285f365f98a5f3c185e50659030d4d63117c14e94f2eb8080ead203dfaccb5",
+          "csv": "3c2f43ca583d0888187a285918a117521220914401bbfaed152a9c36d7797f27",
+          "repeat": "ed285f365f98a5f3c185e50659030d4d63117c14e94f2eb8080ead203dfaccb5"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2026-W19": {
+      "change": "核对引导线序数字段顺序和实际编码，增加错误绑定反例。",
+      "old_sha256": "785012f2eecfc87fd14af46fd6297fadee9e9737130404907e9e1604f228258a",
+      "workbook_sha256": "db6bfaf463330d3c1f6766bd6aea455d858db494803d9a4fd5bea1d3f560a2e5",
+      "previous_bytes": 42774,
+      "bytes": 40996,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "7fb02658deddec58bf09024434b2edc5c930c76dd3b5735a781ba0a7f7a8ecbf",
+          "csv": "c6ba5e26ccf4843da59c0f5fca45ccb4eafb1738f33ce840b6f82f3923523890",
+          "repeat": "7fb02658deddec58bf09024434b2edc5c930c76dd3b5735a781ba0a7f7a8ecbf"
+        }
+      ],
+      "extra": null,
+      "timing": null
+    },
+    "2026-W26": {
+      "change": "按图层名称绑定提示，并保留几何和业务标识。",
+      "old_sha256": "32ef5f76b5db3fb73035547619be009fda409bb5a59e58ee3fe4b4f29a5954ab",
+      "workbook_sha256": "8b2090b872210c243f9b58c821ad46a71fd8e611d03a707ba87d8533d1988251",
+      "previous_bytes": 13873,
+      "bytes": 13881,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "a27d9de51c819b59e76159319cbd39c40016bdf9e36582b5414cbcdb3a9d99d5",
+          "csv": "926ee7d3c33cf7608f7ab49a1e03175e1cea0ec899eb18be31c4377e7fad6608",
+          "repeat": "a27d9de51c819b59e76159319cbd39c40016bdf9e36582b5414cbcdb3a9d99d5"
+        }
+      ],
+      "extra": null,
+      "timing": {
+        "old": [
+          1.806,
+          2.344,
+          1.364
+        ],
+        "new": [
+          1.577,
+          1.737,
+          1.535
+        ],
+        "old_s": 1.806,
+        "new_s": 1.577
+      }
+    },
+    "2026-W32": {
+      "change": "按图层名称绑定提示，消除对窗格编号的依赖。",
+      "old_sha256": "026e022e6b15cb68ea21458ed7a69ca522d8c3c8329f9d7ca0772db532e91f3d",
+      "workbook_sha256": "533618ce9e349587bb1f1d3ef86b7c0a4bc617b4b8979b5a3b315419a4a707fe",
+      "previous_bytes": 57458,
+      "bytes": 57456,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "b9454fa789bad6a71d4420fbca3fe09d1f1425c56e37334d8ac2c859f3f23fbe",
+          "csv": "9f4ac549df18c2447f3defa5646bfab3ac74e10aebb6314f6af6771dabeb4fc5",
+          "repeat": "b9454fa789bad6a71d4420fbca3fe09d1f1425c56e37334d8ac2c859f3f23fbe"
+        }
+      ],
+      "extra": null,
+      "timing": {
+        "old": [
+          1.351,
+          1.722,
+          1.294
+        ],
+        "new": [
+          1.508,
+          1.68,
+          1.341
+        ],
+        "old_s": 1.351,
+        "new_s": 1.508
+      }
+    },
+    "2026-W36": {
+      "change": "显式绑定四层几何和明细，保留独立数据源。",
+      "old_sha256": "d60985287d882bfcaafd54bc703116df006241b956f0e8baa68c7c99a15d64ea",
+      "workbook_sha256": "f1e4a7c124657f984236b6fdcb3b3abc9f9d17bbc5b5e292c5018eb3c0ad4e78",
+      "previous_bytes": 26175,
+      "bytes": 26188,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "a1b71692d5b69f36466aeb648314a388dd641fc714d21dce8e6e446acfd7fcf6",
+          "csv": "18548910a81ae3b87a2db5a26634af706b9dbc94c53e37d39aca99e6b9954ffa",
+          "repeat": "a1b71692d5b69f36466aeb648314a388dd641fc714d21dce8e6e446acfd7fcf6"
+        }
+      ],
+      "extra": null,
+      "timing": {
+        "old": [
+          1.578,
+          1.725,
+          1.596
+        ],
+        "new": [
+          1.668,
+          1.637,
+          1.603
+        ],
+        "old_s": 1.596,
+        "new_s": 1.637
+      }
+    }
+  }
+}

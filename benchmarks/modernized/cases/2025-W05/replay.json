@@ -1,0 +1,11 @@
+{
+  "sources": {
+    "build_replication.py": "927a77a017f5c1efbe52903b3fc56e7bb508a76c1c97f22e583ca9e1a97a3801",
+    "verify_replication.py": "ae276ef34188f9cbc935bd930afb8afed230df7595c46fe00cb03966b84cf7a5",
+    "inputs/source-lock.json": "d186aa7f3dfcbc4e4faf92c81354cbdd2e99e70c59346e78565b8e60c2032a9b"
+  },
+  "files": {
+    "inputs/School_District_Characteristics_-_Current.hyper": "d614af1b9781e5f018d143d2c899b98c9b13333b21f4c62fe80478d80e06051f",
+    "inputs/School_Neighborhood_Poverty_Estimates%2C_2020-21.hyper": "9b61604c727e0b85ae771a1e0f6646c88bcb2574bb7971bc97d5a0d13816d822"
+  }
+}

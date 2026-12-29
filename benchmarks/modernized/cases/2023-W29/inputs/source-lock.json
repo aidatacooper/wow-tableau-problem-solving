@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-01",
+  "source_workbook": {
+    "filename": "20230719_WW29_Blind_Wine_Tasting.twbx",
+    "bytes": 1123219,
+    "sha256": "3085ddab640091f0f5cc49a0bbe479a3f99963dd341c838d78f530b61423acc4",
+    "url": "https://public.tableau.com/views/20230719_WW29_Blind_Wine_Tasting/20230719_WW29_Blind_Wine_Tasting"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/WOW2023_Week29_Blind_Wine_Tasting.twb Files/federated.hyper",
+      "file": "inputs/federated.hyper",
+      "bytes": 65536,
+      "sha256": "2c9bc4ffbff990cb4c54cafe132afa6e6f380dab0ab5b37317617a80135f7174"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

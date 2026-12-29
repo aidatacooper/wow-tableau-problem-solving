@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-01",
+  "source_workbook": {
+    "filename": "2024_01_10_WW02_Time_Focused_Gantt.twbx",
+    "bytes": 33241,
+    "sha256": "8c3e7b8dae5e148eb8888535cab94110945d08600cbed40cdc7ab94666da84d3",
+    "url": "https://public.tableau.com/views/2024_01_10_WW02_Time_Focused_Gantt/2024_01_10_WW02_Time_Focused_Gantt"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0m4xlot0c78o8213767xa1.hyper",
+      "file": "inputs/federated_0m4xlot0c78o8213767xa1.hyper",
+      "bytes": 65536,
+      "sha256": "a4876675a3d155e59530029a118e6d413c4e57c29f6a2d49e4184d645da799a7"
+    },
+    {
+      "archive_path": "Data/Extracts/federated_1dkuwn31de75l512ybmcm1.hyper",
+      "file": "inputs/federated_1dkuwn31de75l512ybmcm1.hyper",
+      "bytes": 65536,
+      "sha256": "0e6a329a977e9aee09ecf9099c2b538d56f4c5d674069fca0363dd4772685e14"
+    },
+    {
+      "archive_path": "Data/Extracts/federated_0bryg931f54wea13ryazw0.hyper",
+      "file": "inputs/federated_0bryg931f54wea13ryazw0.hyper",
+      "bytes": 65536,
+      "sha256": "16eb087b263c63474c62a0d128dee8e91873baaf48fcbc771dca9fa62ecb7111"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

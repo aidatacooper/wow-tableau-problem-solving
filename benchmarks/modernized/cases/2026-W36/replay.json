@@ -1,0 +1,12 @@
+{
+  "sources": {
+    "build_replication.py": "5e9e2f5ce13c6a370e4483a475c04d38f09bb5e39269e7ffa303ba7c08571769",
+    "verify_replication.py": "bbbd0399a2607463315e2701ca58bd6a385ee379cdcc38dae8aa5997915573b3",
+    "inputs/source-lock.json": "d6b54f4b10e0ca34bc75696c6a7cff6595d5f2275e0195f45718a090a7f8c72f"
+  },
+  "files": {
+    "inputs/Deaths by Building.hyper": "e4a0cb36697bf161ddea0923ca4e768311a99f0f22490d900bcc7a7b998b2642",
+    "inputs/Pump Locations.hyper": "8a3472af42b9930c772c3dea66a8d0fc7eaa4b6b7fc6991977d6a7a70659f6ad",
+    "inputs/Sewergrate locations.hyper": "4b3f6b088121e0938e92349e3566c3b58afc163416cfc5d69a5e79780aa84f85"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-11-29",
+  "source_workbook": {
+    "filename": "2022_01_06_WW22_Can_You_Maintain_Rank.twbx",
+    "bytes": 21950,
+    "sha256": "3066b20fab987fba7723369ad773876a45be0ce4ce43138a59522598eb53c761",
+    "url": null
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Worksheet (2022_06_01_WW22_MLB_HOF_Hitters).hyper",
+      "file": "inputs/Worksheet (2022_06_01_WW22_MLB_HOF_Hitters).hyper",
+      "bytes": 65536,
+      "sha256": "104f9b9783fa748e884233304f1b7149051222fba6081433d67183d9ea65d7a1"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

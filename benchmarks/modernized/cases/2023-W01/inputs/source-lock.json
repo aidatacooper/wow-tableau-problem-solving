@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-01",
+  "source_workbook": {
+    "filename": "2023_01_04_WW01_ImageRole_DynamicZoneVisibility.twbx",
+    "bytes": 39209,
+    "sha256": "2c8a11f1dd3d5cd9c8b274da2c9f18b83ef2e8421bc9d339ac1e9ef553035038",
+    "url": "https://public.tableau.com/views/2023_01_04_WW01_ImageRole_DynamicZoneVisibility/2023_01_04_WW01_ImageRole_DynamicZoneVisibility"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Player Stats+ (2023_01_04_WW01_RLWC 2021).hyper",
+      "file": "inputs/Player Stats+ (2023_01_04_WW01_RLWC 2021).hyper",
+      "bytes": 131072,
+      "sha256": "db59693fbd748d9025ec4e9d4d2ebad4e56904842a7b56b6b896a21e25715afd"
+    }
+  ],
+  "source_workbook_used_by_builder": false,
+  "article": {
+    "url": "https://donnacoles.home.blog/2023/01/06/can-you-use-image-role-dynamic-zone-visibility/",
+    "path": "posts/2023-01-06-Can_you_use_Image_Role_&_Dynamic_Zone_Visibility.html",
+    "sha256": "d835d5f78fdc34995e18a3262ba8270bc03c161789440283b08a3076852f3a9d"
+  }
+}

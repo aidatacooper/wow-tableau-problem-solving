@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-11-30",
+  "source_workbook": {
+    "filename": "2022_07_20_WW29_Time-WeightedReturn.twbx",
+    "bytes": 11072,
+    "sha256": "2a73e0972059c7b88cbe4a04bf3bbc90664d5341f17715411e4d748c29c34410",
+    "url": "https://public.tableau.com/views/2022_07_20_WW29_Time-WeightedReturn/2022_07_20_WW29_Time-Weighted_Return"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1pgtmjj1ajup8t1a6knvu0.hyper",
+      "file": "inputs/federated_1pgtmjj1ajup8t1a6knvu0.hyper",
+      "bytes": 65536,
+      "sha256": "79f57404c91f714b26bb1ede6c1d67c91ca484bfac9edae36426b115d31aeca5"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

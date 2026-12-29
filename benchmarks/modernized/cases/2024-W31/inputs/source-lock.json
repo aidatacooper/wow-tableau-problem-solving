@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-02",
+  "source_workbook": {
+    "filename": "2024_07_31_WW31_100m_Race.twbx",
+    "bytes": 340377,
+    "sha256": "63b75fb7f885df224ac434f2355a982e1f51db4da2c5cd61752ebec432708736",
+    "url": "https://public.tableau.com/views/2024_07_31_WW31_100m_Race/2024_07_31_WW31_100mRace"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1qk6g9u0kn71se19dkai01.hyper",
+      "file": "inputs/federated_1qk6g9u0kn71se19dkai01.hyper",
+      "bytes": 65536,
+      "sha256": "5c35583a52bb8a2807083156b27d129cfd36f4bd11c8b9ee1793da405090f31c"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

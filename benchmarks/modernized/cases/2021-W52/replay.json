@@ -1,0 +1,11 @@
+{
+  "sources": {
+    "build_replication.py": "a7fea4cdb7e72926588edc267ce253ee4e767ba88cf0184d1e971b2c59723581",
+    "verify_replication.py": "d96772eb50c5ae24e4f023c4bcc4b4fc97047fdf362219adc788e169c2c166b0",
+    "inputs/source-lock.json": "d370a6509ca6dd264aa2d45a9b6ead4f68e524ebe3ca5a9a0ac656aa78c51c53"
+  },
+  "files": {
+    "inputs/federated_0g0c07z1rhpm3o1en8fhr0.hyper": "97e9f7c97745836df8b028e274e82a41a0e90cb3a1bf4696e8b4138fd6b9e561",
+    "outputs/cloud-author-table.csv": "940fc923bd0e3b8b4d054509c1874db53c66d11eb0ae1f09647906e740c6381b"
+  }
+}
