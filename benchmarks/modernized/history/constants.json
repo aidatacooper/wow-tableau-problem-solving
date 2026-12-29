@@ -1,0 +1,350 @@
+{
+  "2017-W23": {
+    "control": {
+      "artifact": "5bb63f6c4f4c937f2ae620e42e977970910c15a70894f474f0a96d7ccf5ca7f0",
+      "desktop": "LOADED",
+      "image": "a460f39496d191acd240eac32e1a9ee57e05d04545edcce911efd90590b75d69",
+      "repeat": "a460f39496d191acd240eac32e1a9ee57e05d04545edcce911efd90590b75d69",
+      "bytes": 51292
+    },
+    "candidate": {
+      "artifact": "2eb167ebe1b2f873a9c0cdbde4287079c3bcadd3d5d42de78ae4ea85ef380eb8",
+      "desktop": "LOADED",
+      "image": "a460f39496d191acd240eac32e1a9ee57e05d04545edcce911efd90590b75d69",
+      "repeat": "a460f39496d191acd240eac32e1a9ee57e05d04545edcce911efd90590b75d69",
+      "bytes": 50816
+    },
+    "clean_replay": "37ca47a9d09ab737d90f42af5b237afae38cceec386e57c0f440482b535e0bcb",
+    "builder": "0927eb29bf2cb5899e89c28e5515f1c5664356183924859a688149ab3b97125a",
+    "verifier": "6bafe4d87b65caa9c17010fa3674659a8a081baea4e5e05cea901f6829c99599",
+    "removed_calculations": 8,
+    "reference_lines": 8,
+    "pixel_changes": 0,
+    "pixel_box": null,
+    "comparisons": {
+      "cloud0": {
+        "rows": 6336,
+        "columns": 9,
+        "removed": [
+          "最小值 Grid 1",
+          "最小值 Grid 1925",
+          "最小值 Grid 1950",
+          "最小值 Grid 1975",
+          "最小值 Grid 2000",
+          "最小值 Grid 25",
+          "最小值 Grid 50",
+          "最小值 Grid 75"
+        ],
+        "control": "cbf50b689ee54b5d1d6652a73ef10be09626a019ccf18bc212bea41eaaf6be43",
+        "candidate": "04950e4ece816e7e9e46dd847065344b99bc7533f00724a3ad5a3d26c98f9819"
+      },
+      "check-grand": {
+        "rows": 6336,
+        "columns": 9,
+        "removed": [
+          "最小值 Grid 1",
+          "最小值 Grid 1925",
+          "最小值 Grid 1950",
+          "最小值 Grid 1975",
+          "最小值 Grid 2000",
+          "最小值 Grid 25",
+          "最小值 Grid 50",
+          "最小值 Grid 75"
+        ],
+        "control": "7dcb12cbad13735f9a23e791e91ed904f1b18c24ba13703329d5b93168c48ca4",
+        "candidate": "f3ab9c06dca7db015baabe6313ccb71a08cf33913bb6dcb5d27ac57707210db0"
+      }
+    },
+    "steps": {
+      "grand": {
+        "image": "9844feed59b745ab393d884481104c091ee6977a4295e1512bb7122d4dda0c09",
+        "snapshot": "f97983a7e7a2c1719496dfa9191d5f6fe3d75ddefd7927324c7c3075edba65f8"
+      },
+      "clear": {
+        "image": "c0f519b8f89f2ec20e39d0aedcf6b846c898c0fd903cf56e4d6ca3345ea774e4",
+        "snapshot": "537ce2b239e265221ea1e88b52a82d995a62c179f193d76bc02b771a3cf4fe5c"
+      },
+      "endpoint": {
+        "image": "8f2d2c07d396b38903af6b30d4bf97bfc5bdb8300728f3b632b64373375c0182",
+        "snapshot": "0d9c033119c041eba74753921e1fb651e9ad3cd16ca63d5847a936254136bc20"
+      }
+    },
+    "observations": "Grand Canyon highlighted 98 rows. Clearing the park restored (None). The first-ranked 2016 endpoint showed 11,312,786 visitors."
+  },
+  "2019-W39": {
+    "control": {
+      "artifact": "0654311a8be9f28237f7a0efd0ffe6e1de9a82b07b25c17402c095596e430748",
+      "desktop": "LOADED",
+      "image": "724cf41441fccf370d144e67e95d4e83d90115d3e384c4f20feb41824cbfe4dd",
+      "repeat": "724cf41441fccf370d144e67e95d4e83d90115d3e384c4f20feb41824cbfe4dd",
+      "bytes": 254567
+    },
+    "candidate": {
+      "artifact": "8f0d80a1f2b5a11f05d09fcd7957da58430cc964f66fcbbf96cfebf7d4fe04b7",
+      "desktop": "LOADED",
+      "image": "724cf41441fccf370d144e67e95d4e83d90115d3e384c4f20feb41824cbfe4dd",
+      "repeat": "724cf41441fccf370d144e67e95d4e83d90115d3e384c4f20feb41824cbfe4dd",
+      "bytes": 254368
+    },
+    "clean_replay": "3e70fc14affb567336cbb14f7f5bc813a48f0c6884804d3507006a6f4dbd90cf",
+    "builder": "d8c8cfae6411d55884a1bc3af3a06fa4f7d4dac3f30904b1711d36a01a8c8769",
+    "verifier": "8bfcaed87c9597695049e5efcee416628b2fc96a1096748bb6e65a974d04af7b",
+    "removed_calculations": 3,
+    "reference_lines": 4,
+    "pixel_changes": 0,
+    "pixel_box": null,
+    "comparisons": {
+      "cloud0": {
+        "rows": 17,
+        "columns": 7,
+        "removed": [
+          "最小值 Mid Market Share Constant",
+          "最小值 Mid Orders Growth Constant",
+          "最小值 Mid Sales Growth Constant"
+        ],
+        "control": "523685608382356a656a17d19f0519d3ed5dc103247294898b3830ebd829bbf8",
+        "candidate": "3675940439e79f8a5bdeaa3b332ae970a287ccd01cb3c819591154c333d9f2b3"
+      },
+      "check-Orders1": {
+        "rows": 17,
+        "columns": 6,
+        "removed": [
+          "最小值 Mid Market Share Constant",
+          "最小值 Mid Orders Growth Constant"
+        ],
+        "control": "bdc2db3572efadb1408b7e2869360f171fa439be847d89233d6725eda5ed2c42",
+        "candidate": "a711e3e5d1515327e0d54a61a4454c64ac237d1bc4fb0ae6a2cb2a65e7788f11"
+      },
+      "check-Orders2": {
+        "rows": 17,
+        "columns": 6,
+        "removed": [
+          "最小值 Mid Market Share Constant",
+          "最小值 Mid Orders Growth Constant"
+        ],
+        "control": "ab1fc1cb567b547ba44b43a0d4a74575c56c704309cdc4e0a572d1074e6a970f",
+        "candidate": "ee1d1875007f52f5e27f56804dafa7248a85b4fd75b88a523acf2ae03fcb847d"
+      },
+      "check-Orders3": {
+        "rows": 17,
+        "columns": 6,
+        "removed": [
+          "最小值 Mid Market Share Constant",
+          "最小值 Mid Orders Growth Constant"
+        ],
+        "control": "e4fbdc3452c99289ec335f1a52cf08613d433d3bffe4299821b377700e575564",
+        "candidate": "bcb4476b3d3fbe90503a99ee688eb0f106109ad374afb4ceed2d03ce23b083e4"
+      },
+      "check-Orders4": {
+        "rows": 17,
+        "columns": 6,
+        "removed": [
+          "最小值 Mid Market Share Constant",
+          "最小值 Mid Orders Growth Constant"
+        ],
+        "control": "d8db04c0db8e3ab933aec8c0569635687ab24a964d9e4987b3156c86d0187ec1",
+        "candidate": "cda3813d3b8a0e00d318f240e4537f93fa59777ebd35919f15e9637e0fd90323"
+      },
+      "check-Sales1": {
+        "rows": 17,
+        "columns": 6,
+        "removed": [
+          "最小值 Mid Market Share Constant",
+          "最小值 Mid Sales Growth Constant"
+        ],
+        "control": "44322654e560deadc02741308b47caee88ebd62a19315ca61247f8f35f4db1b4",
+        "candidate": "4cd7ffc402250224c1ba1bd2f360aced096bed0ef133acde77f79425807e4921"
+      },
+      "check-Sales2": {
+        "rows": 17,
+        "columns": 6,
+        "removed": [
+          "最小值 Mid Market Share Constant",
+          "最小值 Mid Sales Growth Constant"
+        ],
+        "control": "db379837c764b6ff67817ed2c3566c3b29399230d6861712a2a6f5458734aba3",
+        "candidate": "2a515dbecc3b74efbf3e769a69bf9e87ba885cdf07e9b8a22bd057fe97850cfe"
+      },
+      "check-Sales3": {
+        "rows": 17,
+        "columns": 6,
+        "removed": [
+          "最小值 Mid Market Share Constant",
+          "最小值 Mid Sales Growth Constant"
+        ],
+        "control": "5dd1b92f586eecacbbe732105fb35ecd6361e1e7e67fd22aa39997117d133776",
+        "candidate": "4470944c7c88235b8913b998d95ac6ee7731ee63e924da7e7b5c2749dacb8962"
+      },
+      "check-Sales4": {
+        "rows": 17,
+        "columns": 6,
+        "removed": [
+          "最小值 Mid Market Share Constant",
+          "最小值 Mid Sales Growth Constant"
+        ],
+        "control": "038602b11a9e89c0dd202965bd4aa7066302df7abec20bafe83f6258164a2956",
+        "candidate": "f23bd6ea714b5992bfdcd1e3e20c7bf68d333a54756b6e53194b91218439db33"
+      }
+    },
+    "steps": {
+      "orders": {
+        "image": "be9ff252c9d383715049058a31d7e86a9d8e56c6d173be6773d48ce7fd020760",
+        "snapshot": "1165081ff6f74fd70f79eb7d04e696b177ac2e4009ade756568a248d5d047699"
+      },
+      "sales": {
+        "image": "1f15fc5f8e2cae47a71f29e5d40720ecfef956cad8ca2155f567d9722fd035db",
+        "snapshot": "6b8e8a56a64fdc1fb9450f7034e6dd80cdeb00d8a865ddcaf4561079036c7091"
+      },
+      "year3": {
+        "image": "d4448ed6311c8d32452ecbff2cdf440c473e894f8b83e3471e2e821c49bda58d",
+        "snapshot": "2ba85af2eba3839b50c8f758abd05c219dc994f7f3fdee85932ee441a3c1395b"
+      },
+      "year2": {
+        "image": "c6be18471740dda35b00dbcf21c893fa7bb218622f2f0636ea32a83c19dc6c4f",
+        "snapshot": "b47124abfee946ef57618aa15accb4d5856cf45f5789c29b2391de388cf581c3"
+      },
+      "one": {
+        "image": "6d1028b65eacda48b4a8faaddbc014c8f794eb34aed0e7827a0f9b4152b244b2",
+        "snapshot": "e09877d29810b36ab3938f377685a415e8987bcdfcc75faad3957839de1b654d"
+      },
+      "reset": {
+        "image": "a53591d195e241fc26a456c8461dc744008897f5d600792b4a515c7d4c4a862c",
+        "snapshot": "e6ac986971b4d1b83ac4d2c0c3128c2530c38a9334ecc3645dd91a93ca9ab502"
+      }
+    },
+    "observations": "Orders and sales tooltips showed Art and Binders. The window moved from 2 to 3 to 2 to 1 and back to 2. All 17 growth values are empty for each one-year sheet."
+  },
+  "2020-W01": {
+    "control": {
+      "artifact": "1a8c69b9b36e1af812e518fd7377d63c1c2ef6f4d245f3dc35e8e5819e4b4830",
+      "desktop": "LOADED",
+      "image": "f8b09b8f39d690b794d5479fed8df1be36a4ada754c65c571c52526123ae4dc6",
+      "repeat": "f8b09b8f39d690b794d5479fed8df1be36a4ada754c65c571c52526123ae4dc6",
+      "bytes": 362038
+    },
+    "candidate": {
+      "artifact": "851f564d5def926ec761b7e4b2677926f4b676953e18cbe373cdecbbb4696ed8",
+      "desktop": "LOADED",
+      "image": "f8b09b8f39d690b794d5479fed8df1be36a4ada754c65c571c52526123ae4dc6",
+      "repeat": "f8b09b8f39d690b794d5479fed8df1be36a4ada754c65c571c52526123ae4dc6",
+      "bytes": 361959
+    },
+    "clean_replay": "aa95a0a18f451ee1e06a59cdc5e7002894d5e4285ec66fe6cd8d3d4a5d5b627e",
+    "builder": "7ed8dd95862c69d628953c9747489088715cc10596e73d1aecc8bd4b93ffb38d",
+    "verifier": "727c6fb0feeeb79466325f2112a3e223fba16231964679768a625b44d6ebb44a",
+    "removed_calculations": 1,
+    "reference_lines": 1,
+    "pixel_changes": 0,
+    "pixel_box": null,
+    "comparisons": {
+      "cloud0": {
+        "rows": 3,
+        "columns": 12,
+        "removed": [],
+        "control": "24c4f03703b3c14b21f75da1c8ef297c76a7d82b73d59553eeede48f078090eb",
+        "candidate": "2c214a1745a6c885e01d7386f621fed4f5469ac10d3f1d0c985c5671c727de43"
+      },
+      "check-default": {
+        "rows": 51,
+        "columns": 7,
+        "removed": [
+          "最小值 Zero"
+        ],
+        "control": "d1861eeffbe91ffc00642514d1b5c54305db219b300f2e3475b13c1fd5b40418",
+        "candidate": "83a2f1dbbd23ab5e9db6133f496ce301a69220e067bea7a9701c93a034d97b8f"
+      },
+      "check-profit-ratio": {
+        "rows": 51,
+        "columns": 7,
+        "removed": [
+          "最小值 Zero"
+        ],
+        "control": "c9d4daef24a932fc58c11497274432fe7c66ba9924f481f41dec7295fa7589b0",
+        "candidate": "135a0485a13c4354bc6718813cd3aef007aa51a62e7509a7e92b18b70f5e44f6"
+      },
+      "check-sales-per-order": {
+        "rows": 51,
+        "columns": 7,
+        "removed": [
+          "最小值 Zero"
+        ],
+        "control": "d20e75ad972dd20eb432506c228d136bd90d627228c126dc39436a83ab8892b1",
+        "candidate": "eaaa830147aef35abc904b8790c129f7994db5f0c2c806cde2809aba726bad27"
+      }
+    },
+    "steps": {
+      "profit": {
+        "image": "f3c2d5b6d7f23e7a6c044755f99b66071dde597698642690280dbd717074da48",
+        "snapshot": "379cdecb7677f92df21c544399acef7e87fc0d2275008dcd03e813a4359fad8c"
+      },
+      "avg": {
+        "image": "4433ef35e823a93d5d3b8abfbb92141d0c4574338e936abe59aa842a6769dcf9",
+        "snapshot": "ff3160f93a8e5fb3ed268f6fa4477eba02bea8042b966ac0c289a251cba60a16"
+      },
+      "sales": {
+        "image": "ef7ff3b7556c05405ed5711db5b80d3ba99ee5c74fced21c673752fa914ded58",
+        "snapshot": "f04d495097d94c00784e7c1bd1935038aeddcad72bb4741b899c6e8f1518d2cf"
+      }
+    },
+    "observations": "All 17 row positions matched the exported sort values for each header. Labels, Copiers and Phones led by profit ratio, sales per order and sales respectively."
+  },
+  "2025-W02": {
+    "control": {
+      "artifact": "856226729329f31990934759c8054cf53ba69c0cd1d45bf00985339d88c99229",
+      "desktop": "LOADED",
+      "image": "fe291f0ea0209de9ae498db306a38b9982547c62820e670d78db95f0e8ffab12",
+      "repeat": "fe291f0ea0209de9ae498db306a38b9982547c62820e670d78db95f0e8ffab12",
+      "bytes": 33927
+    },
+    "candidate": {
+      "artifact": "886e5e17c68e8678ccf64ad2489fde906de2b46dd54840fa12a19ff593cf7d44",
+      "desktop": "LOADED",
+      "image": "45767881c2bb54c2ad5121e6d55077c74d07efd7fc057bf89b7d51ec1c3e3ec5",
+      "repeat": "45767881c2bb54c2ad5121e6d55077c74d07efd7fc057bf89b7d51ec1c3e3ec5",
+      "bytes": 33784
+    },
+    "clean_replay": "f112ba54ed858823b8ca1e1b24afa651d494eeb53796d5199c44610f294aa4eb",
+    "builder": "adb62c06ebb516ddd6c7fce693d27d969fb29c8d9b9294b6c9d01bbb9e1d82db",
+    "verifier": "695aa4e2ebf298854d63801e3000419ae157a671c7fa7b0e67405bae201a7b5f",
+    "removed_calculations": 2,
+    "reference_lines": 2,
+    "pixel_changes": 145,
+    "pixel_box": [
+      99,
+      345,
+      109,
+      363
+    ],
+    "comparisons": {
+      "cloud0": {
+        "rows": 168,
+        "columns": 10,
+        "removed": [
+          "平均值 Normal 180",
+          "平均值 Normal 80"
+        ],
+        "control": "6565bd26fd7d020ef3de6c28bf1e47782d555bbdb5e53d6a6a1c7701a25bd7cf",
+        "candidate": "fda0d20024f93e249147605cd761d4aa69a64f97eefe60c9538e3f61b94db43b"
+      }
+    },
+    "steps": {
+      "median": {
+        "image": "d3733110447b0e5e5633a7408b8bb5a9d31c77f7fd48345cafeb916288fe354a",
+        "snapshot": "82a7d4a93fa111ec125d8eaeea4f175d7de44e646117a77c96d138a459a4dac0"
+      },
+      "band": {
+        "image": "3528f4c360379f00270c94baf93c69029d5fee1b739e28fb62c4e1c36ef16ce6",
+        "snapshot": "8900f80076c3add8a6ec6cbfe5fc9d82cd09eab89bb2177a706ecea743697a65"
+      },
+      "lower": {
+        "image": "2a2ff51bd19ec2e51d9a4f740a74d1229f08cccff81d3182be4a1ad7487ecd31",
+        "snapshot": "05903cd802be8f8477d153281b087709ec5c0dab3a16d690ea64f1c4e23d693a"
+      },
+      "max": {
+        "image": "8d8003cdfbcab17478b8aafba27208dff1bcf47456f8bb0e64430f57faa9b5a5",
+        "snapshot": "4a84ad76724351a7ba60f7ee97413c2bfdc5363ed07fb77e5893c6fa176a1c07"
+      }
+    },
+    "observations": "Checked the 10:00 median, noon 25th and 95th percentiles and 17:00 maximum. The lower line reads 80.0 instead of 80.00."
+  }
+}
