@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-02",
+  "source_workbook": {
+    "filename": "2025_01_01_WW01_Table_Calcs.twbx",
+    "bytes": 60102,
+    "sha256": "01234ad8d93feb4a14de091c70d8d51050b67d9db0ff6000ccf9f73339f7f397",
+    "url": "https://public.tableau.com/views/2025_01_01_WW01_Table_Calcs/2025_01_01_WW01_Table_Calcs"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Orders (Sample - Superstore).hyper",
+      "file": "inputs/Orders (Sample - Superstore).hyper",
+      "bytes": 196608,
+      "sha256": "e88999a34d5820650e5f416a7cc9de85f5df34e23a72e5493227ff0f554a35c3"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

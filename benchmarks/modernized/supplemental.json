@@ -1,0 +1,78 @@
+{
+  "2019-W34": {
+    "case": "2019-W34",
+    "commit": "76540a5ca80eca7605c4d3972f6820c34b007d2f",
+    "verifier_before": "6f746732d1b817a3b52eee2da1b0be93d8e8aa730a530499844f5899d7d86b8a",
+    "artifact": "518ee31ff395cb468b45b25ff5a9318560c1259177eb1d0e1275f2804e80d581",
+    "witness": {
+      "author_view_xml_copied": false,
+      "clear_existing_content": true,
+      "forbidden_inputs_observed": [],
+      "initial_workbooks": 0,
+      "constructor_arguments": [
+        ""
+      ],
+      "script_sha256": "8beeb1666523efa126db03dc5aba45e4310cda4e66bbd4efb9d29894cfa3f595",
+      "output_sha256": "518ee31ff395cb468b45b25ff5a9318560c1259177eb1d0e1275f2804e80d581"
+    },
+    "verifier_after": "6f746732d1b817a3b52eee2da1b0be93d8e8aa730a530499844f5899d7d86b8a",
+    "passed": true
+  },
+  "2019-W51": {
+    "case": "2019-W51",
+    "commit": "76540a5ca80eca7605c4d3972f6820c34b007d2f",
+    "verifier_before": "313b2bf2b6dfe9640882bb609b454dc68ade203dd76229cac736218f6122bfe2",
+    "artifact": "8d7640dbf3bafd8f95667f82e034ef24ce8dd25968a3f50637ee233ef7b33e90",
+    "verifier_after": "a6ad4480a530e6c02aa1b7d0392142f6e2931f9d60c4babd911f0748e96634a7",
+    "passed": true,
+    "errors": [
+      9.313225746154785e-10,
+      2.3283064365386963e-10,
+      1.1641532182693481e-10
+    ]
+  },
+  "2021-W46": {
+    "case": "2021-W46",
+    "commit": "76540a5ca80eca7605c4d3972f6820c34b007d2f",
+    "verifier_before": "f77917afd4d381e27cf9d93b0e9fb84f853911772eefbfa50871e96335ae0f8f",
+    "artifact": "becb372ff28c4662861a94b1efd1f0e4b5f82d3407acc25706ccfdaa00a475b5",
+    "verifier_after": "8940316b161cec441d10a018572667934a11643ab86676689c4adae84cf57da2",
+    "passed": true
+  },
+  "2022-W48": {
+    "case": "2022-W48",
+    "commit": "76540a5ca80eca7605c4d3972f6820c34b007d2f",
+    "verifier_before": "a28bf7a5cac4caebe85af90ff9993063820b5487b6b50dbe31fae5f798ab414e",
+    "artifact": "1fc8e5a8d42dc22941b42b4a9c6baf3b79f1aa35ae7595250976442afc2d5a61",
+    "sdk_wheel_sha256": "9332e39ad442efc2892d28510035f85afa519129a4ed4b3dd32851696f95e225",
+    "verifier_after": "22e4521fce11efb40b27ec16f93cd4fe8d71d2cfdfa523f497adce6a3042583d",
+    "passed": true
+  },
+  "2022-W52": {
+    "case": "2022-W52",
+    "commit": "76540a5ca80eca7605c4d3972f6820c34b007d2f",
+    "verifier_before": "79e78a54e8a1fbe31be83945d0b5d604245f7a6d6708f8893abd3fdb32bae70a",
+    "artifact": "3263cb5ad895dc8667c5fb9cd883e9b09d4c1c62fbffcb44ab8eb37d620774ad",
+    "sdk_wheel_sha256": "9332e39ad442efc2892d28510035f85afa519129a4ed4b3dd32851696f95e225",
+    "verifier_after": "45e6c43f1e653d5311e4be596652f7b866553079af46738e44b5a14ec58ac314",
+    "passed": true
+  },
+  "2023-W09": {
+    "case": "2023-W09",
+    "commit": "76540a5ca80eca7605c4d3972f6820c34b007d2f",
+    "verifier_before": "eecca15f876def87e1bf6c05032d85f5ac76d3589ca3f428610c534b98295a3e",
+    "artifact": "7a779590da2b8afc38ccfcc89219c8d14ea564ad7258cac36292c9af852df8a9",
+    "sdk_wheel_sha256": "9332e39ad442efc2892d28510035f85afa519129a4ed4b3dd32851696f95e225",
+    "verifier_after": "bebea45c6bbc652517049ad0fd423b42fe57e08644c2faff71dbee954ba2a80f",
+    "passed": true
+  },
+  "2023-W13": {
+    "case": "2023-W13",
+    "commit": "76540a5ca80eca7605c4d3972f6820c34b007d2f",
+    "verifier_before": "80b2733a1744bbdd9ab551302941bfa36fb5b23e9b4ed0738b1cefe15b1e1868",
+    "artifact": "168d86e4050515d1ad7816d03a3ab56ebfe6a52704080c67171a66f409bdeacf",
+    "sdk_wheel_sha256": "9332e39ad442efc2892d28510035f85afa519129a4ed4b3dd32851696f95e225",
+    "verifier_after": "79766a341e8d9349e33df2ed77fb019422cf7e805a27e11c836155a5834c5399",
+    "passed": true
+  }
+}

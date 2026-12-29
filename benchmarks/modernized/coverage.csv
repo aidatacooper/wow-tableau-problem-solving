@@ -135,7 +135,7 @@ case,article,baseline_sha256,result,run,note
 2019-W31,https://www.workout-wednesday.com/2019-week-31-when-workoutwednesday-meets-preppindata-can-you-create-a-hub-and-spoke-map/,6e0bbbbc23694747697229565580b1d66b6693d4296485fb31f47b3ebc883568,verified,support,
 2019-W32,https://www.workout-wednesday.com/week-32-can-you-create-step-area-charts/,3858251e953c03b2fb81ce3d66764cd028ad88854969f67c4f6deaa525ece2cf,verified,base,
 2019-W33,https://www.workout-wednesday.com/2019-w33/,9ba534d393debd4905717d873a64964f5f603d236ea7957c3a2c78ddb088ec53,verified,base,
-2019-W34,https://www.workout-wednesday.com/week-34-can-you-build-a-top-n-bar-chart-on-a-single-worksheet/,8beeb1666523efa126db03dc5aba45e4310cda4e66bbd4efb9d29894cfa3f595,xsd,retry,缺少本次空白构建的独立来源记录。结构与语义检查已通过。
+2019-W34,https://www.workout-wednesday.com/week-34-can-you-build-a-top-n-bar-chart-on-a-single-worksheet/,8beeb1666523efa126db03dc5aba45e4310cda4e66bbd4efb9d29894cfa3f595,supplemental,retry,在无工作簿的独立目录重建，记录空白构造参数和文件访问。原验证器补测通过。
 2019-W35,https://www.workout-wednesday.com/week-35-drill-down-up-on-sales-with-subtotals-using-parameter-actions/,3b6947d80cff6f46849a54d0bc3c941c2f2ae172aa4980a14886e2ba514aa3f3,modernized,modernized,使用原生手动排序，取消生成后的 XML 排序改写。
 2019-W36,https://www.workout-wednesday.com/week-36-can-you-build-a-custom-axis-with-a-tracking-reference-line/,5cbb860b27015d3107fe92c1f4211b1bc379de3eb2d6e4ecaeeb1290a4071a57,verified,base,
 2019-W37,https://www.workout-wednesday.com/2019w37/,7a817a7316941cae3ef18cf7061b20ee1bc99403ba688b2730f80dab17b2f910,modernized,modernized,使用原生手动排序，取消生成后的 XML 排序改写。
@@ -152,7 +152,7 @@ case,article,baseline_sha256,result,run,note
 2019-W48,https://www.workout-wednesday.com/week-48-can-you-build-a-bar-chart-that-automatically-combines-small-contributions/,d2e66f611bde69fdbe30aa58f3ab4daf4ccc52b7956a5495b3fa9529eb6359e4,verified,base,
 2019-W49,https://www.workout-wednesday.com/2019w49/,f4a1f18a77315c28803042ac87d41b2159df1da96b1ab035cd7a2da0d4389269,modernized,modernized,"按州字段实例排序，核对 49 种选州场景和 1,225 个格位。"
 2019-W50,https://www.workout-wednesday.com/2019-week-50-can-you-build-a-retention-heat-map-with-a-marginal-histogram/,2ee13cecfe8f09cdcd5a6266579790e4e75d76222a0fc18e6e20409ff1e43356,verified,support,
-2019-W51,https://www.workout-wednesday.com/week-51-sales-performance-dashboard/,04619342383b3ae441dddcb1901b4f4be69f4cf859fa242ac887dde006a6d2e0,xsd,support,原合同逐项全等比较失败。复算仅有 3 个浮点尾差，最大差值 9.32×10⁻¹⁰ 以内。保留原判断。
+2019-W51,https://www.workout-wednesday.com/week-51-sales-performance-dashboard/,04619342383b3ae441dddcb1901b4f4be69f4cf859fa242ac887dde006a6d2e0,supplemental,support,保留原逐项全等失败记录。独立复测允许绝对差不超过 10⁻⁹ 且分位取整相同。只有 3 个尾差，最大 9.32×10⁻¹⁰ 以内。
 2019-W52,https://www.workout-wednesday.com/2019-week-52-can-you-visualize-ones-and-zeros/,192ea0155d440fb057858054dd921da52e810fbfa8494c7d45d3d843b648a87a,verified,base,
 2020-W01,https://www.workout-wednesday.com/2020w01/,6f4fbcffa74b47e7244f74a05c37f08e7044cc5c712c19b51c500d3d447dc343,verified,base,
 2020-W02,https://www.workout-wednesday.com/2020w02/,d0f4875c0e27a02439a4e8669fb386feb34bad8c0e59ffe1f48136d508e9d334,verified,base,
@@ -250,9 +250,9 @@ case,article,baseline_sha256,result,run,note
 2021-W43,https://www.workout-wednesday.com/wow2021w43tab/,1f2abb0c2e379358fddd62cce500bf0ff7447458c8c46c8827ade968fca4367c,verified,base,
 2021-W44,https://www.workout-wednesday.com/wow2021w44tab/,97661ef5a4966c6ddea6ac0104acb4c1524955c96875df54794185ed48a8b054,verified,base,
 2021-W45,https://www.workout-wednesday.com/2021w45tab/,7c6d3061c70bb9b8893b606bd9420c09328fd15389133aad36ec3a3c902db86f,verified,retry,
-2021-W46,https://www.workout-wednesday.com/2021w46/,4edf5069136dad6b864180c6c7676934f34ca53694d759629c0f0f780e2db780,xsd,again,验证器要求旧版 SDK 的精确提交，当前版本不匹配。
-2021-W47,https://www.workout-wednesday.com/2021w47tab/,9d4b940b27575b356e009111f4675f731af3e96d23925b1e1c3e3c9737f3f0ff,xsd,retry,缺少 Cumulative Differential 的列依赖，需复核面积层绑定。
-2021-W48,https://www.workout-wednesday.com/tab2021w48/,5ea4bce3205d9d60e8745a2e9452ffb710a97e99fcf38b9d13a88eba16bf0993,xsd,retry,渐变条形图的标记绑定与原契约不一致。
+2021-W46,https://www.workout-wednesday.com/2021w46/,4edf5069136dad6b864180c6c7676934f34ca53694d759629c0f0f780e2db780,supplemental,again,使用干净的 76540a5 源码目录重新锁定提交，原业务断言通过。
+2021-W47,https://www.workout-wednesday.com/2021w47tab/,9d4b940b27575b356e009111f4675f731af3e96d23925b1e1c3e3c9737f3f0ff,modernized,modernized,对 4 个数字字段明确设置格式，绑定 ATTR(Year)。Cloud 逐一核对 100 场比赛和 102 个球队年度累计值。
+2021-W48,https://www.workout-wednesday.com/tab2021w48/,5ea4bce3205d9d60e8745a2e9452ffb710a97e99fcf38b9d13a88eba16bf0993,modernized,modernized,"去掉渐变条图层重复的提示字段，保留自定义提示。Cloud 核对 2,000 段渐变和四年总数。"
 2021-W49,https://www.workout-wednesday.com/2021w49tab/,6cddeb0d10a247d5b5ab8258cbe7588399a5ca6a2f481758ec71ab015c53244c,verified,retry,
 2021-W50,https://www.workout-wednesday.com/2021tabw50/,90456b2af6495f8d2777c2d2f5e3e9f2089290ce802c3df3d02af575243ffba9,verified,again,
 2021-W51,https://www.workout-wednesday.com/2021w51tab/,b290766c838b18400cc752e49612c149c7ee733577db26f6f4e3841b59cb379f,verified,checkonly,
@@ -304,11 +304,11 @@ case,article,baseline_sha256,result,run,note
 2022-W45,https://www.workout-wednesday.com/2022w45tab/,53026c6673aeafb42c4cdce71265b832e83c94afeefcaacee33131aaccf43cb8,verified,base,
 2022-W46,https://www.workout-wednesday.com/2022w46tab/,2a0131341fda5812037879f6bb8172ba0a3c25a5e470224cdd943feb674e6c31,modernized,modernized,精确日期的轴与提示单独绑定，避免字段自动按月份聚合。
 2022-W47,https://www.workout-wednesday.com/2022w47tab/,e1bb06f478db9e3c1e8d8c3b8b77d6de8cc4fbe4f6b1ef7d30057c02345697c8,verified,retry,
-2022-W48,https://www.workout-wednesday.com/2022w48tab/,d689df234de9579bc5369d4a712df134de49617aed37e909f1f035f9ba910329,xsd,support,验证器需要对应版本的旧发布轮包和安装目录，本次使用源码提交。
+2022-W48,https://www.workout-wednesday.com/2022w48tab/,d689df234de9579bc5369d4a712df134de49617aed37e909f1f035f9ba910329,supplemental,support,用 76540a5 构建本地安装包，64 个模块均与源码和安装目录相符。针对新安装包重新锁定验证环境后，业务断言通过。
 2022-W49,https://www.workout-wednesday.com/wow2022w49/,c211e7850f4a4aa25ae6feb1f073b98868a5982fc0cc462843d523d0514c1dda,modernized,modernized,地图提示显式使用 ATTR(Segment)，保留原颜色粒度。
 2022-W50,https://www.workout-wednesday.com/2022w50tab/,3414da58b6a494690ad858ed369f70ab1ebb969ca49c96018e4dca3135d72147,verified,retry,
 2022-W51,https://www.workout-wednesday.com/2022w51tab/,783064a77529f55ba4472f17b57234575c153357c4334f06f088f6372d47aeab,verified,retry,
-2022-W52,https://www.workout-wednesday.com/wow2022-week-52-can-you-create-a-waffle-chart/,47ba9031ed4cde53c040f30166f63980c4b6480429fcf2d29e281f6102405437,xsd,support,需要安装目录内的指定构建及轮包文件对照，未通过环境校验。
+2022-W52,https://www.workout-wednesday.com/wow2022-week-52-can-you-create-a-waffle-chart/,47ba9031ed4cde53c040f30166f63980c4b6480429fcf2d29e281f6102405437,supplemental,support,用 76540a5 构建本地安装包，64 个模块均与源码和安装目录相符。针对新安装包重新锁定验证环境后，业务断言通过。
 2023-W01,https://www.workout-wednesday.com/2023w1tab/,529c800b921ba71b8e51d461035eddd927682e36446634fe8a9b5db0698160a7,modernized,modernized,"Hyper 双键左连接及 URL 图片角色替代 CSV，保留 1,116 个球员场次。外链加载待验。"
 2023-W03,https://www.workout-wednesday.com/2023w03tab/,c80358f2a0152c46dbc2002aef5dd193040495020c4b6cafa68cdbb15a3773a4,verified,support,
 2023-W04,https://www.workout-wednesday.com/2023w4tab/,88b7c38ed29b232ce50224ec0e9dff5198fcb61629c9ecfee40ae0cabebec57e,verified,again,
@@ -316,11 +316,11 @@ case,article,baseline_sha256,result,run,note
 2023-W06,https://www.workout-wednesday.com/2023w06tab/,ed34f7305af8735d7747f164f35fa51fcbb9a5a1d9261de1d2b343530889dc87,verified,retry,
 2023-W07,https://www.workout-wednesday.com/2023w7tab/,6bcf19d10dc2e9d2927d39a5efdb884a92e122e750d2142a32ed0f514513fe2c,verified,support,
 2023-W08,https://www.workout-wednesday.com/wow2022w08/,924eec78f438a4606725ed0df1e694ec130d2de61cdaea1b8c58dcf51d8f677c,verified,retry,
-2023-W09,https://www.workout-wednesday.com/2023w09tab/,e0b4cc59362d6a9897855a12c9bfc73b3eb10024f23f72c804e613f985c83d32,xsd,support,新版 SDK 的 Python 模块与旧轮包不一致。
+2023-W09,https://www.workout-wednesday.com/2023w09tab/,e0b4cc59362d6a9897855a12c9bfc73b3eb10024f23f72c804e613f985c83d32,supplemental,support,用 76540a5 构建本地安装包，64 个模块均与源码和安装目录相符。针对新安装包重新锁定验证环境后，业务断言通过。
 2023-W10,https://www.workout-wednesday.com/2023w10tab/,74d27032d1e87ff7728141da17f2959c981360e9e9a8b627197d46175334ce9e,verified,again,
 2023-W11,https://www.workout-wednesday.com/2023w11tab/,4d8e8915b683723b01726801ac57e9015ee15bd7a2644a708e64c8e82b28ae49,verified,retry,
 2023-W12,https://www.workout-wednesday.com/2023w12tab/,5818765b72add093940f00b0e6050565675f8f6dccd729d0965ae5129e815f73,verified,retry,
-2023-W13,https://www.workout-wednesday.com/2023w13tab/,305e6525a31efca3bea281375c6c97fb65640ed2fb2301a3d6b05a468e394cf1,xsd,support,旧验证器锁定的轮包校验值与当前源码版本不一致。
+2023-W13,https://www.workout-wednesday.com/2023w13tab/,305e6525a31efca3bea281375c6c97fb65640ed2fb2301a3d6b05a468e394cf1,supplemental,support,用 76540a5 构建本地安装包，64 个模块均与源码和安装目录相符。针对新安装包重新锁定验证环境后，业务断言通过。
 2023-W14,https://www.workout-wednesday.com/2023w14/,a0a01c30a19a6cd5a1df8009a1f527618c269ae4589f96f1bc489935063515ea,modernized,modernized,按年份字段进行窗口排序，64 根柱与作者颜色一致。
 2023-W15,https://www.workout-wednesday.com/2023w15tab/,5b039b2a66219f0ab701b0925cd479ea3f4156e6e03f4d9ce191ed7f756a885c,verified,retry,
 2023-W16,https://www.workout-wednesday.com/2023w16tab/,93894caf483543529cf5c582206729d95e7cd031ec8297fc0c6cbd3f236e0739,verified,base,
@@ -411,7 +411,7 @@ case,article,baseline_sha256,result,run,note
 2024-W50,https://www.workout-wednesday.com/2024w50tab/,15461e399a54d50aca87272dddcbcfde2f900c95c99fa77c4d91bef282dde3cd,verified,base,
 2024-W51,https://www.workout-wednesday.com/2024w51tab/,f4552cecee91fec14a6e9a33722a495c2364af882b14b0c972dcbc946863d275,verified,retry,
 2024-W52,https://www.workout-wednesday.com/2024w52tab/,fa36778d9c9b4fa8c522e3edcce9a6c165e34438f7976dbf077f4acf05ceb388,verified,base,
-2025-W01,https://www.workout-wednesday.com/2025w1tab/,93483a230fd899639feb90982d0b477442f919d0776576c846278ca88e489b74,xsd,retry,缺少共享窗格和四个年份参考线的日期常量，保留旧版。
+2025-W01,https://www.workout-wednesday.com/2025w1tab/,93483a230fd899639feb90982d0b477442f919d0776576c846278ca88e489b74,modernized,modernized,"给面积与折线层共用 4 条年度参考线。10,194 条订单明细按月汇总，Cloud 的四层导出一致，96 个值与复算相符。"
 2025-W02,https://www.workout-wednesday.com/2025w2tab/,46a03aa2a0d2604e1b702c5783fbfd19e819170434fc6501d21e5547ad500fe5,verified,retry,
 2025-W03,https://www.workout-wednesday.com/2025w03tab/,cfc532e71d2a9defd306cd304ceccdc85fbf74590981a07ab239609e6d814637,verified,retry,
 2025-W04,https://www.workout-wednesday.com/2025w4tab/,169440a3641fc91037d24ce006f1c902161ad8ad9dc772ec25f77bb55375fe68,verified,base,

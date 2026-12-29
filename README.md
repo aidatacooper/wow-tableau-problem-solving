@@ -16,10 +16,11 @@ tools through evidence from real cases. It does not mean model fine-tuning.
 
 ## Replaying historical solutions
 
-[Review 511 challenges and run 47 modernized cases](benchmarks/modernized/).
-Of 510 available Python builders, 500 produced a package that passed its
-local checks. Ten passed schema validation with case-level gaps. Compare
-package sizes and build times before replacing a working solution.
+[Review 511 challenges and run 50 modernized cases](benchmarks/modernized/).
+The review covers 510 Python builders and one extension exercise. Of the
+510 packages, 503 passed the main local checks. Seven passed supplemental
+checks with the changes documented in the review. Compare file sizes and
+build times before replacing a working solution.
 The historical catalogue retains its original acceptance ratings.
 
 ## Workbook SDK regression checks

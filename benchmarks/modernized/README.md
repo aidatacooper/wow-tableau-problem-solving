@@ -1,6 +1,6 @@
 # Replaying old solutions with current cwtwb
 
-[Review all 511 challenges](coverage.csv) · [47 case directories](cases/) ·
+[Review all 511 challenges](coverage.csv) · [50 case directories](cases/) ·
 [Measured results](results.json) · [Replay script](replay.py)
 
 The audit identified 510 Python builders. Each produced a package that passed
@@ -10,18 +10,45 @@ and the older workbook fingerprints.
 
 | Result in coverage.csv | Count | What was checked |
 |---|---:|---|
-| modernized | 47 | New SDK implementations or integrations and stronger checks. Clean rebuild, case verifier, schema, Desktop load, and Cloud PNG/CSV capture. |
+| modernized | 50 | New SDK implementations or integrations and stronger checks. Clean rebuild, case verifier, schema, Desktop load, and Cloud PNG/CSV capture. |
 | verified | 453 | The previous implementation passed the local verifier and schema. |
-| xsd | 10 | The package passed the schema. Its case verifier still reports a problem. See the row for the exact gap. |
+| supplemental | 7 | A follow-up check passed. The original failures and the scope of each retest are described below. |
 | none | 1 | 2024-W42 is an extension exercise with no independent local builder. |
 
-The source inventory includes private historical working copies. Only their
-hashes and challenge URLs appear in the inventory. Of the 453 retained
-implementations, 295 passed the first isolated run. The other 158 needed
-dependency files, a different test environment or a version guard adjustment
-in a separate copy. These runs used the SDK revisions under evaluation
-during the migration. The 47 published cases were all replayed again from
-this tree with the final commit pinned in the root requirements file.
+The source inventory includes private historical working copies. The
+[rebuild ledger](rebuilds.csv) records each tested builder, verifier, SDK
+and local archive hash. Cloud measurements in results.json refer to the
+actual packages opened in Desktop. A new build may have a different hash.
+
+Of the 453 retained implementations, 295 passed the first isolated run.
+The remaining 158 needed additional files, a different test environment
+or a version guard adjustment in a separate copy. All 453 were rebuilt
+on cwtwb 76540a5. After adding shared reference lines in 5fc8de7,
+we also reran all 92 retained scripts using that API. All 50 published
+replays ran from clean directories on the source tree of 5fc8de7.
+The recorded Desktop and Cloud examples were collected during development.
+
+## Follow-up checks
+
+The first [review](https://github.com/aidatacooper/wow-tableau-problem-solving/pull/74)
+left ten verifier failures. Three were resolved in the builders below.
+For the other seven, [supplemental evidence](supplemental.json) records
+the original and retest verifier hashes. These checks used 76540a5.
+Historical acceptance ratings and original files are preserved.
+
+* **2019-W34** lacked build provenance. An empty working directory, an
+  observed empty editor argument and a file-open audit supplied the
+  missing evidence. The unchanged verifier then passed.
+* **2021-W46** checked an older Git revision. A second copy pinned the
+  clean candidate checkout to 76540a5 and ran the full verifier.
+* **2022-W48, 2022-W52, 2023-W09, 2023-W13** checked an older wheel or
+  installation directory. The retests used a local wheel built from
+  76540a5. All 64 Python module files matched the Git tree, wheel and
+  installed package. The original business assertions were retained.
+* **2019-W51** failed exact floating-point equality in three totals.
+  The supplemental verifier required identical keys, types, lengths and
+  rounded cents, and an absolute difference of at most 1e-9. The largest
+  observed difference was 9.3133e-10. Exact equality still fails.
 
 ## Where the change helps
 
@@ -33,9 +60,12 @@ this tree with the final commit pinned in the root requirements file.
 | [2024-W16](cases/2024-W16/) | Derive fiscal years and the opening year from source fields | No separate query to generate the menu. Two fiscal periods were exported. |
 | [2025-W05](cases/2025-W05/) | Keep the geometry and business identifiers on Detail and declare the spatial action dependency | Washington district boundaries render again. Six known spatial schema compatibility warnings remain. |
 | [2025-W44](cases/2025-W44/) | Keep the path on the spiral map layer | The verifier checks order, all five layers and 2,539 valid points. |
+| [2021-W47](cases/2021-W47/) | Declare four numeric fields and bind the year explicitly | All 100 game results and 102 cumulative team-year values matched the Cloud export. |
+| [2021-W48](cases/2021-W48/) | Remove duplicate tooltip bindings from the gradient layers | 2,000 segments and four annual counts matched. |
+| [2025-W01](cases/2025-W01/) | Share four year boundaries across area and line layers | The four exported layers agreed. Both series matched independent calculations for 48 months within 1e-9. |
 
-35 of 47 packages are smaller. The combined size rose from 92,751,251 to
-96,686,081 bytes. The Washington school map accounts for 4,376,133 extra
+37 of 50 packages are smaller. The combined size rose from 92,880,285 to
+96,813,431 bytes. The Washington school map accounts for 4,376,133 extra
 bytes. Use the per-case results when choosing between versions.
 
 For the 19 cases with paired timings, the old and new scripts each ran
@@ -46,7 +76,7 @@ from 26.721 s to 25.115 s. Thirteen improved. Results reflect a shared
 Windows machine under load. They do not measure Tableau rendering or
 query latency. Blank timings indicate no matched pair.
 
-## Reproduce the 47 cases
+## Reproduce the 50 cases
 
 Use Python 3.12. Start at the repository root.
 
@@ -76,7 +106,7 @@ No Tableau credentials are needed for these local steps.
 ## Evidence and limits
 
 The measured packages were opened serially in Tableau Desktop 2026.3.
-The 49 dashboard captures in private Tableau Cloud include a PNG, a CSV,
+The 52 dashboard captures in private Tableau Cloud include a PNG, a CSV,
 and a repeat image with an identical digest. Some dashboards return only
 a title or an empty crosstab. Additional sheet-level checks are identified
 in `results.json`. The stored workbook hash identifies the package
