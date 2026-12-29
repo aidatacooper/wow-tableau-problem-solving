@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-02",
+  "source_workbook": {
+    "filename": "2024_09_11_WW37_Medal_Unit_Chart.twbx",
+    "bytes": 84214,
+    "sha256": "06aa83947b9a8af81f25df39fb42b5b27489b2fc5c7294550b1e08cebb81495e",
+    "url": "https://public.tableau.com/views/2024_09_11_WW37_Medal_Unit_Chart/2024_09_11_Medal_Unit_Chart"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1umyf9v07ikbnm190w1h80.hyper",
+      "file": "inputs/federated_1umyf9v07ikbnm190w1h80.hyper",
+      "bytes": 131072,
+      "sha256": "94a6e45a741d6e1bba78e029474ecef637940fcf392c05b757ad3d6a532a187c"
+    }
+  ],
+  "source_workbook_used_by_builder": false,
+  "derived_data": [
+    {
+      "file": "inputs/sports/archery.png",
+      "bytes": 639,
+      "sha256": "d6c1fac6670616de5975dfd0488b34141d249b854c8487dba3ac1cb8bcdda9fe",
+      "source_url": "https://drive.google.com/uc?export=download&id=19DDsD6FOInNYjws4MVbafGFcg-aJjcmk",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/athletics.png",
+      "bytes": 712,
+      "sha256": "621b9c0d036e005a9d22667f3804587c396abaeeafa6faa3690ca9224e9bac9e",
+      "source_url": "https://drive.google.com/uc?export=download&id=1lDc_SmTRTcIAjTm0srUDS2o_DWZ70bCX",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/badminton.png",
+      "bytes": 1169,
+      "sha256": "21f2004f7ad812084e582bfdca8156be92a454db8f66dc5e7c7d8c2f4d9e6887",
+      "source_url": "https://drive.google.com/uc?export=download&id=1HQyzEWao0rgo6kl1xQ9VoXJqbn2vaJJk",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/basketball.png",
+      "bytes": 1007,
+      "sha256": "abe024b7f5c8c5c8f8f69260d9c05930d4ac094ff6dd2ce031fd775d72fd1805",
+      "source_url": "https://drive.google.com/uc?export=download&id=1S7x5lY6eUt174JC3WhiFt7ag8Lz5Gntk",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/boxing.png",
+      "bytes": 778,
+      "sha256": "cd31f5a51e52e639e39afbd6a5bb068707616a7f73c3b240c393c261441e4414",
+      "source_url": "https://drive.google.com/uc?export=download&id=1bESNmbujn_rgnpJni7Ia-LjAfUwlcPBR",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/breaking.png",
+      "bytes": 730,
+      "sha256": "c15af9c8f50d2a167eebf3b3f0df4ca45d02bcd736025f1dca8736c64fc72215",
+      "source_url": "https://drive.google.com/uc?export=download&id=1a5rAr_lb9eVTKKibw1-vcwgkc3WqhGFS",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/canoeing.png",
+      "bytes": 1174,
+      "sha256": "6712a730362e67fb828ea65bdb6a1e98401c302967646cb5a27125727cc1dfe1",
+      "source_url": "https://drive.google.com/uc?export=download&id=1kdArDuWilqGBGeLYmt8zF3AT2J1uu2OM",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/climbing.png",
+      "bytes": 1503,
+      "sha256": "cb5f590e4d574f011380d94f8265cf51829ba3d878dd7abaa808a0aa13099996",
+      "source_url": "https://drive.google.com/uc?export=download&id=1_Xv-z8PSCR8Hscly0SoV2e1dnR-K_fK1",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/cycling.png",
+      "bytes": 1086,
+      "sha256": "37d066208354c4342d7f6278677f8bba448f3e6d4ca67992e888b74dbb91a9d8",
+      "source_url": "https://drive.google.com/uc?export=download&id=1sicfo25NC3pMnU80EBrYnHOlQn1Tjndg",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/diving.png",
+      "bytes": 719,
+      "sha256": "e9a601d363cd1e12046d878f26e4d7712c37137dc360df096097e7b92140edcc",
+      "source_url": "https://drive.google.com/uc?export=download&id=1m6q-obpWaVh8dZuingzke2KcCXLI-hCY",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/equestrian.png",
+      "bytes": 1056,
+      "sha256": "1f46c526085d81943f16d66640ba77df12bc1d91fca1962a3c82e88a3f70b462",
+      "source_url": "https://drive.google.com/uc?export=download&id=1eXKpCyfiVXreHVfahzslvAr0-xjeNTnh",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/fencing.png",
+      "bytes": 393,
+      "sha256": "3b21f210c6eacde7953b024f2d0cd36ec70f0542847a02c42b10ac12379c77e9",
+      "source_url": "https://drive.google.com/uc?export=download&id=1ipE0ZMlAhaQ8ZUC3DYxyzDe57noClzIe",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/football.png",
+      "bytes": 804,
+      "sha256": "43df6dcc6c3cd2f472b55294141a66b1415b1caa49ad4ca7f3ed9705cb2913f5",
+      "source_url": "https://drive.google.com/uc?export=download&id=1Q5saYlFkgpaUuA9gvwBzetaGFukK9GTJ",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/golf.png",
+      "bytes": 492,
+      "sha256": "86fc64d7096d51edabe1a76ea7c725f47809ea32e5a589dfea4ef60443117415",
+      "source_url": "https://drive.google.com/uc?export=download&id=108Qr5jsjPV-5hkvbvUkmKH9t8v0-cvIR",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/gymnastics.png",
+      "bytes": 754,
+      "sha256": "1b57b4afbb9b0c021b1f252df3139eab57305ab80921b855297b96e6fa6363ae",
+      "source_url": "https://drive.google.com/uc?export=download&id=1yU0ck_DEF82rveymcQIl-bqzGB5Wfw7F",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/handball.png",
+      "bytes": 784,
+      "sha256": "7c8208d2ba73ae8293d6727ad68507819e44293fce0f05a309750fe75df0ba63",
+      "source_url": "https://drive.google.com/uc?export=download&id=13DKgdE4I_wp03rssMeOMa0or3JY1wK8P",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/hockey.png",
+      "bytes": 666,
+      "sha256": "54b56c9e96ea3c2380164bc03870a0e648c2620225c8e0102a215be83cf96360",
+      "source_url": "https://drive.google.com/uc?export=download&id=1KOvqD9p5Fm86bNDYnHoFX9OQsc9-9Dhd",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/judo.png",
+      "bytes": 696,
+      "sha256": "c310c4be001d67cbc043c3fbf74a90998ca9fb94330345064e463d5a57f568ac",
+      "source_url": "https://drive.google.com/uc?export=download&id=1OVN6-P0eJQgMFLtZvzYL9SF5O6lJ9vjO",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/pentathlon.png",
+      "bytes": 844,
+      "sha256": "668c2de77f59ed6de5d1619e9798fd6d0c4c6eebe7bc02383f26b57cc8fde35a",
+      "source_url": "https://drive.google.com/uc?export=download&id=1rh_bkKhffbVUffx606ZHaIjcavxFnOlt",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/rowing.png",
+      "bytes": 1996,
+      "sha256": "599f8ce696017ceb82c9c1fa4a9889373ea778a6a3b7b727e7fa7e6f0862f7ac",
+      "source_url": "https://drive.google.com/uc?export=download&id=11KWbcyIMKsWxwXZa5TB_zF0zyzIGu37m",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/rugby.png",
+      "bytes": 815,
+      "sha256": "aec44d9626edd4a1b24a5efa3d61e46787fd8efeb4ab211c1430fb763b205e83",
+      "source_url": "https://drive.google.com/uc?export=download&id=1tIfdI190R52ruIX3sTykUL6KVT3Vhz1K",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/sailing.png",
+      "bytes": 2164,
+      "sha256": "036b253a50dd16b259a01d80cf4f26508be42ee49752cd193f7425ee320306e1",
+      "source_url": "https://drive.google.com/uc?export=download&id=1IZTF3lf59nfzDaDOBOaKNbqwpczsa6_v",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/shooting.png",
+      "bytes": 584,
+      "sha256": "40e2092a8a2f2e76a8733a7db4ab757d05bc6fc06a610a5fbda5af84f6e60bbc",
+      "source_url": "https://drive.google.com/uc?export=download&id=1VbSdLRzJoRvemPtLF_CdRlQ1iy2-knUt",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/skateboard.png",
+      "bytes": 645,
+      "sha256": "a40116b06b7b95515b8527ee6e8d86ca147229687283f3e6074337bc80202ba6",
+      "source_url": "https://drive.google.com/uc?export=download&id=1th8fvDwA_0dhh_8b77YGHOr6V0kg3cLv",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/surfing.png",
+      "bytes": 731,
+      "sha256": "79e098fe6c5149afe0ffb3c5796a77c654aa4d24cafb312899c19a29b74af33f",
+      "source_url": "https://drive.google.com/uc?export=download&id=1dIFtwA05ZYl_yf-s-wJzOQoDi2IbPDlN",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/swimming.png",
+      "bytes": 796,
+      "sha256": "9ec9899667c3ef710a31137893d1705886e6ded5fcb43411e1b03de84ef539ea",
+      "source_url": "https://drive.google.com/uc?export=download&id=1MpdM8I3W19J_wu4IWQFYdvzJHfgJkVam",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/table_tennis.png",
+      "bytes": 811,
+      "sha256": "1dc4b1a0b7b5525e88aafe875c1c264388d47adb1ca947c149f158c08db51bd2",
+      "source_url": "https://drive.google.com/uc?export=download&id=1HF0R3OWpza9sxbCVKm2fn0v5jCW4VMge",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/taekwondo.png",
+      "bytes": 708,
+      "sha256": "c8b0d8b4ab6879ffac4f18dbba01ddb3fa3fed9852eab3889cd028179eea9830",
+      "source_url": "https://drive.google.com/uc?export=download&id=1K9VnqlPtn2dwEdkMgUokA-yeNjoZL9mS",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/tennis.png",
+      "bytes": 755,
+      "sha256": "ed9de6bd62701c5a0bfe3e5950474962f60780f120f1119594c6590a49a67a73",
+      "source_url": "https://drive.google.com/uc?export=download&id=1dFoQyOIzoelny1jtlCp-oWOWNC4LukH-",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/triathlon.png",
+      "bytes": 778,
+      "sha256": "a579592b2772a682a6f3bf61c4fe318e5da0a3b32344537398d6d3fa027d5d95",
+      "source_url": "https://drive.google.com/uc?export=download&id=186Yncvg_r4AGVWrxfH-ypOX2ngzGGu-f",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/volleyball.png",
+      "bytes": 838,
+      "sha256": "339124df1ec6bf38ca1676d5ae05fb5e2cab333a2e45be63aefc8ad6dc0012b0",
+      "source_url": "https://drive.google.com/uc?export=download&id=1egKQO8afFLh_bZ5jE3vygjnwfB3y7A18",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/waterpolo.png",
+      "bytes": 829,
+      "sha256": "fb76817a050d0973f0a80615fd70addcc4bcfd6ad86ccd390f4080ef987a5ce7",
+      "source_url": "https://drive.google.com/uc?export=download&id=171VWggzsCvL6Y6RNk76mh2wC_V05akmZ",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/weightlifting.png",
+      "bytes": 799,
+      "sha256": "6c161f5cde4c4a5e99e3d1c65119b5a13d8edaf1a0b1e3a904e0d8f24ad3b2f5",
+      "source_url": "https://drive.google.com/uc?export=download&id=1jluBO1U_tVwFS5JvQvWWIBgP0Cv8cR2I",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    },
+    {
+      "file": "inputs/sports/wrestling.png",
+      "bytes": 730,
+      "sha256": "63cd690649b1aa0f36c4ce67d3df31551d02a42fc5aeecfa60a5010f9a247d1e",
+      "source_url": "https://drive.google.com/uc?export=download&id=1j3eLggYYBqXbyMcqc_GcQgBqUUVIZ-Rk",
+      "source_folder": "https://drive.google.com/drive/folders/17sOnt_R07Dhlja2OWjQrlAgLuNvTdYsj"
+    }
+  ]
+}

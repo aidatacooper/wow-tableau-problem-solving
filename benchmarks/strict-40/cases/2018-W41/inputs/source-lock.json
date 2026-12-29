@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2018-W41.twbx",
+    "bytes": 349913,
+    "sha256": "53af6f42f826d5f25b6034907e0bae0ebc9f83d5c2f32263f0bfeecbf206d47c",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayWeek41-TopBottomHighlights/WorkoutWednesdayWeek41-TopBottomHighlights"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Week 41/Sample - Superstore.hyper",
+      "file": "inputs/Sample - Superstore.hyper",
+      "bytes": 851968,
+      "sha256": "b5e65255e4aa965e39c60baf0cced363508f8bf7b91578883d85d58e61b35f2f"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

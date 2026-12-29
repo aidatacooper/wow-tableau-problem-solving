@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2018-W01.twbx",
+    "bytes": 971022,
+    "sha256": "1007ca6f58c53f4c7e8785176cdeb1dd7e761bef2c5507d953a6a367fc8cefe9",
+    "url": "https://public.tableau.com/views/LooksvsPersonality/YouGov"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1bu9ejo06wk56a1c2ne5n0.hyper",
+      "file": "inputs/federated_1bu9ejo06wk56a1c2ne5n0.hyper",
+      "bytes": 65536,
+      "sha256": "dc1df55f462a6c23ba193f0d0ca33701ddf3060c1b738e4691784e0b9fafa2ff"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

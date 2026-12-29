@@ -1,5 +1,10 @@
 # 迭代 cwtwb 和 WoW
 
+2026-12-29 更新。本仓库依赖固定到已合并的 cwtwb [PR #32](https://github.com/aidatacooper/cwtwb/pull/32)
+提交 `0e9050dd309fcbe95b5d87ea5a88b80ed3c87d3d`。该源码包含地图形状编码与原生 Excel 多表合并。
+[40 题复核记录](../benchmarks/strict-40/)区分原题通过和网页创作豁免。
+下面旧版发布记录中的提交仅对应当时的版本。
+
 - SDK：`C:/Users/imgwho/Desktop/project/cwtwb`
 - cases：`C:/Users/imgwho/Desktop/project/wow-tableau-problem-solving`
 
@@ -22,7 +27,7 @@ SDK PR 合并也只完成上游修复，仍需 case 重测与验收。
   `1d578a3f815dde189860d0243404bf84057a19f8` 对应公开 tag `v0.29.0a3`。
   PyPI `0.29.0a3` wheel 和 sdist 已公开，SHA256 与已检查发布包一致；
   **这些已发布包不包含后续 `PatternedLineMarks` 和跨 pane tooltip 修复**。
-- 本仓库最终 requirements pin：`81362658fa1856ce98e86033b05e9f77c6bdad47`，
+- 当时的 requirements pin：`81362658fa1856ce98e86033b05e9f77c6bdad47`，
   即 CI 通过并已合并的 `cwtwb` PR #26，源码版本 `0.29.0a4`；
   包含 PR #25 的 manifest 修复及后续 tooltip 修复。
 - **a4 已发布**：[GitHub public prerelease](https://github.com/aidatacooper/cwtwb/releases/tag/v0.29.0a4)

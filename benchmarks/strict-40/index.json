@@ -1,0 +1,1386 @@
+[
+  {
+    "key": "2017-W01",
+    "case_id": "wow-2017-ww01-purchase-frequency",
+    "wordpress_post_id": 14326,
+    "challenge": "https://www.workout-wednesday.com/wow2017w01tab/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "2206b7f3da596eb8299112ac8612c2a68406c52170a6157f3a98895840715dd5",
+    "cloud": [
+      {
+        "png": "43f5650526928c9b95ba6c7b4c7ba9ea8096aebb2db6e517388453c99482452c",
+        "csv": "f2b50581a9186332ce44001ae90997131dcc3c19ac743eb92017c22206b5103b",
+        "repeat": "43f5650526928c9b95ba6c7b4c7ba9ea8096aebb2db6e517388453c99482452c"
+      }
+    ],
+    "screenshots_sha256": {
+      "prior-00-base.png": "d62d90b04eca130a40ff58b3a9f4b05638352645b82aa0256a9cac05e4959b6c",
+      "prior-01-target.png": "4f735cacecc70449eed5e61d8c7613a36b28fb45e74604ae9823938e7a75bf9a",
+      "prior-02-threequarters.png": "9275a18eb5af46e237d6dad7139b0f27edd91c0d94b51bcfdab6bb3a7e5beb3a",
+      "prior-03-filters.png": "093c1d258f7d9c212b5491977f275d679de122b5e6b4571f0ea8927d32970c91",
+      "prior-04-reset.png": "d62d90b04eca130a40ff58b3a9f4b05638352645b82aa0256a9cac05e4959b6c",
+      "prior-05-confirmed.png": "7a3a0218d867b50a1ec322d1a0043a01534c464d09858810dbeaf18aa5696d1d",
+      "web-base.png": "9dfe972fb93579cd450e00306dcce1734141d97a4bbb140543ff9276c0fcd5e6",
+      "web-target50.png": "b7dd9b1d9024f1848443874228c312e9fd91b34a18f919f01aa61ebe7d27ae78",
+      "web-target75.png": "bd15e5e6c50f7b0bbbf538fcb71d856b5b40e4d2d8f8d6fa02386723082e5474"
+    },
+    "checks": "原题要求累计去重单量占比、按年内日对齐、目标联动标题与首达圆点。原始 8,399 行，旧回执已测 0.75、换子类及多选。作者与复刻各年曲线一致，标题着色和日期格式有差异。",
+    "observations": "核对本次 Cloud 导出与网页渲染。 Target 从 50% 改为 75%，标题及横线同步。产品从 Labels 改为 Paper，取消 2012、Central 和 Home Office，图上保留 2013–2015 三条线。工具栏恢复至初始图。悬停 2015 年第 216 天（8 月 4 日）读到 50.7%。"
+  },
+  {
+    "key": "2017-W02",
+    "case_id": "wow-2017-ww02-hide-all-sales",
+    "wordpress_post_id": 14398,
+    "challenge": "https://www.workout-wednesday.com/wow2017w02tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "1cbb6d7367d4d6fed0b9527db78beba21630cb8347c57a64b7a0a412aab39c0a",
+    "cloud": [
+      {
+        "png": "2bc9a2681db6042a68351e757db874673a12064acc50ac33dbc6efa5fc190cd3",
+        "csv": "e852e68343e103355fcf9edc6f80d9b26bda64d4c55ecd7ba46aa12b92866e22",
+        "repeat": "2bc9a2681db6042a68351e757db874673a12064acc50ac33dbc6efa5fc190cd3"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "8236fb283a1cf438db0cb25517cc51583a8503da185598752d610096ca7f34fe",
+      "web-dec.png": "b2433423e4e623b542755e7b5d3563160bee008286bd9e10b833541d6036f9c8",
+      "web-rank.png": "a3113d94aa1b315e685ff5addd50c2a48920400976321f2af2e089b79ab1d604",
+      "web-dept.png": "0959a5cfab5e758e5a2d44cdfab847762b79d3c459d1fddbf42de1f3bdb1b78c",
+      "web-rev.png": "09b9f94eca580a8106360374a038e3eea9ef4ccb3d1b5e2142b4c0b37f472ec1"
+    },
+    "checks": "恢复官网链接中的原始三枚 PNG 图标，从用户提供的锁定订单复算 4 种部门各 48 个月销售额。末月标签调整为居中顶部，悬停金额显式加英镑符号。",
+    "observations": "选择 Furniture 后，2015 年 12 月销售额由 £354,709 变为 £143,101，分类提示同时显示利润。",
+    "source_sha256": {
+      "build_replication.py": "aa0aa11d18d069b8b87fa66f668f63d6b57a05b70e32af54ae50299fce921b85",
+      "verify_replication.py": "5ff36828b1c1ab82f4095f174435b70dd435995923b152ab67603e12f441b517",
+      "inputs/source-lock.json": "b6ce0c004a9174e24a29ea42251ec70e5f7ee23f296c06b60aef6eb0a1b8ed8c"
+    }
+  },
+  {
+    "key": "2017-W04",
+    "case_id": "wow-2017-ww04-common-baseline",
+    "wordpress_post_id": 14446,
+    "challenge": "https://www.workout-wednesday.com/wow2017-04-common-baseline/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "18e7ced1536406abbf0a9168c824f194eb1343540631f0061b6d4c6d6673c038",
+    "cloud": [
+      {
+        "png": "645c3a126f960e5e5cdac7b1facbbb5c2578e22795af7799b05d1f9c7c0e6bd0",
+        "csv": "1e78004d27c9ec990c8cd5aff025cb2f9769918826ec61f7562aba2c325a1952",
+        "repeat": "645c3a126f960e5e5cdac7b1facbbb5c2578e22795af7799b05d1f9c7c0e6bd0"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "a63886bc1dd5f5edc542cb6f2299dd9f21e9bfca7033bf0029273dee76570ba8",
+      "web-default.png": "fe5fb71c096c510d58dd72d8132044ade2466c2aa64d9fd2e804647325755e56",
+      "web-player.png": "1005814bc89b86616770a753023a0052a1bdddb8997d9fac65e65b5bb014ee37"
+    },
+    "checks": "使用 W04 原始赛季字段、W05 同源完整列，逐一核对 592 行、8,880 项透视数值并恢复 11 张 20 列赛季表。由 Tableau 执行物理 UNION ALL，按至少 3 季且生涯至少 2,000 码筛选 82 名候选球员，独立复算 470 个球员赛季。",
+    "observations": "在 82 名球员间切换 Kirk Cousins 与 Josh McCown。2016 年单季 4,917 码，累计 12,113 码。11 张表从同源数据还原，未取得最初的 Excel。",
+    "source_sha256": {
+      "build_replication.py": "e1561f1c7df2bc7867c2635da42685649a1bafc2b0b33b28f313439c5ef0f8c0",
+      "verify_replication.py": "f087f6affdfea86752673fd4c54ff7c145ea873d00bf6bb99ec0559733a7aa51",
+      "inputs/source-lock.json": "1e2244f1f5b6d9fd6b5af32ebdae684bbfd87ce832da61e5ecdcd42871deba0f"
+    }
+  },
+  {
+    "key": "2017-W05",
+    "case_id": "wow-2017-ww05-quarterback-medians",
+    "wordpress_post_id": 14452,
+    "challenge": "https://www.workout-wednesday.com/2017w05tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "e5c2bd013bdfd460837d074544e0a55c7754519d2a476515861d95eb310dcd3e",
+    "cloud": [
+      {
+        "png": "15d1f38f7372962bf2e3d2d0ab93e68e15993c8c0f6c5f48cb727b597828f15c",
+        "csv": "26dd642307b4595e32c09a60957b6cfad2a487e54a9a226aa8636d239e7e94ec",
+        "repeat": "15d1f38f7372962bf2e3d2d0ab93e68e15993c8c0f6c5f48cb727b597828f15c"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "8752f0901e6de9b29190a2513570ed7f374f26798d78355c480c48450b5c3b12",
+      "web-first.png": "366f36c7b186ae919b7dfaf7b4459e4bd54e29cd64635d56418454acd3476c47",
+      "web-last.png": "4a922e78c4bd7c2de9ba2f5ce06fce08ff7c5f4107d21dc01a452a2ecba2f3e5",
+      "web-yards.png": "b03583642c096d44a76e3edca6e3a031545f18305179d052790d92268c6840c0",
+      "web-point.png": "8a45571d67beebc63d7abc2a36f964d62ddb4aae1408c633a3276af040702ba9"
+    },
+    "checks": "年度分布使用独立图例标签，将三段文字分别限定在 28 像素区域。独立重算 11 年和全部 5 个指标的四分位数与区间人数。",
+    "observations": "悬停首尾两年，指标从 Touchdowns 切换为 Completions，2006 年区间内人数从 26 变为 25。",
+    "source_sha256": {
+      "build_replication.py": "76c887ebafcea88d14035fe1b5bda4284eebfa133b52add8ec5e5cd8695cbe84",
+      "verify_replication.py": "5a527c6d692fe0936bd3322461e8043addb684148d5ef0082646d1fbbaf2d924",
+      "inputs/source-lock.json": "dc4cbe0eafff8f83fc76b2b140c17d90051677c2127a822750588bc8877fb34c"
+    }
+  },
+  {
+    "key": "2017-W25",
+    "case_id": "wow-2017-ww25-monthly-top-subcategories",
+    "wordpress_post_id": 14853,
+    "challenge": "https://www.workout-wednesday.com/2017w25tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "418355bf5cc57566c4cc80a17d3275f807db1da66e8fc093216a2bebbc115a7a",
+    "cloud": [
+      {
+        "png": "6100a1c2baa981f9751c99665be70635f8d834d461891db6996cbc01adb5be85",
+        "csv": "17a68f496d526c3afc61a8273fe7dae548c1cb91b61d10d3189065df6908e0bd",
+        "repeat": "6100a1c2baa981f9751c99665be70635f8d834d461891db6996cbc01adb5be85"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "d8b22051f2511d1ef0c332eb1a847212371576510b0ffe53cafee647db9e0a61",
+      "web-first3.png": "7887c53c82708d5fe3aee0a72ef5c95ddba55fe1a5d40a40274c6ef0b675a3df",
+      "web-first5.png": "8481ce9715ab615045bd20140b0b9f0ca31dc02c770e438d738eb2ed0137a8bb",
+      "web-last3.png": "0aa929cc15c5a7c86ca624b92c97c7bb99b5855562ac79d6eb673c4999a51394",
+      "web-last5.png": "fa00bb7a5a047d1666cb26d34ae032d6fa06390635d87962ea9d758de550681e"
+    },
+    "checks": "恢复参考标题句式与蓝灰分色，标题数值由最新季度动态计算。横轴改竖排并留 60 像素显示季度。16 季前 3、前 5 子类占比独立复算。",
+    "observations": "比较首尾两个季度的 Top 3 及 Top 5 提示。",
+    "source_sha256": {
+      "build_replication.py": "d17d7d11a5246252f50d1ed00fbbcf960a16d1441262ad5e860decd258d50d7c",
+      "verify_replication.py": "76c59b86b54648c9f4ba494c1984984f7b67d0cfde7052fac9bb8d2f883411e9",
+      "inputs/source-lock.json": "0120f464f42fa45d378eb916b8657967838ccf16a0741e848fec1fd59a28f82f"
+    }
+  },
+  {
+    "key": "2017-W27",
+    "case_id": "wow-2017-ww27-sales-quadrants",
+    "wordpress_post_id": 14859,
+    "challenge": "https://www.workout-wednesday.com/2017w27tab/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "1b26181353644c2b488860dd3fa6ea216875ce1c93a48b45747e32053240f338",
+    "cloud": [
+      {
+        "png": "ab0d5d8946203cf3dd2e6ab8d0254744b083572d7abada8359ef77e30ac09c55",
+        "csv": "0f6db487e827752250ed82bc9c24dbdee4985567995b03671199b5c90d63712f",
+        "repeat": "ab0d5d8946203cf3dd2e6ab8d0254744b083572d7abada8359ef77e30ac09c55"
+      }
+    ],
+    "screenshots_sha256": {
+      "prior-00-base.png": "ce729268ecaa84aeabf5475d15877b26bab789708234a78f08fb6f38179630c3",
+      "prior-01-tip.png": "b1f7ba9b8334d9597c7dca83e8f3dd86ab9268869cc24f313aad2863f383f7af",
+      "prior-02-blue.png": "1087730110dba35af20d996ed0dd61da296ab377fbe511697f94a8f3a4891046",
+      "prior-03-low.png": "15dd58b244321cbd7fd4c1d3ab471236e0711ab23c0b9189f8516abe3acae4ff",
+      "prior-04-red.png": "05cea5f765afb39a73ccda3d00e3eadc3e95df7a5886a85cd6410a1c977a05fc",
+      "prior-05-product.png": "5b4df97b392be85a8d9afbfb28349e22f22a4f9396baad12c3b38e2ed9b1c87f",
+      "prior-06-alt.png": "f694a47f32559633381dba6799635e9d26cba50f0362ada376afe86fcfd1fdb3",
+      "prior-07-zip.png": "e571a89d323aa99ef6704d1b0f55ad27fb868b188dcb6630d27345f11bf8fd78",
+      "prior-08-west.png": "aa8f39f01c9fa46f47f617aff7e148fe83eda32c10b2248e08bd68eb0c1bdd67",
+      "prior-09-reset.png": "3a0a6f7689d126c4c4421844118b7654c75c51758df79efbeb4d42ee9417fdc8",
+      "web-back.png": "ba8df0537a5d14f5c03d98eddb294065c179eeec4fd41d575f7473afffe0d299",
+      "web-base.png": "ba7fb1d28fe93950ecc3aaf25032871be35e35674ab47ea5d1d3c4f556ce18ff",
+      "web-product.png": "e9a1a6cdc9a241938b515d52a682c6663a9e6a4dc5a516ec8f95e524c66ea7a5",
+      "web-zipcode.png": "9204f87c39414b11fba6c6e6956153878f0ddda45d5cdc0096a475e94b52f407"
+    },
+    "checks": "参数按全部或单一区域、客户或产品或邮编重算 15 种状态，双均值线按可见成员等权计算。旧网页核对 5 种组合、4 个象限。网格和参考线标签位置与作者有差异。",
+    "observations": "核对本次 Cloud 导出与网页渲染。 切换地区和粒度后标题、散点与虚线同步更新。折扣与销售分界依次为 All/Customer 4.9%、$18,762，All/Product 5.0%、$11,810，East/Product 5.1%、$3,730，East/Zip Code 5.1%、$6,303，West/Customer 4.9%、$13,984。悬停橙、浅蓝、深蓝、红点分别读到 Emily Phan 117,124/5.8%、Deborah Brumfield 97,433/4.3%、Charlotte Melton 7,188/1.2%、Sample Company A 2,485/10.0%，四项象限提示均正确。工具栏恢复 All/Customer 和默认分界。"
+  },
+  {
+    "key": "2017-W44",
+    "case_id": "wow-2017-ww44-customer-cohorts",
+    "wordpress_post_id": 14979,
+    "challenge": "https://www.workout-wednesday.com/2017w44tab/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "5f95742886f27916410de3eb04d0e6dd7578874a65e80ac4221a33c8bad96827",
+    "cloud": [
+      {
+        "png": "ea6efbae494626c56f23b927b0ab76eee2ddf3822dd5bbe5f4d73f7e8a56e33a",
+        "csv": "8f26c526546d887710d75a9c7fa9e9b601a703bbd7db02daf8fde200137c4e44",
+        "repeat": "ea6efbae494626c56f23b927b0ab76eee2ddf3822dd5bbe5f4d73f7e8a56e33a"
+      }
+    ],
+    "screenshots_sha256": {
+      "prior-00-base.png": "fa72de64b11fe25cd1ee42d67e291cbc323a7095562371a3e13187a8039c5d6c",
+      "prior-01-tip.png": "c88beeeb54a80ba9901249bcaedeb711a7b4acdf18658dd867ed8abc31c0c122",
+      "prior-02-alt.png": "455cd012ea07b2838b41d3a0f98bd242e2fc71015f504d05b4e4f519d13565f8",
+      "prior-03-jan.png": "ed9d4f8b4eac6a5c3e4a139a97a86606b10f4a7322ad0676a1115172b2823b5f",
+      "prior-04-lost.png": "cf6994b4d13da0394bd838abaea4f4b037ee1f0f5bce5308d6b14d0a9b860b68",
+      "prior-05-clear.png": "fa72de64b11fe25cd1ee42d67e291cbc323a7095562371a3e13187a8039c5d6c",
+      "prior-06-dropdown.png": "570ea46d7cdbd9668e81aa04b0fcf262cc1f1d5d44c8b847e87c9fc320fa22a5",
+      "prior-07-reset.png": "fa72de64b11fe25cd1ee42d67e291cbc323a7095562371a3e13187a8039c5d6c",
+      "web-base.png": "2fc15d916f38889ddea05d2d78473c78e5674c2ba9954e18aa44cb617f9cc24f",
+      "web-gain.png": "3822fe7cd5f2238c97045a27edd67e56cf95d06c74cb6aaecf4816e03df96ea0",
+      "web-loss.png": "a20c1cf15670ead01a32d49e1b2b312ad1aaea2c75e696a6bc971cdd616eb57c"
+    },
+    "checks": "原始 795 名客户按首末年分组，末年仍在购买的 632 人排除在流失组外。两张柱图只写入新增或流失类型，作者图点击 2013 流失也保留各年份曲线。旧证据包含点击、清空和复位。",
+    "observations": "实际单击首年新增柱，控件切为 Gained，读取 634 人，再测流失柱。 默认 Lost 三组趋势截至 2014 年 12 月，悬停末点销售 96,239。点击 2012 新增柱（634 人），标题和参数切至 Gained，四组趋势延至 2015 年，2012 年 1 月销售 516,303。点击 2013 流失柱提示 30 人并切回 Lost，点空白清除后保持 Lost。下拉再选 Gained 后工具栏恢复 Lost，清除、复位截图均与默认图完全一致。"
+  },
+  {
+    "key": "2018-W01",
+    "case_id": "wow-2018-ww01-looks-personality",
+    "wordpress_post_id": 14948,
+    "challenge": "https://www.workout-wednesday.com/2018w01tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "8099227bb65b98e4f52b3cf5ae815749ff7dd62337ce72f982e84b81483f5c9e",
+    "cloud": [
+      {
+        "png": "5c11be318fbdc0520421ed16daeef77c343409a2813e50a3f4f82e1567f657e5",
+        "csv": "1e7fcb6c400e7067979ee2fdc8bf4160fee92b79b01508e9f4af55b9a270bbef",
+        "repeat": "5c11be318fbdc0520421ed16daeef77c343409a2813e50a3f4f82e1567f657e5"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "853ba2ee793b1f0c78fcafd6797c97887dd87c072e13bf5062590c41e4ab0bc3",
+      "web-women2.png": "de72cb6c37980b888c13d1ea4f8f3cf979e72248c753eb1882add43499e04c74",
+      "web-men2.png": "5f17a0b6c53441ff57d1d8edc1bf241c095b4e6398159ff532491320a69c0630",
+      "web-check3.png": "5e68eb69113c5d4d48925270b1cd00d56b10188c7d4e4038f01824327e4b1f0d"
+    },
+    "checks": "恢复原作标题、副标题、图例、YouGov 红灰双色页脚及日期；验证 20 个国籍和男女标记悬停值，按实际数据保留沙特相差 27 个百分点的说明。",
+    "observations": "悬停丹麦、埃及、越南。丹麦男女分别为 77% 和 93%。",
+    "source_sha256": {
+      "build_replication.py": "59788cfe64f2b3aae69824c7e1ba8a872cc77923252484278588332104f58be3",
+      "verify_replication.py": "ad7372199ec5c1f993c97460a97743a75a20e603ea55404e85a40cba27e760f6",
+      "inputs/source-lock.json": "8318ab6770932b0168b94888041678963b1a01496ae994c0442c44e67f182f1d"
+    }
+  },
+  {
+    "key": "2018-W07",
+    "case_id": "wow-2018-ww07-monthly-sales-extremes",
+    "wordpress_post_id": 1843,
+    "challenge": "https://www.workout-wednesday.com/min-and-max-sales-by-month/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "0ec6a0d7ad2284e68945846818be58319683dec1d1ef45e2135cdca89d08ac5d",
+    "cloud": [
+      {
+        "png": "c5fc5ebb21cf5b101e7903d5f5912825a74241f9fca07087a4c8f4dd03d6d6f4",
+        "csv": "8fdd083ffd3fb54fd20894a615db47e7eeee07d51c21583e86cbf9dbe5895913",
+        "repeat": "c5fc5ebb21cf5b101e7903d5f5912825a74241f9fca07087a4c8f4dd03d6d6f4"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "f52c8a8319966be657535e30917ec748a0ecad2c71c079de55ca5178d8333d98",
+      "web-jan.png": "30c0c8d89fc532b0a1b5a171cc29b4c7e3e9abd22237ec4e4d21aa745ac4b3b8",
+      "web-feb.png": "fb18e594df11dc30e5213640ad8266fb1df59cf6d02c30ec903bd0c85fe38fb1",
+      "web-prevyear.png": "639cda1e24a689374f0226b5b5ac62bf842b1c85283c7e0d0c79dafebb0a2ac5",
+      "web-apply.png": "0ffef71b7666d777edad5cd203a813661c43ae9d9efec78197ac87684ed5ec21"
+    },
+    "checks": "调整为每格完整宽度的固定 0–1 横条，保留各月动态 WINDOW_MAX/MIN 与年销售额排序。视图适应宽度，按所选子类别决定实际表高。复核四年 884 格。",
+    "observations": "切换年份 2017 到 2014，检查分类选择及 1、2 月极值色块和提示。",
+    "source_sha256": {
+      "build_replication.py": "d6db954c8f3fd7aca63be7285b81b0754096b1927d3fa7ebde357198655e7cc3",
+      "verify_replication.py": "72e24534a6f251053960724c045b7510bf5515338b54c73bcf9a011e68195910",
+      "inputs/source-lock.json": "f0070b020babc4f01d4bf909238b79b14245aa02d9245e2b9ba32ca0a16545f3"
+    }
+  },
+  {
+    "key": "2018-W13",
+    "case_id": "wow-2018-ww13-color-ordering",
+    "wordpress_post_id": 1898,
+    "challenge": "https://www.workout-wednesday.com/week-13/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "d4ca308194fdd4a45f2d958cc4ba29c1451c81abfb3fc590dc4a07fa506c3c76",
+    "cloud": [
+      {
+        "png": "c61e004fef57f2aea85c6266502a49ce8662bbff8bf2b77e13e53ef4d031c4b8",
+        "csv": "d2932d0877a82a4010820b5b268377abaa809d89c1f4338e855064f956f779f7",
+        "repeat": "c61e004fef57f2aea85c6266502a49ce8662bbff8bf2b77e13e53ef4d031c4b8"
+      }
+    ],
+    "screenshots_sha256": {
+      "prior-00-base.png": "b0a4c1c18902a489444fac44b1fd702dbc7ee295ddf1164bdc7dbb5ea844bf30",
+      "prior-01-tip.png": "ad11b8ea5866c3dbd8cc369646731bd71cd1b467694f8d0976082931e2d49232",
+      "prior-02-alt.png": "4440e7aee58a8c7a17435c4db58d516e13c60b482840fe6c3d5b958f24502142",
+      "prior-03-diff.png": "da97ce3af88256afaf34977e6ccddd297602cea93223e69765ad693a85533df4",
+      "prior-04-diff16.png": "c34e47b1a1b5ffb23cd37be46dab50a53a763cdb16f210a1a0578192df820242",
+      "prior-05-supplies.png": "6dba4725d10a4904ea5629149f19915bfd8568810aad00463e6242ea83a620a0",
+      "prior-06-sales.png": "2ffef96ac5c838e448cb14c0df1a7145deac3c4152c1464679649cd491021c4e",
+      "prior-07-chairs.png": "8b7fdead2938571b0d3fa269b31b066e4c353c666e11e0a13a662c215a02f8b9",
+      "prior-08-sales15.png": "e82576120f727fec632f83991d2350da35f06dfcfef7b2f804698ce191e3a053",
+      "prior-09-blank.png": "5ef098f8858217c8ce1a6717b12dad185b761e80d34bf3a1ab7907f63f3f0299",
+      "prior-10-reset.png": "b0a4c1c18902a489444fac44b1fd702dbc7ee295ddf1164bdc7dbb5ea844bf30",
+      "web-base.png": "ec333b244e004e8481254e3761cc4dd379df400e3e5197646c8888a039c57233",
+      "web-pct.png": "db6d689b871e32ae4c4d29d512fe17f4b5996e2f3981ac90329298a526fca4d0",
+      "web-sales.png": "7a5f23be40470f59cd6baee2a25761327e017a4b6b242de25c6d50cc643cadb2"
+    },
+    "checks": "1000×600，9,994 行汇成 17 子类、4 年、3 指标的 204 格，子类在行、年度在列，仅销售额编码颜色。旧网页已有排序、无上年同比及复位证据。销售金额有部分文字超出底色，题面未限定色块宽度。",
+    "observations": "核对本次 Cloud 导出与网页渲染。 2017 年按销售占比排序，Phones 以 14.37% 居首。切到同比，2017 年 Appliances 64.78%、2016 年 Supplies 631.25% 居首。再切销售额，2016 年 Chairs 以 $83,919 居首。2014 年同比列为空，复位后回到 2017 年按占比排序。"
+  },
+  {
+    "key": "2018-W18",
+    "case_id": "wow-2018-ww18-quarterly-retention",
+    "wordpress_post_id": 1986,
+    "challenge": "https://www.workout-wednesday.com/week-18/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "e0291cac9d9ecb2813f3f526dae78dccf978aa4d6c5ac25d7a1d61d7ccd5d1af",
+    "cloud": [
+      {
+        "png": "706fc9d9553201af7caa41ee9617c47de3b22777108ff68f143d403ff3db81d2",
+        "csv": "cb1a12ae871faba319e7e32e5ed349a52b145c86950d486bfec61e513438897f",
+        "repeat": "706fc9d9553201af7caa41ee9617c47de3b22777108ff68f143d403ff3db81d2"
+      },
+      {
+        "png": "5c84353e28c8e9b073b73c60b84ffbd859045cf638b1a4f3e9acbec5cfb25a5a",
+        "csv": "f1ff5a12de8de06969f4a430ec5f1bfd85a2590b45aefe9f9f108ce9ae7fc0db",
+        "repeat": "5c84353e28c8e9b073b73c60b84ffbd859045cf638b1a4f3e9acbec5cfb25a5a"
+      }
+    ],
+    "screenshots_sha256": {
+      "prior-00-base.png": "ffe97258acb4149379ce4fed109a86230ef6284277e205aa5984b2770e4212a3",
+      "prior-01-tabs.png": "35498a5c210dc5b4b67fac8c9a85499be36f6f8be35291bc36be72f994feda7a",
+      "prior-02-q0.png": "aea44826a8a3739f56ba19f19c3236218a830cf4cd5ba72350f67bc6576accab",
+      "prior-03-tip.png": "b4cd4ed2d8e1a4f9e7317515307e2d3358425458d980e273dc62ebbdd94628a7",
+      "prior-04-q15.png": "10e554613b10cb2bcc7296f09fadb70d5bf9febed45b0fe17d3720fd6b261d4a",
+      "prior-05-alt.png": "dcee44a8d07059a8af36c9467250e5c3500082041a835d94365c4255bd9a04ad",
+      "prior-06-overall.png": "c07d7deafeaa1d1f5915cf7e1358b392014ecd959d7d51ec50afadfeb5a78cc4",
+      "prior-07-zero6.png": "0aad7a2045d8e0695a37097849e8d6652bf245afd215925f2815a7dc025bba6e",
+      "prior-08-zero2.png": "d411d235f5c902f6d6416743c56e824afb12ff32eca10ac297190a70c7bbd441",
+      "prior-09-future.png": "7ce765a0b79bcf405ae2ad8985d54e6223a1c80c026fabeeedaaf4001401d527",
+      "prior-10-reset.png": "ffe97258acb4149379ce4fed109a86230ef6284277e205aa5984b2770e4212a3",
+      "web-base.png": "1588873a7adbce0f1b776727aa1c94c8e9f9efc3129329e479725bbf7c816c03",
+      "web-base1.png": "0d83862c24aa0c674c49000dd8fa130224e4e8078168463f21f92f519fb6a848",
+      "web-last.png": "f3ad0b99350ae606459d53e88cafc58745de042bdf9d4967c1272f87debe7fa8",
+      "web-next.png": "1e322087c0c772bd94da3d7fa1e53eba6e022383747210bf2e5b5810f4071528",
+      "web-start.png": "26b4fc0f253d9751b89d70129be6378962e6f98868f40fb120cbd2d3d38c01f9"
+    },
+    "checks": "793 名客户按首购季度分组。两个 750×750 平铺仪表板各一张表，普通版 134 格，进阶版 136 格加顶部 16 格。旧网页显示进阶版第 1 季总体 199/782，剔除补零队列的初始人数，须按作者汇总口径复核。",
+    "observations": "本轮复测首行 Q00、Q01、Q15，分别为 121、20、66，分母 121。 Intermediate 首行悬停 Q00、01、15 为 121/121、20/121（17%）、66/121（55%）。切到 Jedi，原空白的 2016 Q3、2017 Q2 的 Q01 分别为 0/6、0/2（均 0%），2017 Q4 的 Q01 仍空白无提示。总体行 16 期依次为 100、25、26、28、30、31、32、34、35、36、37、37、44、46、48、55%，Q01 提示 199/782。切回 Intermediate 并复位后总体行消失，截图与默认图一致。"
+  },
+  {
+    "key": "2018-W41",
+    "case_id": "wow-2018-ww41-top-bottom-highlights",
+    "wordpress_post_id": 2316,
+    "challenge": "https://www.workout-wednesday.com/week-41-top-bottom-highlights/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "a8e61b226d7c475883b8140cab8314022b423212824a28ee223a1a35027a1469",
+    "cloud": [
+      {
+        "png": "dd068bd9407762ac6f73b8710eba0b795ad01add66950752e6a2104153589b9d",
+        "csv": "dd23e44cbe5f19b84396b202f723161841d14d43df530bd2e36d251bf02183d7",
+        "repeat": "dd068bd9407762ac6f73b8710eba0b795ad01add66950752e6a2104153589b9d"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "eb3a289eb8ed07580474d6999e3ae67194e7e410f067ed96a2d555f858b8d502",
+      "web-first.png": "0555fb617fd5ee9d3d6c8f27ebb1bd1bf90b555f044e555d4baa1568684683b3",
+      "web-last.png": "adc4fbd0561389607f5fb9a36481b338dfb0df5b675a1bedbd316ef1daf25a0c",
+      "web-mode0.png": "6e8460d24a7f1cb0c539328164b7d083fa09037b8422a1eb3fa728d4ae34c0c7",
+      "web-mode1.png": "8e44e6fdc2a28fc3a6b6a7e36d353e186512a4099524ba0db9397f56bd9ef6da",
+      "web-mode2.png": "185f167d0a84e9c9d248bb31ed95fc8b4afc9ebaa020e5779630537f8f3693f6",
+      "web-mode3.png": "c8c9a08b9dd22b969d1cfe84bfd04dc1edac5a974b62804fe12d965df0fe9b33",
+      "web-mode4.png": "0ed37ec6468da5c2f9ad38bb84163a02993350269afa2376f52c3fe2a60a9e5e",
+      "web-mode5.png": "8b617fa9ae537144dd58e42a6a7be3c73802abe078fe6ebf53ee1774df5cab50"
+    },
+    "checks": "288 个月度汇总与 12 个区域类别总计从源订单重算。参数改为六个完整英文选项，预期背景着色 4、4、8、1、1、2 格。逐格用源数据计算末月金额并显示为右下角原生文本标签，提示改用年月、类别、区域、金额。",
+    "observations": "六种高低排名模式全部切换并返回默认态。12 个格子的期末金额在构建时计算，换数据须重新构建。",
+    "source_sha256": {
+      "build_replication.py": "c9d2aab1189834249985fb16be28b40087e65adf075c400be328418f18b2210e",
+      "verify_replication.py": "b160bf28f008b99ead85656e73c1116e162a9d6ddeb2925e1fc21336e9637c91",
+      "inputs/source-lock.json": "6c75cfcecc036f986ac13de06dc82ae8f16ab3622a5e2dbe50008cda8317ddfc"
+    }
+  },
+  {
+    "key": "2019-W18",
+    "case_id": "wow-2019-ww18-quarterly-comparison",
+    "wordpress_post_id": 2754,
+    "challenge": "https://www.workout-wednesday.com/2019-week-18-lets-compare-quarterly-sales-performance/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "8ebc142b2898db9a4fde26c6a0f51c5838212ed90cc4d30a5c819f13b0f77421",
+    "cloud": [
+      {
+        "png": "70cafc8f7efda0f5cdeeeecd78da59f1f4093372ff4d8a3053f5f0cc845f4f60",
+        "csv": "96c756096a65bcea24d5f1e1d391988a894634ee8d9c11f8d83472c94e9d115b",
+        "repeat": "70cafc8f7efda0f5cdeeeecd78da59f1f4093372ff4d8a3053f5f0cc845f4f60"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "248144ce95505ee7363a5e5a0740f589ad3f3b692cc833ee160d7f4d6c370332",
+      "web-early.png": "797261ee6fee539571f88f8be2de8796d35b627dcacc6b4383617f876f910f74",
+      "web-recent.png": "b00c2d70aba7734d388fd9d7749beb41c0ff43cf53951920813bbe1850929766",
+      "web-bar.png": "04e6a58a463e07edfb8f7eb363eac1b0ef0785aa6a622a8bf9024db83fdd9dbe",
+      "web-equal.png": "905f96f87508ec164c174dfbfdf081d859c9a037d4702ee5949333d951c5a75c",
+      "web-later.png": "b5d13a97abb4e300e1b0045586e9f5abb64a0003d562805247efcea7f901b4ac"
+    },
+    "checks": "重做双层标题和差异 KPI、柱内标签、上下轴配色和提示。以先发生季度为分母，16 季全 256 种有序组合逐日复算，同季单线。",
+    "observations": "从跨季度对比切换为两个 2016 Q1，再切换为 2016 Q4 对比 Q1。",
+    "source_sha256": {
+      "build_replication.py": "6d97f890986989887c9ef56a8095a83995efa46da4162caf407b95e4ce266a01",
+      "verify_replication.py": "543f49215648d40871d6727de72d031882783d9ce373de6d03396b9cab20b0a4",
+      "inputs/source-lock.json": "17e7bee0775de9548700a311f755a6cb0e9fc861d68e501725e52537e7ba0493"
+    }
+  },
+  {
+    "key": "2019-W20",
+    "case_id": "wow-2019-ww20-state-sales-leaders",
+    "wordpress_post_id": 2768,
+    "challenge": "https://www.workout-wednesday.com/2019-week-20-can-you-show-the-top-and-bottom-states-for-total-orders/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "52968cb41bbce3a88ae6e67f3b0e44ab13bd4b6265da2d38cc1cdc8e1fc375bc",
+    "cloud": [
+      {
+        "png": "c3766a09bc39ebb297f0faee268e141161227fc5e7cc370ee74b210784daffaa",
+        "csv": "6569aa65149c50ad94975c54317e7eedefbe06c57e3cf373cf50d03c657b7799",
+        "repeat": "c3766a09bc39ebb297f0faee268e141161227fc5e7cc370ee74b210784daffaa"
+      }
+    ],
+    "screenshots_sha256": {
+      "prior-00-base.png": "bfe0e333d55fec5be14b016845b1a23b3aca6da55d46fd5540c3772b5661f02c",
+      "prior-01-tip.png": "10a0a0bfa4253b7282d9f740e452b432c3058fe6c901edb1da42e8a326aada3a",
+      "prior-02-all.png": "1b871e8a29ceaad2b82a0e15f21f91cfcbd3b3e43c550590d364d8d6344067ea",
+      "prior-03-office.png": "c3b0afc8aa24faabec335e53014c88cf1990b145988154487137d38eb8a0be8b",
+      "prior-04-tech.png": "4ce71445ddc4150df04a69aafa4ee1cb4e5392fdc735b134b46c2876c4b87768",
+      "prior-05-avg.png": "6b9d5baf5f5976303200b5deb2b62fdf905f23b0adba6ae7fde748051e04be95",
+      "prior-06-reset.png": "bfe0e333d55fec5be14b016845b1a23b3aca6da55d46fd5540c3772b5661f02c",
+      "web-base.png": "0e5ad4bc46db008525917881f43aba7ee7f8530653b6edb0377c6d36e4980fa1",
+      "web-california.png": "06eec9c7f0d362404f2422fe64f9efab0a22821ec4f0e3d2f9ab7869f2abba37",
+      "web-ohio.png": "fe58ca27ea67f9e1781511422ba3b4823df805859578b2af0560615c287a8cb9"
+    },
+    "checks": "750×850 双轴叠条。按州及年度去重订单，按 2018 年取前十、后五，其余按州平均。四种类别范围 64 行有核对记录。原图与复刻家具榜的 16 行一致，标题、条宽及分组标签位置有差异。",
+    "observations": "本轮复测 California 120（上升 22）和 Ohio 21（不变）。 Furniture 悬停 California 120（↑22），Ohio 21（NC），其他州平均 4（NC）。依次切 All、Office Supplies、Technology，加州仍居首，分别 344、252、104，其他州均值标签 14、11、5。Technology 前三为 California 104、New York 60、Texas 42，Ohio 与 Pennsylvania 同为33按字母排序，末五州 Iowa、Montana、District of Columbia、Kansas、Maine，District of Columbia 为 0（NC）。平均条悬停 Current 4.5，标签 5（↑1），符合导出值 4.5484 的不同显示精度。复位恢复 Furniture，截图与默认一致。"
+  },
+  {
+    "key": "2019-W21",
+    "case_id": "wow-2019-ww21-profitability-sales",
+    "wordpress_post_id": 2776,
+    "challenge": "https://www.workout-wednesday.com/2019-week-21-profitability-sales-dot-plot/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "d9070e7d7c3d97a8b59d064ca08d1f8446dfc733bd8457121dd01685b225f682",
+    "cloud": [
+      {
+        "png": "1bdb909a6ed3ad4c668f6e1d81ac91d08be876f029e19dfa65a765b827db6b5a",
+        "csv": "c5f52796562f1bb9bddc8f4d63dcba02d3423f9e062bef44e4302238c7377248",
+        "repeat": "1bdb909a6ed3ad4c668f6e1d81ac91d08be876f029e19dfa65a765b827db6b5a"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "ac796234a5748ba1be563da2801965da1563aee1bc7b148affb2c7832022d527",
+      "web-avery.png": "0b0a527266cb7ee3d9dc49cc4fbca379df41710104a2483143f665bc0b6ef40c",
+      "web-canon.png": "aeb8c8a92ead787d344c81bedd82a4dda5819303d7f545bb4a0610b49e0f58c3",
+      "web-other.png": "061b67bf1f57825f7677ea6fccf562e8151036e758b469dedeb6faa75d614669",
+      "web-gbc.png": "32d2ab3532753c1c41706069f30bdaaad7e432f1479a2e8bad7847306c6d590b",
+      "web-east2.png": "1b1725c438d4d68554c6aa21d054b4e71387d4dff4f906cc5dc91495b86b5da0"
+    },
+    "checks": "按 85 个分区重新核算销售与利润率，265 个全集标记。红黄绿在 -1 到 1 上分 101 级插值，最高销售者用原生 Shape 显示黑色下半圆、名称和原作专属提示，双轴叠加分类名。",
+    "observations": "核对领先与普通制造商的利润率和销售提示，地区从 All 改为 East。",
+    "source_sha256": {
+      "build_replication.py": "545085d9fa0fe33ee54e44f5e6e0471673c1a558a99da3124b576f69057ea0e7",
+      "verify_replication.py": "9114aed83b5cf564960d382925eadacf97fdbb04f17ad26c6466f672e5606434",
+      "inputs/source-lock.json": "720296e52522a8b4d91b529f32cca0e0b3f828f27b2b16585ce8fe5eea5c944f"
+    }
+  },
+  {
+    "key": "2021-W41",
+    "case_id": "wow-2021-ww41-how-much-do-top-sub-categories-contribute-to-sales",
+    "wordpress_post_id": 6077,
+    "challenge": "https://www.workout-wednesday.com/2021w41tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "24efe3e9a935f16bb61f438b8bdb92dbe0db0b8a1d7126d578efbf555809386f",
+    "cloud": [
+      {
+        "png": "3db9e09f844b591c235e95d7be6f343baaf15251b51eb9f14f8d7b84fd566370",
+        "csv": "00523f8a02523da32bb34fc93dfee2b88e6a04d20f2f74be8a41418ca64ef045",
+        "repeat": "3db9e09f844b591c235e95d7be6f343baaf15251b51eb9f14f8d7b84fd566370"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "3e24a57d9f040487315a9b222f333af6a04277171c4319ca8bac70a242e350d2",
+      "web-arc.png": "d1ca7a09f7cc0d770bd6b3722562a4680904ee8213bf40475f8ada54873e6ffa",
+      "web-top.png": "ee3bc25bfdf1359f123290254c44a16fabf9626587b80d993ec544136fb71ce1",
+      "web-other.png": "8d160bb09b861e109e39d05168058dca840169613e74f10a27b171c5e4dfbdc2",
+      "web-top6.png": "b7ad2d2d1d5a1e3fd0ba314644f8b3741891bfc8d170c7fd3bbfa15014516320",
+      "web-top5.png": "9fd058d61b618024bb17546da3274fa2cd6153a0a530e7d237c5b93edbeca995"
+    },
+    "checks": "从 17 个子类别按销售额降序恢复 Hue Circle，独立检查高亮表和饼图每一个颜色，复核 Top N 从 1 到 17 的销售额和占比。",
+    "observations": "Top 5 切至 Top 6 再切回，合计从 $1,292,678 变为 $1,481,917 后恢复。",
+    "source_sha256": {
+      "build_replication.py": "7236bef410c0d499e4256827e83a5d512ecbef62f16f4ef4f1ee3e3764c54910",
+      "verify_replication.py": "6f185559fbbc0efdbc1acac2d2f3bd903b004990a264e430f424553215ca33eb",
+      "inputs/source-lock.json": "24a649153e35110951b5782fc7ea9d76188bc4cb9f585e468c1471c4bcce4923"
+    }
+  },
+  {
+    "key": "2021-W42",
+    "case_id": "wow-2021-ww42-can-you-use-set-actions-to-create-a-reference-date-range",
+    "wordpress_post_id": 6095,
+    "challenge": "https://www.workout-wednesday.com/2021w42tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "884cca945ad49f591c47a545833d52bf4325d395699714047d010591dbf8d8d5",
+    "cloud": [
+      {
+        "png": "c9aa3225e8b00173b6ca5841baaa53cc94b97063f84691fc9ef89a64b1daf6cb",
+        "csv": "95d8062c3cf9aa4f0a0c860d5490e4f76ae097d9c7360fa8ba503b6367362de4",
+        "repeat": "c9aa3225e8b00173b6ca5841baaa53cc94b97063f84691fc9ef89a64b1daf6cb"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "f4d4df9869cc3ce082db1144d37bd64df98965f6a8d4585610e477ea297dccbc",
+      "web-drag.png": "6b09519c2d1c977a764ad16b124c4c6ca15835c0e260a3fde343b3ece3845d6f",
+      "web-singleview.png": "04f9626937e72a16495e98df82bad7ae43438aa8a084f846c06ee2ff0550c9d4",
+      "web-after.png": "e347044f59c0462982dc49fc7273b5d7cfc788247d2a0daba7c244f2d46ac5fc"
+    },
+    "checks": "按照题面仅用集合动作实现连续日期范围。移除未经验证的 Ctrl 非连续多选说明，验证区间、清空和换选。",
+    "observations": "框选连续月份得 $517,971.27，改选单月得 $96,999.04，清除后保留最近一次选择。核对环图、地图和前三州。",
+    "source_sha256": {
+      "build_replication.py": "3f620342fe5c3871a0b742e2d64c308879f64c57e9812012985abfa5d651d23e",
+      "verify_replication.py": "d0bd1b076693350bd1a259233a6f31882c6b1bcff99c21faebf57947ceaa75c5",
+      "inputs/source-lock.json": "aa91750f9a96ebce2a572147b5af5177f0fadd8e12e49288cde5338489e78803",
+      "formula_oracle.py": "d2bf36d23fb29a9efd07c95861056fd4b66cf13de13587427cbb82b90a6a58c2"
+    }
+  },
+  {
+    "key": "2021-W43",
+    "case_id": "wow-2021-ww43-filtering-table-calcs",
+    "wordpress_post_id": 6176,
+    "challenge": "https://www.workout-wednesday.com/wow2021w43tab/",
+    "batch": "rebuild",
+    "scope": "web_authoring_waived",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "a0d39ff9645a5f6dd781508b0b5a465ba542635a9ef577d9279a8bba2706256a",
+    "cloud": [
+      {
+        "png": "0268f4ee11f7f3cf9b8386c198768a0e10b9f92a934014f8b003d36bce370b38",
+        "csv": "8e41641fd2dfe556ef485e2bacf97f550730d42265f913c808f3fdf8df68763b",
+        "repeat": "0268f4ee11f7f3cf9b8386c198768a0e10b9f92a934014f8b003d36bce370b38"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "54772ee05271d314319e32193d6f44b31d7118b276289a2e50ccb9c67667fc5f",
+      "web-drag.png": "7514ba6f6c9d20adbde298967ac3e57ef3225d6a4767ca9ae113039f5987a762",
+      "web-end.png": "c7ef26b25e615f7339873e73dd3642765077f4a7a741414dab089837f8bab852",
+      "web-phonebar.png": "df1db9057d8a8ba5f91c1b3e561d59c8c14076ad7409397e2de06ae300867005",
+      "web-phonetrend.png": "6db1a800f90b91321bbc0624864faf77f9e11b1d55de5e4e93d4c07b78be5269",
+      "web-totals.png": "069e647372debae4ed392e178b87389c2a8c587d30a4e10a107c3dbcfc57682f"
+    },
+    "checks": "本地核对滚动均值、类别和日期筛选。",
+    "observations": "确认折线框选、复位和 Phones 筛选。只做 Python 复刻及 Cloud 验证，按要求豁免 Tableau Public 网页创作，未公开发布。",
+    "source_sha256": {
+      "build_replication.py": "1f2abb0c2e379358fddd62cce500bf0ff7447458c8c46c8827ade968fca4367c",
+      "verify_replication.py": "b71e6be97cc226422b53e3889d56be2720c2142a7f7eedd25ab813b36f091f0c",
+      "inputs/source-lock.json": "6a7d78e110f69a3a975595bf3af19b4ae897ea2eea2c4255f90ed0aea2fae4ca"
+    }
+  },
+  {
+    "key": "2021-W44",
+    "case_id": "wow-2021-ww44-can-you-show-the-top-and-bottom-profit-performers-for-the-selected-time-period",
+    "wordpress_post_id": 6208,
+    "challenge": "https://www.workout-wednesday.com/wow2021w44tab/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "07a9dd44a79f541786843f19f120f6dedad1e7a276ee6d5c4a1fea80e1af70dd",
+    "cloud": [
+      {
+        "png": "e7c31c87feb216f99d96ed49c59e3864746d139dc80e134aa6108e78ce2e9717",
+        "csv": "9d04c3f3b092becf20851c69ed13ef2cce4044a08475b643b65b0c905824427c",
+        "repeat": "e7c31c87feb216f99d96ed49c59e3864746d139dc80e134aa6108e78ce2e9717"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-again.png": "c613ae9f785c8fd6ebfb6d47507e304c42b68c44f4f31e931ea969ed1df66daf",
+      "web-base.png": "da6157aac96e855eeeeb7c1fd252850079da34cecd3e1ffd26993236ee06c1cb",
+      "web-mon.png": "5dcc644679ad92612ca125fb9ea44a6665efee8664a1a764f20e005470359f96",
+      "web-mTop.png": "25078c75c234af6374d73e2b488e591da1ea68c45dfe4f87f76b55dfc727b083",
+      "web-qTop.png": "2d517434dbf8f35c6563852fba51ea87400702059b1e1af47a3c8564ae78c04c",
+      "web-quarter.png": "d60d036142a0896015650ffe3ae533a8a544c5dcddc7206009f0ee14528eff0e",
+      "web-year.png": "1a75f875e956e159180770d0427c1f76f9de6a803d71192f7ce30991fbd75812",
+      "web-yTop.png": "e31c53f5621391f35b67aa3c445a6cea0d01aa8f83572ff5e79777ed8c4436c5"
+    },
+    "checks": "700×800，两表，以 2021-12-30 为锚点。Cloud 导出月、季、年利润分别为 8,483.35、27,448.73、93,439.27。当前构建含原生参数动作和首尾两组各五项的着色。",
+    "observations": "依次点击月、年、季、月，观察到利润榜、前后五名及条形标签切换，图内悬停无提示。月、年、季利润分别约为 8,483、93,439、27,449。"
+  },
+  {
+    "key": "2021-W45",
+    "case_id": "wow-2021-ww45-customer-purchasing-habits-rfm-analysis",
+    "wordpress_post_id": 6315,
+    "challenge": "https://www.workout-wednesday.com/2021w45tab/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "ecfec6718a164424800d0c2d73be80419db627e756f63805a1f2a785ae377329",
+    "cloud": [
+      {
+        "png": "44ab0c87227f88b275f4c7d6f2924f3c4dd66c9a5a362c611f8d2443521f6699",
+        "csv": "091027adacfb2cc2d477b48fcb06027c4bcce58c7dabb71df2aaf74f64763100",
+        "repeat": "44ab0c87227f88b275f4c7d6f2924f3c4dd66c9a5a362c611f8d2443521f6699"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "21976384e500e2470858d2e2eef2e6f769774909e422529373a4d798e443fd14",
+      "web-change.png": "5e6c78c82986302c7563603a1be2545744099d9b2d27b50655c3723ca45c31b9",
+      "web-close.png": "c9483a0c6dd472387f061c51b2d723be99aa0fbfb9c7a26c533bb588fa0a555b",
+      "web-days.png": "4f2807c1fde9e3f634ffaa4e60360e9e4835b2d209120b091edff1a0be03c5ee",
+      "web-daysBack.png": "d2d51e26f24359c2f8cdd2405f75e4f9521bfafb053b11d5a7709227f04dd581",
+      "web-help.png": "5e8732a8470c18af6916fef64ba98427626b49a92fd7150cf45a957194fe7934",
+      "web-hover.png": "6d0a8b7b899633af2b4a448bb6d6ba4b096fe746ad287e84173039e4c8a1c222",
+      "web-menu.png": "1c2ce339796bd33b1cd8fb0c4024be32d3a2c099cd8b6a8534e96babe733e7c6",
+      "web-minus.png": "762384923cdcb298d77918e8810dc81bfd8bcd5f8e9dae63cdc71217371dedb0",
+      "web-move.png": "5e6c78c82986302c7563603a1be2545744099d9b2d27b50655c3723ca45c31b9",
+      "web-newQty.png": "562748f61ca7ae158b36b30ddefb13132f9bc0f5c22a0d8e83761417c5df86d1",
+      "web-options.png": "6499d25fe8e09c30c7ad971c8f5671e9a378b538f2b16d68209b89e19f7b84ae",
+      "web-orders.png": "32239b1d386fc88a9c25dec58b4b58b56e323374b9ad23182e0defb2c41bc6d0",
+      "web-plus.png": "bbd9c4d41c3bd3d277a5b362628ab01ee576122a80fc7d4b9e0806774e4cfb39",
+      "web-products.png": "40f7eb40265b428b842492ad589253f1f13345860ec57db3e6784982b10344dd",
+      "web-qty.png": "ed9e524bab445b46932feb44b517c8cc9cf0ec8836d46b40b249a34f16123dcf",
+      "web-resetR.png": "1c2ce339796bd33b1cd8fb0c4024be32d3a2c099cd8b6a8534e96babe733e7c6",
+      "web-right.png": "5e6c78c82986302c7563603a1be2545744099d9b2d27b50655c3723ca45c31b9",
+      "web-sortOrder.png": "5416f5136adc473b916a45afd37e691376ec8fe5a39151e89acfa7eb19e36aff",
+      "web-sortQty.png": "169eaef242dabce1ce7971f782688b7ade91e8fef6713b85e08ee544773aedb9",
+      "web-sortValue.png": "3fcaed4744f71d76588ba939128f35cdd26e3c319e4fda1edd3a2d0048d84e3a",
+      "web-threshold.png": "1dcb18aea481733d6703c099426335cece0091863b70c2ff957af929b17862db"
+    },
+    "checks": "1600×900，9,994 行和 793 位客户。用 2022-01-01 作基准，5 种排序、活跃阈值和产品排名已配置，既有三组产品导出各 10、10、6 行。",
+    "observations": "实测最近购买升序和其余四种降序、阈值 90→91→90，首行数量提示 63 件、18 种，切换收入排序后 50 件、15 种。检查商品明细浮窗。"
+  },
+  {
+    "key": "2021-W46",
+    "case_id": "wow-2021-ww46-can-you-recreate-this-difference-chart",
+    "wordpress_post_id": 6339,
+    "challenge": "https://www.workout-wednesday.com/2021w46/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "576d7df325bf48b89696eb2b5628b05fa0ec9599a3faba554efb704271d3edf0",
+    "cloud": [
+      {
+        "png": "ce3ad7a113ff9bfd94dc7a4715aeaa474eebcf4940bcaf2f3176db8ed44e9185",
+        "csv": "000d9d3a29f0c1e031a03c38baecc1be6da2ba845529e6ea8689a4db7b1835a9",
+        "repeat": "ce3ad7a113ff9bfd94dc7a4715aeaa474eebcf4940bcaf2f3176db8ed44e9185"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "4ccfb25547db752955110941ad2e2912f3343c4f48165c9b7a1b7e52e1625c9d",
+      "web-cons.png": "4ccfb25547db752955110941ad2e2912f3343c4f48165c9b7a1b7e52e1625c9d",
+      "web-cons20.png": "7d447568b691e7c7745ed2da4fa536acdae28d7bed356dd7113c37641e992d28",
+      "web-consumer.png": "620d9d98f15203ac5e79c8bfabee13a24ec0d1997e46df50ecf5b81715effbf4",
+      "web-corp.png": "4ccfb25547db752955110941ad2e2912f3343c4f48165c9b7a1b7e52e1625c9d",
+      "web-corporate.png": "6146cb8a9b9cedc434696877afd97f91fa6288fe2518598638920930fa32934b",
+      "web-difB.png": "e6f2422a231127d602d1a72685137be407a4c8d6f1df0dc39d1da73a717da786",
+      "web-difC.png": "b67268454836dc23139c0f9dfdf9413c8e5f20fb39c60118ff53a2b332130b53",
+      "web-diff.png": "4ccfb25547db752955110941ad2e2912f3343c4f48165c9b7a1b7e52e1625c9d",
+      "web-gain.png": "4ccfb25547db752955110941ad2e2912f3343c4f48165c9b7a1b7e52e1625c9d",
+      "web-reset.png": "4ccfb25547db752955110941ad2e2912f3343c4f48165c9b7a1b7e52e1625c9d"
+    },
+    "checks": "800×400 单表，7 个计算字段，年份取最大订单日期和上一年。当前工作簿 576d7df325 已有对应 Desktop 与 Cloud 回执，应优先使用这一版。",
+    "observations": "悬停家具两组柱和差额标记，Consumer 为 100,361 到 110,218，增加 9,857，Corporate 为 77,261 到 60,697，下降 16,564。9 组销售复核及 15 项反例检查通过。"
+  },
+  {
+    "key": "2021-W47",
+    "case_id": "wow-2021-ww47-thanksgiving-day-nfl-games",
+    "wordpress_post_id": 6423,
+    "challenge": "https://www.workout-wednesday.com/2021w47tab/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "e1d36ecd1c04c583c86f7f53c1aadbc495d87ed3dd8cc5731b56f45ee88b52a4",
+    "cloud": [
+      {
+        "png": "ae2ccef2f7395b2246ed7edaa9446c2f603f52c956f8f98ec93071749ffe74c6",
+        "csv": "63b3dbbed3ba8327a7b64ffb0cf359240b79731d6c42ecc2fdb91777dda0abc0",
+        "repeat": "ae2ccef2f7395b2246ed7edaa9446c2f603f52c956f8f98ec93071749ffe74c6"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "702741eec2120e314204b1a3fd7d6ead623a049214d9fdcba454a8c0b36d4d55",
+      "web-clear.png": "57fb1e15530b0b99aaa8c53089baf0bac6809e99fd698d2a18e945361287cdd6",
+      "web-cowboys.png": "57a0c7235ab67fe7f94c41993ed6a3a433887cf931866251ac8ab5be8379665b",
+      "web-d2.png": "cfbdce994f0aeddebdf18dd6782cac6929d541044048c8601fe2ec5f06166735",
+      "web-dallas.png": "737cd1c303a3c5047b5b1b940ddeb5364fb42330d64576eda740f4836c88597f",
+      "web-deselect.png": "6d3e3e747188df3e78fcaba496b1e7225fdae1dd409f72e113b11c820c4b6d52",
+      "web-detroit.png": "57fb1e15530b0b99aaa8c53089baf0bac6809e99fd698d2a18e945361287cdd6",
+      "web-detroit2.png": "f24a9f0bb38a9c8c55036832da924399a0467d050997b360ff0a124ffa591cdb",
+      "web-loss.png": "98593a0600730e369715bf21a15cacdecea483e193433e3ac81212d8dc7ac3a1",
+      "web-pick.png": "9439bc5a8130982fd8bc10ce99fe38ef5c220781bb512bc755e258fb33603bd7",
+      "web-pole.png": "810276054b23e81f765dd7169c6a68d43b9ecdb040aeacef597f82883c0ded87"
+    },
+    "checks": "单表 1200×800。100 场比赛、102 个球队年，按年累加净胜场。Dallas 49 场 28胜21负0平，Detroit 51 场 24胜27负0平。作者数据表的累计列与原始赛果冲突，采用题面净胜场口径。",
+    "observations": "1970 Dallas 主场 16 比 3 取胜。实测圆点、线杆、累计区域、选中与清空，2020 年 Dallas 净胜 7 场，Detroit 净负 3 场。"
+  },
+  {
+    "key": "2024-W09",
+    "case_id": "wow-2024-ww09-can-you-create-these-kpi-cards",
+    "wordpress_post_id": 15883,
+    "challenge": "https://www.workout-wednesday.com/2024w9tab/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "1d82586adcbed86073f38324c13e00c562f09f15dd840d20273db05b44c97bdd",
+    "cloud": [
+      {
+        "png": "b632e229cb27b06409e3ed8acff1822b92c1777355cff38faa43662f11392646",
+        "csv": "7259d1d0ba8f57f75207f9613d89f6404d39b08a0a679331811beb29335c59b8",
+        "repeat": "b632e229cb27b06409e3ed8acff1822b92c1777355cff38faa43662f11392646"
+      }
+    ],
+    "screenshots_sha256": {
+      "prior-00-clean.png": "456a7645a531a94f8c2328fc65f34cfb5c589f9a55474f11be9f072e503d9a98",
+      "prior-01-sales.png": "8e222ed81121599e3769208f2603967e64b241d6d1589e13fa20308cbc2da54a",
+      "prior-02-profit.png": "76b1d341b034e67c293903c78ee1f02ba08769c12c5a605284692ae0b227de6e",
+      "prior-03-quantity.png": "21266f15bbde338a9dff1da84ba760d84ad61dda418ee4555634386aa235cca8",
+      "prior-04-p10.png": "ae2a3616ba1f4b4adfea76f756c97a09e68b04659699e03301ba4a099246a85c",
+      "prior-05-p1.png": "27ab63093b2bb7e4388de911c99e39bcd7600abe6e069c8cbedaf21acbc5a3c1",
+      "prior-06-one.png": "7b7e0be40bca60de2dffdb1a432a37b9d7ab1829e25b95625eb97e608fa1ef1d",
+      "prior-07-default.png": "d7afd5cf7d67d1f208222e2ad70e6a5ecbb9b145daea07bd22918095f51688a1",
+      "web-base.png": "3fbc68b232dedaa5e81df4c468620ccc8de04cd53b6ec7cb6297ab2c9ba23921",
+      "web-profit.png": "1afcfb06c468f396f05c94788bffb0ded7c167fa37ea3934245d572571749acc",
+      "web-qty.png": "d18fb7bdf0150f74d3b44dc949e94c98899a56a6e613d4eb6e718b756892d4dd",
+      "web-sales.png": "e323453798d1ffef5f0d72107e7fe30b7b41a3ff4be5e3c836ad45fc7251fad1"
+    },
+    "checks": "600×300，仪表板有三张原生指标卡，另有两张独立对账表。锁定数据含 12 期。已有同版网页 8 张截图，三卡提示和 P12→P10→P1→P12 均有记录。",
+    "observations": "本轮悬停三张卡，均返回 P12 与 P11 对照。 三张卡分别悬停均显示完整比较。P12 销售 85,175，利润 8,656，数量 1,820。P10 与 P9 比较，P1 三卡均显示 No prior period，切回 P12 后数值复原。"
+  },
+  {
+    "key": "2024-W11",
+    "case_id": "wow-2024-ww11-can-you-filter-a-small-multiples-chart",
+    "wordpress_post_id": 16091,
+    "challenge": "https://www.workout-wednesday.com/2024w11tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "452f90422e913bc95be9b574c2849632a4558c7ff8ccc04861da2e72d224927b",
+    "cloud": [
+      {
+        "png": "f45cb0fab914ceda7f111b443620d653c48c3b0e3a81929ed203762e4d4e1d82",
+        "csv": "131b74f7b7531a39260935e1c83565f91b169a12ee25c24b3d64bfec41d9c12b",
+        "repeat": "f45cb0fab914ceda7f111b443620d653c48c3b0e3a81929ed203762e4d4e1d82"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "9b523f4b10e015c507140e019c4ee7076f01a1258da26ec0d5e22573de67e1dc",
+      "web-all.png": "cb37d139e5c79fe33076a382b28c465d7241d336cb46d4e03e1fd7f90fba929f",
+      "web-other.png": "16eb2f5f43c1b904cf60d3813efa36303fe365ddbbb1fc231aa99e4f726ca5c8",
+      "web-reset.png": "0bf16d598dba84c80f4e72a7d267332c152a2ca32a41b26005e4dd4e9de0b5e6",
+      "web-point3.png": "653e5f80d3cb2f7c1a1e7ae807ce6f7d92fd83feca4f5e4ed11373eee9a63b83"
+    },
+    "checks": "按原题保留唯一工作表，用 3 列布局、每行 242 像素和居中州名确保选择切换后仍可读。逐项复核 49 个州、784 个州季度和 186 个补零，默认 9 个紧急州、非紧急 40 州。",
+    "observations": "切换 Urgent、All、Non-Urgent 后复位。明尼苏达州 2020 年二季度销售 $44,093.80，阈值 $26,191.22。",
+    "source_sha256": {
+      "build_replication.py": "0198e19dfe567e6e6dffc0ccccdbf4b8b3b39de645eca54607b32a0d7f5ff8fb",
+      "verify_replication.py": "bb9288fd04fa3de5c46499eea1a4c50f9c9b0927af68edb9165a955c71ee739f",
+      "inputs/source-lock.json": "08a564b5084472d1412ec1277efcdba3cf27bc30260b10876568f26dfda0280b"
+    }
+  },
+  {
+    "key": "2024-W32",
+    "case_id": "wow-2024-ww32-can-you-compare-an-olympic-medallist-s-age-to-a-user-s-age",
+    "wordpress_post_id": 17404,
+    "challenge": "https://www.workout-wednesday.com/2024w32tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "3e6cacb40e7c6d78466d0bb7e76107aa8d07eec80785ae4491b4ee3e1dcf4eb8",
+    "cloud": [
+      {
+        "png": "176e8b91b5ac001c234ee5f7cb5ecf05a59d5772ac32f0732038661bd1edb338",
+        "csv": "7f8bc812decd640dd6d148706098f847dcae279396ecc2809a3531a69140d815",
+        "repeat": "176e8b91b5ac001c234ee5f7cb5ecf05a59d5772ac32f0732038661bd1edb338"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "590b3b1dfc0f08ca6fd4987db8f92f9562b51d268b0b46e8bab528f1b258e7a5",
+      "web-bronze3.png": "32a886fa7a5c0c83d7c5a8d95dfe9aa0f6e02b17a0b3aea2160a124eb5dffe0a",
+      "web-gold2.png": "1facd7eeda1a244c17e9ed9c3071f7e3c3358537481b20f8340b803ecdc59bd0",
+      "web-silver2.png": "1197f5f097b402f46a5082097407867715e70fdef77c6a820cea2c72677b1476",
+      "web-changed2.png": "5e8bdba28105643c50b771cba81bd84f91a6f30c8cbdb92dd76515a2d23c2fda",
+      "web-original.png": "046b3c279d483708b596a6123ffbecd6d4d6f835767596a47d7fd53f5cd386f9"
+    },
+    "checks": "七个分区均直接引用颜色编码的 Medal 与明细 Olympic Year，绕开未绑定的三个条件字段，核验 210 个分项统计及年龄阈值 41、42、43、73。",
+    "observations": "验证三种奖牌提示及年龄门槛，42 岁、25 岁、复位分别为 542、13,125、542 人。Cloud 默认 CSV 仅覆盖首张表。",
+    "source_sha256": {
+      "build_replication.py": "c28b047cb75c498e3309236092e64662f8b8d021c475f592c304e0272f03d565",
+      "verify_replication.py": "84ddc2ab08c32254fcc6dfc858a67d640e74d86bec2fc4513197bf96a7f10219",
+      "inputs/source-lock.json": "49a6609713d16cf68a43de894e606c4fc7e129cd8ef1ab82a1816d0639cad9ae"
+    }
+  },
+  {
+    "key": "2024-W35",
+    "case_id": "wow-2024-ww35-advanced-parameter-set-action",
+    "wordpress_post_id": 17614,
+    "challenge": "https://www.workout-wednesday.com/2024w35tab/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "5e23c8618da46ba7fea2d649de8fbd4fe1d910292d575ac4285ad96ad73a9b07",
+    "cloud": [
+      {
+        "png": "c6f5643b0296b5008b19d991772275f10e5cfb80d53df73befa766d21262454a",
+        "csv": "c0e9aa76b2dbd673922013ae6a2cc9788b460439c16ce75e0423edf4c2d40fbe",
+        "repeat": "c6f5643b0296b5008b19d991772275f10e5cfb80d53df73befa766d21262454a"
+      }
+    ],
+    "screenshots_sha256": {
+      "prior-00-full.png": "4429e34530f5fca8d6bc18bf031bedc25d34e47cb056966450efe9b2c3ac714f",
+      "prior-01-phones.png": "fa2ac0612d7dcfcdcc1875174527eab1a15e9dbf801cf46f1d40027345ed9a34",
+      "prior-02-paper.png": "46b3be2e7c8cbd4fa2ea6d2849bcb0f5d16de2153930d4461b803f62e7717847",
+      "prior-03-clear.png": "93ca730fa9657218a5aaf44866899104147bbdcb03c830a0ac102a975384d4d7",
+      "prior-04-year21.png": "061a05eed347f8a063415e1d14435aa091c408a7cb8baf8ea1bfd892e6ebca55",
+      "prior-05-2022.png": "8285b2cb0ca65e4080b2c25be4c73416bec089b97bd8be6ff0cc40b421f81d8c",
+      "prior-06-2023.png": "b95c8e57a14a06b291a8690c1998fef0744053531d0935f3991ce9d1be0dd82a",
+      "prior-07-2024.png": "d5472c42ff124331f68a64653663e3c614e52b47f0d2150ea614182b5d375510",
+      "prior-08-manual.png": "96f987884339a5f0c7c26cacc9affb5f39bb96c611a727d6e380f85922de0afd",
+      "prior-09-rank.png": "a2134b39de8817b01dfb11660cb241383ebc8eecfab3b81e1c4363b83cff4424",
+      "prior-10-toolbar.png": "4429e34530f5fca8d6bc18bf031bedc25d34e47cb056966450efe9b2c3ac714f",
+      "prior-11-combined.png": "196158be92eea0d0219704f40e51296983c68ac1421cf368d53108918d62d1d2",
+      "prior-12-combined-reset.png": "27204016f8c6eb72f596665f9b77449426489f3dce1f3f37ea55bf691c1bd585",
+      "web-base.png": "5f668d6415927abee7e54c5359fb6e91363ae4f0237c9b0f9fac392ed0aaa3c9",
+      "web-empty.png": "43cecb143d9a1cd5a629177bfc71b3cd16f1ddb9954ebc1f17040a53fa30c9be",
+      "web-paper.png": "40f82d6895e8cfdca87369d966ba59d695f01b0192ce480de2100debb6d5fce7",
+      "web-phones.png": "813aeae3cd029ffa4331a668a5fc43a81e6121ff8ad894b67c1c0c12a5c91ce4"
+    },
+    "checks": "900×700 单表，2021 至 2024 年按销售额排序。现有同版网页 13 张截图，Phones、Paper 均同时出现在置顶和原位，换年零点保持对齐。曾有一次工具栏恢复未生效，重新打开后两次恢复成功。",
+    "observations": "本轮实测 Phones、Paper 两次选中和空白清除。 Phones、Paper 均在顶部增加对照并保留原排名。清空选区后保留 Paper。2021 至 2024 柱起点相同，Paper 分别为 $15,322、$15,316、$20,729、$28,174。首次工具栏恢复后仍显示 Paper 和 2021，手动切回。重新打开后单独选中 Phones 及 Paper 加 2021 两次恢复均回到 Furnishings 和 2024。"
+  },
+  {
+    "key": "2024-W37",
+    "case_id": "wow-2024-ww37-paris-olympics-2024-what-medals-did-each-country-win-each-day",
+    "wordpress_post_id": 17656,
+    "challenge": "https://www.workout-wednesday.com/2024w37tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "453644538c4f0895628cbca6d70ac03963b86f9f4525fd21891ee7d745ee6032",
+    "cloud": [
+      {
+        "png": "de05668a13a5e039a512bf654090c05eb0bcf984dcb42a6f4f679a71414482f1",
+        "csv": "0d8fa21143469c30a786a49b493b7c0b3946b9110a96144fbdceb5042e4466a0",
+        "repeat": "de05668a13a5e039a512bf654090c05eb0bcf984dcb42a6f4f679a71414482f1"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "daf7b0427307b91ef13a61b577ed20f30e83134e04790a3586ca631d69c79f39",
+      "web-gold.png": "45abd3edb9c2aace1f7e6f56f71e58c1a34c1fcfca8b5ca61838bd4d1652a16b",
+      "web-silver.png": "0e265c21f35f6b56e7304457b393ef339117aed044fafb14a991bf33438f373a",
+      "web-bronze.png": "56ada55a23f801b8b4a39ac1212e8817e878d2ec0cd05f0406188391b26e7ea9",
+      "web-next.png": "05720eb6f82fd25c11c3ca3c48e235e654582d5dabc4cb518cef6349bc9cd20f"
+    },
+    "checks": "英国第 1、7 日团体标记改为运动员字段和备注之间强制换行，两层提示均校验。34 个图标与原始 ID 日计数复算通过。",
+    "observations": "核对英国三种奖牌，国家筛选切换至阿尔及利亚。",
+    "source_sha256": {
+      "build_replication.py": "a51d4171105dae62efa523cf12fa86a77481fa79e934c054d02ecf8615911db2",
+      "verify_replication.py": "4d22d201ac463aecac5203cf7210c10f153c2d7f9aa9baaed6f1f4629763aa9a",
+      "inputs/source-lock.json": "2bf55c1132999b0a82d7affacea9364f7b21bea969d2986bf955e564c5c073df"
+    }
+  },
+  {
+    "key": "2025-W30",
+    "case_id": "wow-2025-ww30-highlight-a-treemap",
+    "wordpress_post_id": 14664,
+    "challenge": "https://www.workout-wednesday.com/2017w12tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "1f8b8167c97dd27aefcd3c38c39995f318ee3a0dd6be738d52c5a5f0e93e323b",
+    "cloud": [
+      {
+        "png": "a4beb0b9fa4288c9013701073e6af30ced7a490e974f390b1ec63d5f93ddd209",
+        "csv": "d255ce4bad9eba4d753a12e58558bb5cdb3aa8f66458eeec71ee5847142a9852",
+        "repeat": "a4beb0b9fa4288c9013701073e6af30ced7a490e974f390b1ec63d5f93ddd209"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "f857a4d4f58813b2949fee86dd720125de5c3852203e7cd188d57639832fafcd",
+      "web-phones.png": "85c77f5943f88fde54ab1c032537f71396b17c0fff6db99c5226ab138ad91a9b",
+      "web-paper.png": "344db6acd01147e2ac1778fb80f48d067859f8dae7da33e0f64f8d7adce619b4",
+      "web-back.png": "318549d652e9729c2a71bb7aee9f76d01edd9f05495a678c7f67b0d36144dc29"
+    },
+    "checks": "使用指定的 Superstore 2023 CSV，独立复算全部 9,994 行、17 子类、3 个高亮动作。",
+    "observations": "依次选中 Phones、Storage 和 Tables，检查橙色块及金额。原清单中的 2025 W30 对应官网 2017 W12。",
+    "source_sha256": {
+      "build_replication.py": "af9b6281874bbe59fa0b5a919d4e76adcad723048518d7515c3c11ed4615fa5c",
+      "verify_replication.py": "8beafa2e0e6916b828b129aaf27a7a145fe5f95aee10226baaeecfa7fcffbfa3",
+      "inputs/source-lock.json": "0eab38545c3cef1f21a6e77e1c169cc8fc94f4c6084815585c78ea484b3ba690"
+    }
+  },
+  {
+    "key": "2026-W22",
+    "case_id": "wow-2026-ww22-super-bowl-performance-gantt",
+    "wordpress_post_id": 21987,
+    "challenge": "https://www.workout-wednesday.com/2026w32tab/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "98602f7f59ca1d6c32cf6797ad1ab103856725239793052a2d0a34139bde9fa7",
+    "cloud": [
+      {
+        "png": "20a12b997894ef92f07062c63965bdee61864a876ba9c5544e5d89886aed0b4b",
+        "csv": "aee4f0db05d7e7859183a287f5da5cbc88cb1d857efb905a37131e108b8eec86",
+        "repeat": "20a12b997894ef92f07062c63965bdee61864a876ba9c5544e5d89886aed0b4b"
+      }
+    ],
+    "screenshots_sha256": {
+      "prior-00-under.png": "a3fb904d60f49f2b0d199464e658959c3021dc4e8eceaf28db41d1cd4cf9dcb7",
+      "prior-01-over.png": "c8350541f47f78b5ca6388bc6b5ddf3cd86758397e7e16dff0580be5d327c094",
+      "prior-02-delta.png": "dfc1e2b29a4d3e7ad239d18484765a8e64e4dbbd8c30d69aacc3ae53f6b02f2e",
+      "prior-03-plus.png": "d69f2e9883b401fcc75953bc5c06dee072be4743f8ce92e8fc9155854e9e0f59",
+      "prior-04-second.png": "525f30aa2abc4686d22a75096638d112eb917784bd53a8ffc5a97ed098148812",
+      "prior-05-first.png": "d378a7ea3e63c5e5053738c661d3500a59f285809b1cc1d13a9e525405aef731",
+      "web-base.png": "d53e495a7f5be6829d456f6ae6e764740c6d113c6b1d95b8d28f401ab4b068dd",
+      "web-left.png": "d53e495a7f5be6829d456f6ae6e764740c6d113c6b1d95b8d28f401ab4b068dd",
+      "web-right.png": "d53e495a7f5be6829d456f6ae6e764740c6d113c6b1d95b8d28f401ab4b068dd"
+    },
+    "checks": "官网标题为 W23，归档按作者文件标作 W22。950×1500，左侧甘特线与箭头、右侧以零为基线的差值条齐备。既有导出含 60 届，首届无盘口，其余 29 届超出、30 届低于盘口。",
+    "observations": "核对本次 Cloud 导出与网页渲染。 左右图联查，2019 总分 16 减 55.5 得 −39.50，2018 总分 74 减 49 得 +25。滚到底部，1968 显示 +4，1967 无线且无差额提示。"
+  },
+  {
+    "key": "2026-W25",
+    "case_id": "wow-2026-ww25-difference-from-selected-sales",
+    "wordpress_post_id": 22131,
+    "challenge": "https://www.workout-wednesday.com/2026w25tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "792e3dc029c1629dc245b3bd745fdf340037c3a183ef4811ebe7a5b9bffbfb96",
+    "cloud": [
+      {
+        "png": "9b0e0d9f6ff9b11d21a75aa6921cd8e2fafcf583bcedb1050081a87ea371d86b",
+        "csv": "785b89f967b5d9244c44f00d03596a0ee4a249a1fcac00d4b280b8e03b9e98e9",
+        "repeat": "9b0e0d9f6ff9b11d21a75aa6921cd8e2fafcf583bcedb1050081a87ea371d86b"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "9630517b5d7aca3e86e52d6eead8ea4bfb187c1b3f2b5b5b0a7b9e51ef196d02",
+      "web-initial.png": "9c8d47bfb77fd4ae79d65fe6e562f0c8f090c4ff85ab5da6699f25c54f97373b",
+      "web-fasteners.png": "ffe12abfac61874b1796e42bf9a67ac89041804cb3b39d1ef71aff94cc7764fb",
+      "web-noBase.png": "1cd76efdffdb062eb2f9d22164eaeab89fe6b6bfdea12f0eaa45ae1e1aba7c81",
+      "web-phonesbase.png": "f9cf8239080fb2c30caa4819985e2c87f66ad0daef2185fff9a5b7d81421083c",
+      "web-restored.png": "984807ff7ff9606ef95dc700cef43de37155bb9336df245d684ffc7226eca0cb"
+    },
+    "checks": "1000×800 两表，按 10194 条记录独立核对 17 个子类、17×18 组销售差额和 No Comparison 特殊选择。初始 Chairs 比 Copiers 多 £185,023，取消比较后为 £335,768。",
+    "observations": "对比基准切换、无基准及复位，Chairs 原值 £335,768，基准差 £185.02K。",
+    "source_sha256": {
+      "build_replication.py": "6ab7c94dc465df77737289578ebca1cb4612604ad5894bd68b3d8e328605b05a",
+      "verify_replication.py": "805d7650806228db84d112680688e701e23f4e5ce9682c8919a8fda97592b439",
+      "inputs/source-lock.json": "7fc1955ebec2ba65373472cbb1fffb8fa38a49012cc87ced8f50d915d11e39a8"
+    }
+  },
+  {
+    "key": "2026-W26",
+    "case_id": "wow-2026-ww26-drive-time-area",
+    "wordpress_post_id": 22161,
+    "challenge": "https://www.workout-wednesday.com/2026w26tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "32ef5f76b5db3fb73035547619be009fda409bb5a59e58ee3fe4b4f29a5954ab",
+    "cloud": [
+      {
+        "png": "21f83508befcac98d1a0398f255a11d18a8a0114be6b7ccd0febd6cfd59980d8",
+        "csv": "926ee7d3c33cf7608f7ab49a1e03175e1cea0ec899eb18be31c4377e7fad6608",
+        "repeat": "21f83508befcac98d1a0398f255a11d18a8a0114be6b7ccd0febd6cfd59980d8"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "42ab26c362bedc53b966f7eb573a58464d27bb5472c20b0393c1652dc241e6a7",
+      "web-station.png": "6569c329265d3695b7ae8438beee63146e7cc9d93ab045bf0eb0597823066975",
+      "web-store.png": "cc61ad5f69d1e39291a16f56e93e508e74c13eb7de6b0360ac3e0404029a8a22",
+      "web-tools.png": "f90be190a51f6066e4d5e8f8b9a5bf6af30b4a72d159dc4053f380e4d885bbe0",
+      "web-timearea.png": "2e307b705a25ea1d2b73111a68aa9f0d3c2db862985b1fe7650452ac062f530a",
+      "web-road.png": "a8a44c97046591eb61f965772a8548822cfb9f3058ae0bcdb3d19e659bc57c67",
+      "web-restored.png": "2e307b705a25ea1d2b73111a68aa9f0d3c2db862985b1fe7650452ac062f530a"
+    },
+    "checks": "两表 1000×800。按官方题目版式固定 DC 的 EPSG:3857 投影范围，独立校验 90 个门店 ID、89 个不同坐标、Union Station 和 10,194 行遮罩数据。移除对空间点的 SUM 错误提示，店名地址及橙色星标提示分别绑定，KPI 使用实际去重门店数和集合计数。",
+    "observations": "从 Union Station 使用道路等时圈拖选，90 家门店中选中 3 家，清除恢复 0。",
+    "source_sha256": {
+      "build_replication.py": "9d75a00e4426aab95b5888ad890f5e44977d97e4e2f9a8f4560ba3aee0004a82",
+      "verify_replication.py": "e7db3d06fb9c0ef941b7419acaf9af6ad9acb50a3b6addb2109a504762b461e7",
+      "inputs/source-lock.json": "7f79352b15b5864d0d2fa73756407a9d79ad5c65a013b527ea5e55f41adfa4ba"
+    }
+  },
+  {
+    "key": "2026-W28",
+    "case_id": "wow-2026-ww28-pareto-chart-coloured-backgrounds",
+    "wordpress_post_id": 22208,
+    "challenge": "https://www.workout-wednesday.com/2026w28tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "818435dbab7271b7ccc308b03307a92801979967d6af0f8256d404ef16200d19",
+    "cloud": [
+      {
+        "png": "bea1ba7cc6e996bbdfe50268fb01344b7c27b063387ff7711d7623fc6608d052",
+        "csv": "ca16b6838e207609a01e21c33fb61c3d008d818b6eae011b83b823d85dcb0e91",
+        "repeat": "bea1ba7cc6e996bbdfe50268fb01344b7c27b063387ff7711d7623fc6608d052"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "39085952b7bcf10a53e56ad75b61bb0a756d968210eb62abf9dd1cea3d9ae725",
+      "web-twenty.png": "2f8c3383c9e7cfa9ff5b6717e183c8b8de3d93a2d9b5f7e59f71d36faabc86fa",
+      "web-middle.png": "8af455bb05bfe542d5e80b0b70b1aab51d59cc58eaaaeba4665aa14eaccdcb99",
+      "web-eighty.png": "9f1c6f674eba2f4a8f091861cf86f4af4d682e3f3afaec61e4a9be13183afc1d",
+      "web-p20.png": "9d3be191bbe999b231c63e1054e9ccc9e474ce0fd724e3d71e4ac3ec3ba2e0e5",
+      "web-p80.png": "32a891cd3598d5202faff135cc59ec8dcb4086091431d7e0a36d67e5651d71c5"
+    },
+    "checks": "单表 1300×850，从两列原始数据按销售额降序构建 804 个累计点和原点。四条参考线、五段指定色带、两处原生标注。前 161 位合计占 48.5%，达到 80% 的 396 位占 49.3%。原作文本 48.6% 与其下载源按整数客户取 20% 向上取整的复算有 0.1 个百分点差异。",
+    "observations": "核对帕累托曲线阈值。前 161 位占 48.4794%，按数据展示 48.5%，原作手注为 48.6%。",
+    "source_sha256": {
+      "build_replication.py": "47a5ca9cd373a90b35bbb898916029698b75904ec70b225212a0e6d22dffd488",
+      "verify_replication.py": "8574d324d63320823b9b0f6cda740a275e52fae6e6a5d9d59bbdd54410738bab",
+      "inputs/source-lock.json": "8746a2ef9a1297a886a28a5f94ff7286a14d4cde167ea6dc32e3c8207c34081d"
+    }
+  },
+  {
+    "key": "2026-W30",
+    "case_id": "wow-2026-ww30-can-you-build-a-ladder-chart",
+    "wordpress_post_id": 22332,
+    "challenge": "https://www.workout-wednesday.com/2026w30tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "776444518b93743b1d3960003bace5cce499beb7c5d744fbdef57759561d6aee",
+    "cloud": [
+      {
+        "png": "6fecbfd8d2a4015e9f6d1e433d654a2640ad5ae7017be5ef7f9c5c04d1d8b3c2",
+        "csv": "0f02c9076130fa3f040ae6e98ff7615ef050243df42e94010686534ceff5fd62",
+        "repeat": "6fecbfd8d2a4015e9f6d1e433d654a2640ad5ae7017be5ef7f9c5c04d1d8b3c2"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "32f7c61a8c80817c40e34cc40caa4153c9ece50c5fdf4ae2ee6cabd22c244e01",
+      "web-events.png": "ccf3d5259c450ab8989c819030003ecebd6fcecd6a45a6d2bcdd81e983c1b43e",
+      "web-selected.png": "efa084f6481046cb433284dd25f5f9827f47ec81592aa73c83d0ec2d6905765d",
+      "web-grass.png": "f736aedc600d491e8871b1020b17e57073974af05b87f94853d982aa14712e16",
+      "web-last.png": "99999dfb991e0156b12c99ba8ecefb9100dd15d78e68d09ca8483b0ec0b7c516",
+      "web-firstpoint.png": "4fdd2c497b32ddb79e4c726fb1fefc3671ae95778c22bb0b66c4249085d5fa53",
+      "web-champion.png": "ee3926b5cf40f6f03ed244ce107587fdc7d717c64d875b41129689da07d8da4c"
+    },
+    "checks": "核对 565 场原始比赛、535 场有效比赛、160 项赛事、1,600 个阶梯格，逐轮校验冠军、排名和比分。",
+    "observations": "全部 160 项赛事 535 场，切换到 28 项大满贯，再筛至草地 7 项 32 场 27 胜 2 冠。温网提示含 7 场倒序记录。",
+    "source_sha256": {
+      "build_replication.py": "b83ec862c926720882f77563722580c5954a1e5d6a76e54d9af8887e6573eba0",
+      "verify_replication.py": "669be2697f60451573c946f6a4f3ea91b01224b8bcbc53d6c450293176b3afe4",
+      "inputs/source-lock.json": "f25294b78185faccd0530dd9daacc37f94e1912ce53760e4a9002504e87da3e0"
+    }
+  },
+  {
+    "key": "2026-W32",
+    "case_id": "wow-2026-ww32-can-you-use-sets-to-highlight-top-and-bottom-performing-states-cities",
+    "wordpress_post_id": 22440,
+    "challenge": "https://www.workout-wednesday.com/2026tabw32/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "026e022e6b15cb68ea21458ed7a69ca522d8c3c8329f9d7ca0772db532e91f3d",
+    "cloud": [
+      {
+        "png": "b9454fa789bad6a71d4420fbca3fe09d1f1425c56e37334d8ac2c859f3f23fbe",
+        "csv": "f564c01a9a5785964f47ffdb170b096d89570f1be971983298577db08c538a3c",
+        "repeat": "b9454fa789bad6a71d4420fbca3fe09d1f1425c56e37334d8ac2c859f3f23fbe"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "7a1d9c0b4cacf34c9f49d76f689ed7af7d3a76fb3fa62a1fdd88e77e3ea23471",
+      "web-ca.png": "5b59a7c12fe6bbd9ce1ed00bf79c7c0854b978e134581b4f3ec4f47ceb237f1f",
+      "web-la.png": "d9f60e10d27e0970fae683b6fdeaebc00e042af4dc4d2813af9f3eac1995298c",
+      "web-abilene.png": "54e90c3b759f6417281051e73a20a730e7303d9cd2aa12b60a955c30597cfb24",
+      "web-florida.png": "960a387c83e85017c325fa07988f3e650b89ae2ffa94f4753a51260888e3a6d1"
+    },
+    "checks": "1000×800 一张双层原生地图，六个原生集合驱动州和城市排名。逐行校验 10194 条数据，59 州和省、542 个城市名、616 个州城组合。加州销售额 $457,687.63，前五/后五/其他城市数 2/0/79。佛罗里达 0/3/33，萨省 $132.40。",
+    "observations": "核对 59 个州省、616 个城市组合的导出与网页提示，含洛杉矶星号及阿比林叉号。",
+    "source_sha256": {
+      "build_replication.py": "4bec8256d935fe9a026d00d5f728804d1ea993db344a611c2a8bff480a4adc22",
+      "verify_replication.py": "5a25edbdb23171a6e34c1938f71e920a0180afb8f13f186e497339203c88d7cb",
+      "inputs/source-lock.json": "45c4a4bd5690dd88307161da75233c3e4ec7ac6bfdb5e41eb8f57e0b172fffaf"
+    }
+  },
+  {
+    "key": "2026-W33",
+    "case_id": "wow-2026-ww33-can-you-visualise-a-common-starting-point",
+    "wordpress_post_id": 22492,
+    "challenge": "https://www.workout-wednesday.com/2026tabw33/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "0950098b597eba742b2e84a7af59a8841907eae67ae7de6a37cf86f85797c54e",
+    "cloud": [
+      {
+        "png": "d82c37f2e6026d515c60bdc48f19808c4244d70b3e00e119bbf6ba3889b8d3a6",
+        "csv": "8b5b20a3fe1714635415848ce5871dce653f19f94d448c291c7711cc0bd33e67",
+        "repeat": "d82c37f2e6026d515c60bdc48f19808c4244d70b3e00e119bbf6ba3889b8d3a6"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "0d0d70b658c0f153fbbf5404d33121a26d27ed64d8069a9d59df91d293ab5576",
+      "web-timeline.png": "658336c8ebf33c55547b8cf92ce5b2befc84256b3825e52d0d52fefa4ea7d1d4",
+      "web-producta.png": "9b67bb9b8123ba721cf2e96ebca3ec014c71e4d0f1925e0368fc9c2053b53677",
+      "web-producte.png": "4bae41e236044d92ac1a6ab00fcad093b0fe0421c98be3ec8c597141164595b4",
+      "web-back.png": "0d0d70b658c0f153fbbf5404d33121a26d27ed64d8069a9d59df91d293ab5576",
+      "web-point.png": "cedb47c9717a9a8704db35a68fd647ad353a857f2486409c87933a3a0818f9bf"
+    },
+    "checks": "1000×800 两个原生折线图，日期下拉控制动态区域。按星期日聚合 4475 条日订单记录，逐个验证 5 种产品各自首 52 周及截至 2026-08-15 的最近 52 个完整周，520 组日期、订单数和序号一致。",
+    "observations": "统一起点与实际日期互切。Product C 的 42,259 单在复位后保持一致。以最后完整周作为锚点。",
+    "source_sha256": {
+      "build_replication.py": "ee2e29c4a02e95dc577c000f657b48b6d6cf2fe1c9b710bb2a4091b32d238fc3",
+      "verify_replication.py": "3fb3cc132b0f79a83b1b96987c13acb24c73077ce2020574c6f57d45acd8e47f",
+      "inputs/source-lock.json": "a0840a2e03000bc701c2467b0247a4b4c9d9719de6f67b318108760fb0b76062"
+    }
+  },
+  {
+    "key": "2026-W36",
+    "case_id": "wow-2026-ww36-let-s-tell-a-story-with-map-layers",
+    "wordpress_post_id": 22581,
+    "challenge": "https://www.workout-wednesday.com/2026w36-tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "d60985287d882bfcaafd54bc703116df006241b956f0e8baa68c7c99a15d64ea",
+    "cloud": [
+      {
+        "png": "a1b71692d5b69f36466aeb648314a388dd641fc714d21dce8e6e446acfd7fcf6",
+        "csv": "42ad1036a8327e3b7875e8013e5813c681b66a5d8a77aed56dbb3fff18d934cb",
+        "repeat": "a1b71692d5b69f36466aeb648314a388dd641fc714d21dce8e6e446acfd7fcf6"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "48ba9d249940efd8ebac157bb2b8d97e75d36ca1c355ad43ae5dad18ff4270e4",
+      "web-home.png": "4fe9ea4db8440710905e51de0a3107fddc1dedb187ee03bcb42a6bc30526023a",
+      "web-deaths.png": "095e46e7dc43fccaaf1c722caa646ab24d0090cd59e55266bcd4cd8762889cf7",
+      "web-vents.png": "82c15bfdcb40c50e5876db15b5096ea057414d27cc2cad4add9b819b347a3b2e",
+      "web-pumps.png": "5c0263e687f45b4e1cbcf77cd7a5fe6ead2ab2f40afd159b539e08239f1b8f40",
+      "web-broad.png": "98d259a124aedb9271c7dfab47319ab5ace89a5e777150118ec952be3d8a14df",
+      "web-other.png": "3e0dcf55d50f3c1831f2cd3d9d3c6d3be9abadd654bc9a1ccd37ab6d70d65099",
+      "web-restore.png": "88ae2b00363494d3d6c12ba1f1311cc9057f9e71b61df03e12bf59230f29e6b3"
+    },
+    "checks": "三份原始 Hyper 分别绑定建筑、通风口和水泵，建筑按步骤分成位置和死亡数两个样式。逐行哈希核验 250 幢建筑、489 例死亡、325 个下水口、8 个水泵，定位 Broad St Pump。按作者设置红色死亡数色带、泵位星形和灰环，显示伦敦街道和街道名。",
+    "observations": "四步切换及复位。Broad St Pump 为真，Marlborough Mews Pump 为假。故事文字按数据改写。",
+    "source_sha256": {
+      "build_replication.py": "c3ed94c72bee57e427d1a0d525ea28fd3080d9038fd9cb591283104ee83bab77",
+      "verify_replication.py": "7901d7f8a24ba378e9ffdd01bb3f6511231ca981e40256b923701b17a1dea243",
+      "inputs/source-lock.json": "d6b54f4b10e0ca34bc75696c6a7cff6595d5f2275e0195f45718a090a7f8c72f"
+    }
+  },
+  {
+    "key": "2026-W38",
+    "case_id": "wow-2026-ww38-can-you-create-an-embedded-categorised-dashboard-portal",
+    "wordpress_post_id": 22784,
+    "challenge": "https://www.workout-wednesday.com/2026w38tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "dac85e80da3ba756b06872f082f9cc014c9216b6c4f955433d902678e55216a0",
+    "cloud": [
+      {
+        "png": "2b66c747ac6516bf0e419d50d1466fc39a58a671673bf04dd65d5bfbf60862de",
+        "csv": "19dbb8744a586c5aa53aeabe69365711399682c8b2d8cd9268b9db30eaaf5310",
+        "repeat": "2b66c747ac6516bf0e419d50d1466fc39a58a671673bf04dd65d5bfbf60862de"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "6e3fa851043c34da8167350fff58e5e8eeda2f3fdb10a4ca8a653c8b19a6e06c",
+      "web-bar.png": "04f64d56966538d92a693a39406b7a4851da10416776544273a46b9c36c8caac",
+      "web-map.png": "00f813dcbc0b1dfd6bd872c1ae10996954aabda8e2bd2afb4d8b0ba9af99b8fa",
+      "web-other.png": "d1ec603551b31b1622af33fc50a702c6c7f08df4713a3358d8876f006c5851a5",
+      "web-loaded.png": "d1ec603551b31b1622af33fc50a702c6c7f08df4713a3358d8876f006c5851a5"
+    },
+    "checks": "1500×900，三组 11 个唯一标题及原始地址均核对通过。无名网页对象与菜单横向平铺，实测同页内嵌 W33 → W11 → W05 → W33，选择后自动清空高亮。",
+    "observations": "同页内嵌视图从 2026 W33 切换至 2025 W11、2025 W05，再返回 W33。通过 iframe 地址及画面核对。",
+    "source_sha256": {
+      "build_replication.py": "95de9b0fd76a31a6790d10dc8fbb1637ba886786d45c889fac56b1daf35ff303",
+      "verify_replication.py": "411a2bb2f80a6c3d831b2471bb7c8f692ee0d17cbc618f90861cfaca458002a1",
+      "inputs/source-lock.json": "90202d19f8cd6e2cea8d5a22f9e7947714e7638412ec2a9f55887016a958b508"
+    }
+  },
+  {
+    "key": "2026-W44",
+    "case_id": "wow-2026-ww44-map-layer-bar-chart",
+    "wordpress_post_id": 23050,
+    "challenge": "https://www.workout-wednesday.com/2026w44tab/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "7955bb959eccba24eb9815136bfdd1eaf9436e357ef21809c01124869f218bfc",
+    "cloud": [
+      {
+        "png": "d9b467b5c97f196711cf8bd67e32ca626bd053a14d7ab1948307fced963c1c3e",
+        "csv": "7725076de07062c9b2b18cab58ea09b5154626099ac825fbc8c8f89720ec7d24",
+        "repeat": "d9b467b5c97f196711cf8bd67e32ca626bd053a14d7ab1948307fced963c1c3e"
+      }
+    ],
+    "screenshots_sha256": {
+      "prior-00-west.png": "d5e1ea5295f40378975bcb92a3c824802399382e00069acddc2e16b1c7ab3a85",
+      "prior-01-east.png": "d5e1ea5295f40378975bcb92a3c824802399382e00069acddc2e16b1c7ab3a85",
+      "prior-02-central.png": "d5e1ea5295f40378975bcb92a3c824802399382e00069acddc2e16b1c7ab3a85",
+      "prior-03-south.png": "d5e1ea5295f40378975bcb92a3c824802399382e00069acddc2e16b1c7ab3a85",
+      "prior-04-label-click.png": "5c1ed0e5c5bdfcbd775468d2e6b0027205c6beb96975b1e68f6de54cc98f367b",
+      "prior-05-face-click.png": "5c1ed0e5c5bdfcbd775468d2e6b0027205c6beb96975b1e68f6de54cc98f367b",
+      "prior-06-clear.png": "8d585a01bb19f5899e39991674a353ede7fa5e9b7331a0564208af507a313c97",
+      "web-base.png": "0a7d3fefe798481509384a45ed0f4d635049fd592a2c6dfc1ab4a46ad5c53a33",
+      "web-clear2.png": "0a7d3fefe798481509384a45ed0f4d635049fd592a2c6dfc1ab4a46ad5c53a33",
+      "web-east.png": "1bede6fc84702ef9fda7069199503805ed5b7c7573093c546e5aeb96ef453808",
+      "web-west.png": "1bede6fc84702ef9fda7069199503805ed5b7c7573093c546e5aeb96ef453808",
+      "web-westClick.png": "1bede6fc84702ef9fda7069199503805ed5b7c7573093c546e5aeb96ef453808"
+    },
+    "checks": "800×600，Orders 与 Points 有逻辑关系，使用原生地图图层，区域的深色轮廓、对角分面和文字均配置为不可选。既有导出依次为 West 740K、East 692K、Central 503K、South 392K。",
+    "observations": "本轮再次点击两处图层，并移开观察，无提示。 四个地区的面和文字均未弹出提示。点选 West 标签与 East 柱面后，图区与清空状态相同，未出现高亮。地图工具栏随指针显示。"
+  },
+  {
+    "key": "2026-W46",
+    "case_id": "wow-2026-ww46-clustered-bar-chart",
+    "wordpress_post_id": 23181,
+    "challenge": "https://www.workout-wednesday.com/2026w46tab/",
+    "batch": "rebuild",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "95d459bb062828f418b8cfc6cff25e0a674cb8c2b6c760b91bb7864f5f7486e0",
+    "cloud": [
+      {
+        "png": "9fe90416b72129125a09b7a2c9c6bf713effbfa426f1c635077b10d9f88746ef",
+        "csv": "ad7ca0ec99ddedc7e636544a35c051aa82a5b78563d98e139be2e3c481629ea5",
+        "repeat": "9fe90416b72129125a09b7a2c9c6bf713effbfa426f1c635077b10d9f88746ef"
+      }
+    ],
+    "screenshots_sha256": {
+      "web-base.png": "df986ddb493054fb38556be4daf4a5d82178005df3b58d0e9c4a487a6ab65883",
+      "web-jan.png": "e7efefa339205d1237600cbc0b03e664ab37278b18c398e537ac4a1e3a01c8ef",
+      "web-feb.png": "9921c211d0c70e087ac56ac1fc912092d6266d3cea741021f1afb7c8c536a599",
+      "web-dec.png": "5ce9d5701ebc96243e816d889a3a5d516079d7973ab5ea1e04ae82f6ceee0951",
+      "web-janmean.png": "1d1f34735378a5eea2b19d30044d272daa138f49db4e81dcd711a2157188780f",
+      "web-febmean.png": "7be9d735fc23ccc4766aa589c26a507490863b656adc77acbb87dafa58c81097",
+      "web-offices.png": "0bce722c7f4ade7007bbef8689260dcfa6f76c350de64a983fa35e71b65bfebb",
+      "web-apply.png": "e9fd8c445e71daabe965cef5ae73a478b97da9610aedcc85ecaa4ee83edf40f7"
+    },
+    "checks": "按业务年月核对 144 根柱，日期轴保持原有三柱偏移，提示单独绑定实际月份。",
+    "observations": "一月 Furniture 的提示为 2026 年 1 月及 6,029，均线 14,753，二月均线 6,767。再切至多年份。",
+    "source_sha256": {
+      "build_replication.py": "6e24de2209ae3caea85f13e17821f57657c28b067ccf6e1a033bb3eaf96ab9b1",
+      "verify_replication.py": "5f82ef2d89ee7b871e0752c02d58d5f7207f28ae209eb0c1c9dfa5710a345c7d",
+      "inputs/source-lock.json": "6777ced0b6d2c6e507ac4b877b9466f01d4d1b0a783229a96e6b598edcfc01ae"
+    }
+  },
+  {
+    "key": "2026-W49",
+    "case_id": "wow-2026-ww49-christmas-tree-farm-scaffold",
+    "wordpress_post_id": 23281,
+    "challenge": "https://www.workout-wednesday.com/2026w49tab/",
+    "batch": "prior",
+    "scope": "full",
+    "functional": "pass",
+    "xsd": "pass",
+    "desktop": "LOADED",
+    "workbook_sha256": "c059b531c36f9d484911599153d657b3865251b9425a880a2fb25e0586c88543",
+    "cloud": [
+      {
+        "png": "402ded36e9aa34ab21deaef580c96cec0bc64b36abd077c954bf5d99d8d43ca7",
+        "csv": "b5e71930a87ce319d748cecd475762e254f4001f908d18828c7a0086bcac7d09",
+        "repeat": "402ded36e9aa34ab21deaef580c96cec0bc64b36abd077c954bf5d99d8d43ca7"
+      }
+    ],
+    "screenshots_sha256": {
+      "prior-00-zero.png": "8f814cef96af47dbc8218924daba9bec97874a3126eb170165e9367205029de8",
+      "prior-01-xmas.png": "59acba602a8e345bbb6ed2a0555e422302ba3d4dbde5a8f57de29814bbc52337",
+      "prior-02-peak13.png": "8fa6d45204ab9c77ed8b4002e6bb0980d6b9025af9c8a054c6e1e58068725d58",
+      "prior-03-peak20.png": "895df4d6a817e7789be4633d4c16037540bdcb628082848b89393b71502c3f39",
+      "prior-04-units.png": "53f38907ee55fe12c7fae7969240d27f7dd8df3c65f3ff857ed468e06209be10",
+      "prior-05-sales.png": "952ee1ec53f66ecdf1896ff1f5686b727187286abe69113aa9d5d92aeb7d05ff",
+      "prior-06-fixed.png": "c53828aaee244cdcfaf09ed26b7b54d5dda525bd811355c2e7d8dba62f782a0a",
+      "prior-07-reset.png": "55ee295fe6039cdbcbad608b25ac4afd06d39dbe4be38fdc263c99be2b86d2c9",
+      "prior-08-large.png": "b98db5a1e647e8ce6b0cde0815c5e3e23e569bbae71579e732ee8a43ac39db31",
+      "prior-09-largeSales.png": "7a7eaf1347d0954dd0a61ae6f46058271cc272f177b9e300fda80dc37126ecd3",
+      "prior-10-restored.png": "448a05eb196e12aec2e02c062b7181aac7c8587fc50b3a7a8e64952637a57976",
+      "web-base.png": "29cba912863aaff259fa3acbd4fec0da620b8bc40eb07f0e84af69e40bba7423",
+      "web-fir.png": "da6d5d496f056c3c3ef21b2881a8499defafb4c080145f2100758732e7af744e",
+      "web-peak.png": "37abea5f413920a69e1bc8a8200b7d2e3766d9fe6cba57ac6873d116efc15555",
+      "web-sales13.png": "a16356c6143c2772021170594ca871ac740cbdb37dee0a2c545b3cd172f0055f"
+    },
+    "checks": "1300×900，五表，销售和脚手架按常量键关联。两个月的导出共 42 天，其中 11 天零销售。KPI 为 3,350 棵和 £209,699。",
+    "observations": "本轮复核 13 日 517 棵、20 日 543 棵及 Nordmann Fir 中号 880。 Units → Sales → Units。Nordmann Fir 中号 880 → 57,200 → 880，大号 678 → 54,240。12 月 13 日收入 £34,204，20 日销量 543，25 日为白色零值，切换后日历不变。窗口右侧有裁切，完整总数见 API 导出。"
+  }
+]
