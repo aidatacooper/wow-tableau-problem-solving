@@ -152,6 +152,9 @@ def build(p):
         "Date Selector",
         mark_type="Circle",
         rows=["Month Label"],
+        # The label is text. Supply the actual month date on each selector
+        # mark so the parameter action can read the bound date instance.
+        detail="EXACTDATE(Order Date Month)",
         color="Date Selector Colour",
         color_map={
             "CURRENT PERIOD": "#23a4c7",
@@ -265,7 +268,7 @@ def build(p):
         "WW42 Sales Comparison",
         "parameter",
         "Date Selector",
-        source_field="Order Date Month",
+        source_field="EXACTDATE(Order Date Month)",
         target_parameter="Date",
         aggregation="attr",
         caption="Set Date",

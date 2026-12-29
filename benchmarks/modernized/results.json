@@ -101,33 +101,33 @@
       }
     },
     "2019-W35": {
-      "change": "使用原生手动排序，取消生成后的 XML 排序改写。",
+      "change": "使用原生手动排序，取消生成后的 XML 排序改写。层级参数取单个维度值，收起动作不再传入求和后的层级。",
       "old_sha256": "67a11d14d0aecdb0231b1e7dc2526619897574c025ad970fa2b4667db05823fd",
-      "workbook_sha256": "61ff00bab1dd5f5ba40337b95c0e536615c560edf666cca27b87be35f91996a9",
+      "workbook_sha256": "172a684fa12091775e3de78046b3e3d8d9d8d91c9e6166ed38560bce9995a0bc",
       "previous_bytes": 321639,
-      "bytes": 305647,
+      "bytes": 305656,
       "desktop": "LOADED",
       "cloud": [
         {
-          "png": "ee412b1d4002a343ea6d9fc42ddded5025736568544307b365da038d32a03a39",
-          "csv": "6806488a3c41238e58bad8923e56a9073ed62b387f09fb51909e6b2d5a0ecccf",
-          "repeat": "ee412b1d4002a343ea6d9fc42ddded5025736568544307b365da038d32a03a39"
+          "png": "4da6d589f4ec50aac003f8606ea409a5f4318cef8e62f82826f515d1d6c3df6c",
+          "csv": "e3a39b917741a7c220a56c334e3c46ba4c5cb450b05bf8f4049d66e9a3951420",
+          "repeat": "4da6d589f4ec50aac003f8606ea409a5f4318cef8e62f82826f515d1d6c3df6c"
         }
       ],
       "extra": null,
       "timing": {
         "old": [
-          1.901,
-          1.312,
-          1.439
+          1.875,
+          1.625,
+          1.547
         ],
         "new": [
-          1.674,
-          1.21,
-          1.287
+          1.265,
+          1.25,
+          1.282
         ],
-        "old_s": 1.439,
-        "new_s": 1.287
+        "old_s": 1.625,
+        "new_s": 1.265
       }
     },
     "2019-W37": {
@@ -161,63 +161,66 @@
       }
     },
     "2019-W41": {
-      "change": "使用原生手动排序，取消生成后的 XML 排序改写。",
+      "change": "使用原生手动排序，取消生成后的 XML 排序改写。给姓名列预留宽度，选中顾客再复位后姓名和表头均可读。",
       "old_sha256": "7f30077ec5f0e136c2e316545636b58ed7f6bfd44a0c069398581eefa10ec9a7",
-      "workbook_sha256": "635d3d2eddb53eb5a89f9f519bc4c1f73268de0f307ac74be559bbc735f9139f",
+      "workbook_sha256": "2b117654a1df5948c0f9daf070bb2320caec09435d5943354c8b0ebdacd4e578",
       "previous_bytes": 380185,
-      "bytes": 360410,
+      "bytes": 360432,
       "desktop": "LOADED",
       "cloud": [
         {
-          "png": "1e9291d9d7c53ab26f1a560c9404cf330765346d70623b67127145d99d27803c",
+          "png": "7adf4a5877fbacd3222e6b6e7ab54a548190472b0355fc941acbb2d113c76199",
           "csv": "63755ae507048f47af7b1b572db9332eee64ba5f4060bd3d8b97f76a5133ca16",
-          "repeat": "1e9291d9d7c53ab26f1a560c9404cf330765346d70623b67127145d99d27803c"
+          "repeat": "7adf4a5877fbacd3222e6b6e7ab54a548190472b0355fc941acbb2d113c76199"
         }
       ],
-      "extra": null,
+      "extra": {
+        "customers": 720,
+        "values": 2880
+      },
       "timing": {
         "old": [
-          1.294,
-          1.446,
-          1.259
+          1.609,
+          1.641,
+          1.829
         ],
         "new": [
-          1.248,
-          1.005,
-          1.01
+          1.281,
+          1.36,
+          1.36
         ],
-        "old_s": 1.294,
-        "new_s": 1.01
+        "old_s": 1.641,
+        "new_s": 1.36
       }
     },
     "2019-W42": {
-      "change": "使用原生手动排序，取消生成后的 XML 排序改写。",
+      "change": "使用原生手动排序，取消生成后的 XML 排序改写。月份作为精确日期放入标记明细，选中月份更新折线和标题。",
       "old_sha256": "857ad82d9f8e900a813a8b6d24c03564b7706c2df2eeef495292cd7a937c191a",
-      "workbook_sha256": "350ae89865d2d2df539d912efe29ee54ce9b1d721cc4a172e9f9dcd655374008",
+      "workbook_sha256": "a163d89948564c193ecb1c59281b5611b1b9aeea5ce2436c3daf59afee53ac4e",
       "previous_bytes": 381889,
-      "bytes": 362214,
+      "bytes": 362233,
       "desktop": "LOADED",
       "cloud": [
         {
           "png": "92880239f793af314272807161ec9f13fe0574f229c5786e80028d851529fcf0",
-          "csv": "bf337ed0a34d4e23f45c629ac4bad24162df823ba2884007d83bad1fa11836b7",
+          "csv": "a67b4c618eaf1c1a857b9fbf973cafce2d4c0d9c5aeb845830f492de5216107c",
           "repeat": "92880239f793af314272807161ec9f13fe0574f229c5786e80028d851529fcf0"
         }
       ],
       "extra": null,
       "timing": {
         "old": [
-          1.298,
-          1.394,
-          1.488
+          1.579,
+          1.578,
+          1.672
         ],
         "new": [
-          1.03,
-          1.15,
-          0.984
+          1.234,
+          1.25,
+          1.25
         ],
-        "old_s": 1.394,
-        "new_s": 1.03
+        "old_s": 1.579,
+        "new_s": 1.25
       }
     },
     "2019-W46": {
@@ -289,20 +292,23 @@
       "timing": null
     },
     "2020-W48": {
-      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。逐层补齐场次、时间、人数等悬停字段。使用 24 小时制显示时刻，去掉基准日期。",
       "old_sha256": "90fcf9ff916639a44c0663f781ab194a91855e6b937ae7cb77e7630a70540b01",
-      "workbook_sha256": "3a71c9382b63d804bf49dcef2478521a536d74cba4e9b5153d68cca5477f5a02",
+      "workbook_sha256": "745b8519466cbb0f78f5c1b7696a8e7e951a940dfef3ddd46d246e2434cecb44",
       "previous_bytes": 20109,
-      "bytes": 20145,
+      "bytes": 20385,
       "desktop": "LOADED",
       "cloud": [
         {
           "png": "1fd407c4ba2108b48487b5d78b7eabd838f93a989a140d6e6f61ce3317acc51f",
-          "csv": "0a3741c91b4b58ff0b907dfd132aafb181e48586ed33a59f662451ae1cb4affd",
+          "csv": "68eed5d29b0857e7b3acde6bef97d84b972044cd0a2f5de92c6a52210c46327d",
           "repeat": "1fd407c4ba2108b48487b5d78b7eabd838f93a989a140d6e6f61ce3317acc51f"
         }
       ],
-      "extra": null,
+      "extra": {
+        "sessions": 17,
+        "marks": 34
+      },
       "timing": null
     },
     "2021-W15": {
@@ -368,16 +374,16 @@
       }
     },
     "2021-W47": {
-      "change": "对 4 个数字字段明确设置格式，绑定 ATTR(Year)。Cloud 逐一核对 100 场比赛和 102 个球队年度累计值。",
+      "change": "保留日期轴与数字字段，在累计图提示中使用 STR([Year]) 避免千位分隔。Cloud 核对 100 场比赛和 102 个球队年度累计值。",
       "old_sha256": "e1d36ecd1c04c583c86f7f53c1aadbc495d87ed3dd8cc5731b56f45ee88b52a4",
-      "workbook_sha256": "e5b9a6aba57aa8917e551d48b0dd1a3a8e9a81487e7113ce9283f1511b5c8a30",
+      "workbook_sha256": "0c435986135cc0360edc51d35674e4bc9dd2595d5f0111cce9d39e956cfbf5da",
       "previous_bytes": 11197,
-      "bytes": 11292,
+      "bytes": 11343,
       "desktop": "LOADED",
       "cloud": [
         {
           "png": "b49ce65e8e34b1f34b8c152a8e56e45910f873e81b636491b4d7e54ad1a1b27b",
-          "csv": "2e1980a78c7c370f6eaa558e3b4ec3488c0c206039896592a0453f837cb402eb",
+          "csv": "1c88342a41bf2d09ffb590febad2897954c533b97baef09fc44899465baa812d",
           "repeat": "b49ce65e8e34b1f34b8c152a8e56e45910f873e81b636491b4d7e54ad1a1b27b"
         }
       ],
@@ -414,16 +420,16 @@
       "timing": null
     },
     "2021-W52": {
-      "change": "直接设置总计位置和非对称色阶，移除两次 JSON 转换。Cloud 核对 251 格。",
+      "change": "直接设置总计位置和非对称色阶，移除两次 JSON 转换。Cloud 核对 251 格。小计按占比显示，明细与合计保留美元金额。",
       "old_sha256": "5de44f56ba808155b9d808b8f94e280ed64bffb541b3c30fd0a793083beca2e0",
-      "workbook_sha256": "4d1b4c9e1ea46a3e963d1f67fbd259e82813e3ebd4a7c853acb7939e6f29962d",
+      "workbook_sha256": "69c2986c2c4b7276a04d3c59d76a823d13b9a441334e076e241515396a494144",
       "previous_bytes": 63607,
-      "bytes": 61813,
+      "bytes": 62109,
       "desktop": "LOADED",
       "cloud": [
         {
           "png": "70342c208eb46d088a72423987038bb96c6dbf94161aebad6d48b99b2051f2b5",
-          "csv": "60c3b8a8d1f55df072140f7e1a944d2c6562273140669728fafde705ae2f2044",
+          "csv": "38ca8df24be5372920627cbbe1b7781bd76c389866ef3f2a09d48ac1de6d3eb1",
           "repeat": "70342c208eb46d088a72423987038bb96c6dbf94161aebad6d48b99b2051f2b5"
         }
       ],
@@ -432,17 +438,17 @@
       },
       "timing": {
         "old": [
-          1.038,
-          1.016,
-          1.092
+          1.25,
+          1.296,
+          1.266
         ],
         "new": [
-          0.995,
-          0.96,
-          1.01
+          1.219,
+          1.329,
+          1.594
         ],
-        "old_s": 1.038,
-        "new_s": 0.995
+        "old_s": 1.266,
+        "new_s": 1.329
       }
     },
     "2022-W02": {
@@ -563,16 +569,16 @@
       "timing": null
     },
     "2022-W46": {
-      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。",
+      "change": "精确日期的轴与提示单独绑定，避免字段自动按月份聚合。补齐网格、散点、月份三张表的坐标和金额提示。",
       "old_sha256": "0f52f4065bbd0fdb7d112dab1a692359b51f1307cc7f51eb7185884d3540ea30",
-      "workbook_sha256": "7bd8b37cca06a42ac9f977e564620ae267aa1603ae46c2fbd7bf7742bf8e577a",
+      "workbook_sha256": "553b503153becc70dc80c1528b6ea27bdd36e71be9806809d637f66100605f2a",
       "previous_bytes": 147499,
-      "bytes": 144678,
+      "bytes": 144710,
       "desktop": "LOADED",
       "cloud": [
         {
           "png": "712ce59fb4610148f714aa4208fc8cbafdcace7753bac396cf2de31298703b71",
-          "csv": "d1c1360d00fe4057e759e251cdf096a262d804fbc9f41c8c5a63802de58d888c",
+          "csv": "55145accb05f1bf41f61a8b72cb9f5da75bf61c99a75d642c2fee62f685da4da",
           "repeat": "712ce59fb4610148f714aa4208fc8cbafdcace7753bac396cf2de31298703b71"
         }
       ],
@@ -580,11 +586,11 @@
       "timing": null
     },
     "2022-W49": {
-      "change": "地图提示显式使用 ATTR(Segment)，保留原颜色粒度。",
+      "change": "地图提示显式使用 ATTR(Segment)，保留原颜色粒度。调整独立地图页的四层尺寸和文字，分离三组金额和类别标签。",
       "old_sha256": "61baab5a8383de31370310fddb01d2b17967bcb1e8fe9127b196b03c94cad9b3",
-      "workbook_sha256": "7573d3bf75f8841463a1afb98c910e38ce4c8209d8ad517f11a9c1f61ecc7a56",
+      "workbook_sha256": "2b24ff916b31af4cce1b45c8ebff1fdba3f15d25a2534509b9a77a38aef77937",
       "previous_bytes": 73975,
-      "bytes": 71705,
+      "bytes": 71709,
       "desktop": "LOADED",
       "cloud": [
         {
@@ -597,7 +603,7 @@
       "timing": null
     },
     "2023-W01": {
-      "change": "Hyper 双键左连接及 URL 图片角色替代 CSV，保留 1,116 个球员场次。外链加载待验。",
+      "change": "Hyper 双键左连接及 URL 图片角色替代 CSV，保留 1,116 个球员场次。实测选中球员后显示头像。",
       "old_sha256": "be474c8bff17d54a477e181f6d31984788d33733e0e96554322c92c3d056a412",
       "workbook_sha256": "77b712c1dddc43837285b2da2b05f20e14725e7da1680ddd76c39410b83ce922",
       "previous_bytes": 21858,
@@ -680,7 +686,7 @@
       "timing": null
     },
     "2023-W29": {
-      "change": "URL 图片角色替代文字表头，保留 336 个得分。外链加载待验。",
+      "change": "URL 图片角色替代文字表头，保留 336 个得分。实测表头显示地球和葡萄图标。",
       "old_sha256": "a55c8627d4ab0d274e9d774808d97f3580c0cfe116c7c0be27e96305f542a1ba",
       "workbook_sha256": "16de16b9af56dac4e363dd71de2fd5c9ea9cbb47f613d6c35187890deb697488",
       "previous_bytes": 7840,

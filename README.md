@@ -21,6 +21,9 @@ The review covers 510 Python builders and one extension exercise. Of the
 510 packages, 503 passed the main local checks. Seven passed supplemental
 checks with the changes documented in the review. Compare file sizes and
 build times before replacing a working solution.
+[Browser checks on all 50 modernized workbooks](benchmarks/modernized/browser.csv)
+covered 52 dashboards and one additional worksheet. Eight workbooks were
+[revised and retested](benchmarks/modernized/#what-worked-in-tableau-cloud).
 The historical catalogue retains its original acceptance ratings.
 
 ## Workbook SDK regression checks

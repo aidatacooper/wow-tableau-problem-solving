@@ -89,13 +89,86 @@ def oracle() -> dict[tuple[str, str, str], float]:
     return cells
 
 
+def verify_hover_binding(table):
+    """The string is calculated from the single displayed measure, at its grain."""
+    dep, = table.findall("view/datasource-dependencies")
+    prefix = f"[{dep.get('datasource')}]."
+    pane, = table.findall("panes/pane")
+    hover = pane.findall("encodings/tooltip")
+    assert len(hover) == 1, "A formatted hover label is required"
+    ref = hover[0].get("column")
+    label, = dep.findall("column[@caption='Value Label']")
+    assert (label.get("datatype"), label.get("role"), label.get("type")) == (
+        "string", "dimension", "nominal"
+    )
+    metric = dep.find("column[@caption='Custom Measure']").get("name")
+    size = dep.find("column[@caption='Size']").get("name")
+    formula = label.find("calculation").get("formula")
+    assert set(re.findall(r"\[[^\]]+\]", formula)) == {metric}
+    compact = "".join(formula.replace(metric, "V").split())
+    assert compact == (
+        "IFV<0THENSTR(INT(ROUND(-100*V)))+'%'"
+        "ELSE'$'+IFROUND(V)>=1000THENSTR(INT(ROUND(V)/1000))+','+"
+        "RIGHT(STR(INT(ROUND(V))),3)ELSESTR(INT(ROUND(V)))ENDEND"
+    )
+    instance, = (i for i in dep.findall("column-instance") if i.get("column") == label.get("name"))
+    assert instance.get("type") == "nominal" and instance.get("derivation") == "User"
+    assert ref == prefix + instance.get("name")
+    calc = instance.findall("table-calc")
+    assert [t.get("field") for t in calc] == [None, prefix + metric, prefix + size]
+    assert all(t.get("ordering-type") == "Field" and
+               t.get("ordering-field") == prefix + "[Category]" for t in calc)
+    fields = [r.text for r in pane.findall("customized-tooltip/formatted-text/run")
+              if r.get("field") or (r.text or "").startswith("<[")]
+    assert fields == [f"<{prefix}[mn:Order Date:ok]>", f"<{prefix}[none:Category:nk]>",
+                      f"<{prefix}[none:Sub-Category:nk]>", f"<{ref}>"]
+
+
+def hover_oracle(expected):
+    """Use the raw cells to check signs and the range of the grouped dollar format."""
+    labels = {}
+    for key, amount in expected.items():
+        category, _, subcategory = key
+        if subcategory == "All" and category != "All":
+            assert -1 < amount < 0
+            labels[key] = f"{-amount:.0%}"
+        else:
+            assert 0 <= amount < 999_999.5
+            labels[key] = f"${amount:,.0f}"
+    assert len(labels) == 251 and sum(v.endswith("%") for v in labels.values()) == 36
+    assert labels["All", "January", "All"] == "$94,925"
+    assert labels["Furniture", "January", "All"] == "33%"
+    assert labels["Furniture", "January", "Chairs"] == "$11,285"
+    return labels
+
+
+def export_key(row):
+    def member(raw):
+        return "All" if raw in ("All", "全部") else raw
+    return (member(row["Category"]), row.get("Month of Order Date") or row["Order Date 月"],
+            member(row["Sub-Category"]))
+
+
+def verify_export_labels(path, labels):
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        assert "Value Label" in reader.fieldnames, reader.fieldnames
+        exported = {export_key(row): row["Value Label"] for row in reader}
+    assert set(exported) == set(labels)
+    for key, value in exported.items():
+        assert value == labels[key], (key, value, labels[key])
+
+
 def exported_cells(path: Path) -> dict[tuple[str, str, str], float]:
     with path.open(encoding="utf-8-sig", newline="") as handle:
-        return {
-            (row["Category"], row["Month of Order Date"], row["Sub-Category"]):
+        rows = list(csv.DictReader(handle))
+        values = {
+            export_key(row):
             float(row["Custom Measure"].replace(",", ""))
-            for row in csv.DictReader(handle)
+            for row in rows
         }
+        assert len(values) == len(rows), "Duplicate exported cells"
+        return values
 
 
 def assert_close(expected: dict, actual: dict, label: str) -> None:
@@ -182,6 +255,8 @@ def verify() -> None:
             f"{[t.attrib for t in addressing]}"
         )
 
+    verify_hover_binding(table)
+
     # acceptance: totals-above-groups
     rows = table.find("rows")
     if rows.get("total") != "true" or rows.get("onTop") != "true":
@@ -254,6 +329,8 @@ def verify() -> None:
 
     # acceptance: subtotal-share-oracle
     expected = oracle()
+    labels = hover_oracle(expected)
+    print("PASS local: hover label binding, 36 share and 215 currency expectations")
     assert_close(expected, exported_cells(AUTHOR_CSV), "author export")
     # acceptance: replica-export-parity
     if not REPLICA_CSV.is_file():
@@ -261,6 +338,7 @@ def verify() -> None:
         print("PENDING: no current replica export supplied for online parity")
         return
     replica = exported_cells(REPLICA_CSV)
+    verify_export_labels(REPLICA_CSV, labels)
     assert_close(expected, replica, "replica export")
     assert_close(exported_cells(AUTHOR_CSV), replica, "author versus replica")
     # A detail cell with no facts is NULL and Tableau leaves it blank, so the

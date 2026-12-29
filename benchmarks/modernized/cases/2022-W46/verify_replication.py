@@ -53,8 +53,48 @@ def public_boundary():
     return {'repo_phase_boundary': repo_check, 'standalone_public_api_check': '通过', 'empty_constructor': True, 'public_methods': calls}
 
 
+def verify_hover_fields(workbook):
+    """Each optional tooltip value needs a mark binding on its own pane."""
+    expected = {
+        MAP: (['avg:Tile Column:qk', 'avg:Tile Row:qk'],
+              ['State: ', 'Profit Ratio: ', 'Grid column: ', 'Grid row: ']),
+        SCATTER: (['sum:Sales Amount:qk', 'sum:Profit Amount:qk'],
+                  ['State: ', 'Sales: ', 'Profit: ', 'Profit Ratio: ']),
+        TREND: (['min:Order Month:qk', 'sum:Sales Amount:qk'], ['Order Month: ', 'Sales: ']),
+    }
+    for name, (fields, labels) in expected.items():
+        table = workbook.find(f'worksheets/worksheet[@name="{name}"]/table')
+        dep, = table.findall('view/datasource-dependencies')
+        prefix = f"[{dep.get('datasource')}]."
+        instances = {prefix + i.get('name'): i for i in dep.findall('column-instance')}
+        wanted = [f'{prefix}[{key}]' for key in fields]
+        panes = table.findall('panes/pane')
+        assert len(panes) == (2 if name == MAP else 1)
+        for pane in panes:
+            encoded = [e.get('column') for e in pane.findall('encodings/tooltip')]
+            assert encoded == wanted, (name, encoded, wanted)
+            runs = [e.text for e in pane.findall('customized-tooltip/formatted-text/run')]
+            assert runs[0::2] == [('\n' if i else '') + s for i, s in enumerate(labels)]
+            refs = list(wanted)
+            if name != TREND:
+                refs.insert(0, prefix + '[none:State/Province:nk]')
+                refs.insert(1 if name == MAP else 3, prefix + '[usr:Profit Ratio:qk]')
+            assert runs[1::2] == [f'<{r}>' for r in refs], (name, runs)
+            assert set(refs) <= {e.get('column') for e in pane.findall('encodings/*')}
+        for ref, key in zip(wanted, fields):
+            agg, column, _ = key.split(':')
+            instance = instances[ref]
+            assert instance.get('derivation') == agg.title()
+            assert instance.get('column') == f'[{column}]'
+            if column.endswith(' Amount'):
+                col = dep.find(f'column[@name="[{column}]"]')
+                assert col.get('default-format') == 'c$#,##0.00;($#,##0.00)'
+                assert col.find('calculation').get('formula') == f"[{column.removesuffix(' Amount')}]"
+
+
 def inspect_workbook(path, extracted):
     workbook = load_workbook_root(path)
+    verify_hover_fields(workbook)
     schema = validate_workbook_file(path, require_schema=True)
     assert schema.schema_available and len(schema.errors) == 0
     with ZipFile(path) as archive:
@@ -312,6 +352,7 @@ def verify(path=OUTPUT):
         'schema': schema, 'boundary': boundary, 'data': data,
         'acceptance': {
             'package-schema-api': f"通过：SDK XSD errors 列表为空，兼容告警 {len(schema['compatibility_warnings'])} 项。",
+            'tooltip-bindings': '两层地图、散点与折线各自核对字段实例、提示编码与提示内容，未做网页预判。',
             'map-48-tiles': '48 个格的原生多边形路径、位置和州轮廓层结构通过，实际渲染待复采。',
             'scatter-state-metrics': '58 个州省的销售、利润、利润率在包内逐一核对。',
             'trend-monthly-sales': '48 个月的销售在包内逐一核对。',

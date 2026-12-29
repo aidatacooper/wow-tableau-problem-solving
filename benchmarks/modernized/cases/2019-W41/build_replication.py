@@ -118,7 +118,10 @@ def build(p):
     e.configure_worksheet_style(
         "Table",
         hide_table_dividers=True,
-        header_formats=[{"font-family": "Tableau Book", "height": "52"}],
+        header_formats=[
+            {"font-family": "Tableau Book", "height": "52"},
+            {"field": "Customer Name", "width": "164"},
+        ],
     )
     e.add_dashboard(
         "WW41 Customers Costing Us",
@@ -143,6 +146,7 @@ def build(p):
                         {
                             "type": "container",
                             "direction": "vertical",
+                            "weight": 5,
                             "children": [
                                 {
                                     "type": "worksheet",
@@ -162,7 +166,7 @@ def build(p):
                             "type": "worksheet",
                             "name": "Table",
                             "show_title": False,
-                            "weight": 1,
+                            "weight": 6,
                         },
                     ],
                 },

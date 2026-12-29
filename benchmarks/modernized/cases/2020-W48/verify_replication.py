@@ -88,10 +88,42 @@ def verify_date_tooltip(package):
         assert ref in [e.get("column") for e in pane.findall("encodings/tooltip")]
         runs = pane.findall("customized-tooltip/formatted-text/run")
         dates = [r.text for r in runs if r.text and r.text.startswith("<[") and f":{key}:" in r.text]
-        assert dates == [f"<{ref}>"], dates
+        assert not dates, dates  # no 1899 anchor date in the rendered text
+
+    # Both panes must bind each visible field through the tooltip or the
+    # plotted axis. A declaration in datasource-dependencies alone is not
+    # evidence that the interactive mark carries that datum.
+    by_name = {col.get("caption") or col.get("name").strip("[]"): col.get("name")
+               for ds in data if ds.get("name") == source for col in ds.findall("column")}
+    def bound(name, derivation):
+        pill, = [ci for ci in instances if ci.get("column") == by_name[name]
+                 and ci.get("derivation") == derivation]
+        return f"[{source}].{pill.get('name')}"
+    title = bound("Session Title", "Attribute")
+    description = bound("Session Description", "Attribute")
+    attendees = bound("# of Turkeys", "User")
+    end_time = bound("End time", "Min")
+    duration = bound("Duration (mins)", "Avg")
+    location = bound("Location", "Attribute")
+    clocks = [bound(part + " clock", "Attribute") for part in ("Start", "End")]
+    for part in ("Start", "End"):
+        col, = [c for ds in data if ds.get("name") == source
+                for c in ds.findall("column") if c.get("caption") == part + " clock"]
+        formula = col.find("calculation").get("formula")
+        for unit in ("hour", "minute"):
+            assert f"DATEPART('{unit}',[{part} time])" in formula
+    expected = [title, description, attendees, *clocks, duration, location]
+    for pane in panes:
+        encoding = [item.get("column") for item in pane.findall("encodings/tooltip")]
+        assert len(encoding) == 8 and set(encoding) == (set(expected) - {attendees}) | {ref, end_time}
+        assert pane.get("y-axis-name") == attendees
+        tips = [run.text[1:-1] for run in pane.findall("customized-tooltip/formatted-text/run")
+                if (run.text or "").startswith("<[")]
+        assert tips == expected
 
 
 def verify():
+    (HERE / "evidence").mkdir(exist_ok=True)
     verify_date_tooltip(Path(__file__).resolve().parent / "outputs" / "replicated-workbook.twbx")
     business = oracle()
     native(root())

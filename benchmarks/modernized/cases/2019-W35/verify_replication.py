@@ -64,6 +64,27 @@ def check(root, fields, formulas, query):
     assert "[Sub-Category]" in formulas["Display"]
     assert fields[detail].get("name") in formulas["Display Sales"]
     assert fields["Sales Per Year Per Category"].get("name") in formulas["Display Sales"]
+    # Reject the original SUM(Max Level) source. The 2018 Binders mark
+    # contains 500 rows, but the parameter accepts one integer (1 or 2).
+    step = fields["Max Level"]
+    assert (step.get("role"), step.get("type"), step.get("datatype")) == ("dimension", "ordinal", "integer")
+    assert formulas["Max Level"] == "IIF([Parameters].[Parameter 2] = 1, 2, 1)"
+    bounds = fields["Level Param"].find("range")
+    assert [bounds.get(v) for v in ("min", "max", "granularity")] == ["1", "2", "1"]
+    source, = [deps for deps in table.findall("view/datasource-dependencies")
+               if deps.get("datasource") != "Parameters"]
+    instances = [item for item in source.findall("column-instance") if item.get("column") == step.get("name")]
+    assert all(item.get("derivation") in ("None", "Attribute") for item in instances)
+    pill, = [item for item in instances if item.get("derivation") == "None"]
+    assert (pill.get("derivation"), pill.get("type")) == ("None", "ordinal")
+    expected_step = f"[{source.get('datasource')}].{pill.get('name')}"
+    marks = table.findall("panes/pane/encodings/lod")
+    assert [m.get("column") for m in marks] == [expected_step]
+    source_fields = {node.get("caption"): node.find("params/param[@name='source-field']").get("value")
+                     for node in root.findall("actions/edit-parameter-action")}
+    assert source_fields["Drill Up or Down"] == expected_step
+    assert source_fields["Select Category"] == f"[{source.get('datasource')}].[none:Category:nk]"
+    assert source_fields["Select Category"] in table.findtext("rows")
     expected = {
         "Select Category": ("Viz", "Category", "Select Category"),
         "Drill Up or Down": ("Viz", "Max Level", "Level Param"),
@@ -95,6 +116,22 @@ def check(root, fields, formulas, query):
     for selected, marks in zip(categories, (18, 33, 18)):
         visible = [s for _, c, s in totals if c != selected] + [s for _, c, _, s in leaves if c == selected]
         assert len(visible) == marks and round(sum(visible), 2) == 1812953.36
+    binder, = query("""
+        SELECT COUNT(*), SUM("Sales") FROM "Extract"."Extract"
+        WHERE "Category"='Office Supplies' AND "Sub-Category"='Binders'
+          AND EXTRACT(YEAR FROM "Order Date")=2018""")
+    assert binder[0] == 500 and abs(binder[1] - 72788.045) < 1e-6
+    # A click must supply exactly one distinct target for each collapsed
+    # category or expanded sub-category. A second click returns to its start.
+    for current, target in ((2, 1), (1, 2)):
+        addressing = query(f"""
+            SELECT "Category", EXTRACT(YEAR FROM "Order Date"),
+                   CASE WHEN {current}=2 THEN "Sub-Category" ELSE '' END AS label,
+                   MIN(CASE WHEN {current}=1 THEN 2 ELSE 1 END),
+                   MAX(CASE WHEN {current}=1 THEN 2 ELSE 1 END)
+            FROM "Extract"."Extract" GROUP BY 1,2,3""")
+        assert len(addressing) == (51 if current == 2 else 9)
+        assert all(lo == hi == target for _, _, _, lo, hi in addressing)
     print("PASS: category order, two parameter actions, 9 annual category totals and 51 details")
 
 

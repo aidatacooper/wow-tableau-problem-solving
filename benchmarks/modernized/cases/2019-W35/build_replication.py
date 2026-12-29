@@ -48,7 +48,10 @@ def build(path: Path) -> Path:
         datatype="integer",
     )
     editor.add_calculated_field(
-        "Max Level", "IIF([Parameters].[Level Param] = 1, 2, 1)", datatype="integer"
+        # Bind the one target level as an ordinal mark dimension. A summed
+        # measure can send 500 for the Binders bar to a 1..2 parameter.
+        "Max Level", "IIF([Parameters].[Level Param] = 1, 2, 1)", datatype="integer",
+        role="dimension", field_type="ordinal",
     )
     editor.add_calculated_field(
         "Display",
@@ -71,6 +74,7 @@ def build(path: Path) -> Path:
         columns=["YEAR(Order Date)", "MIN(Display Sales)"],
         rows=["Category", "Display"],
         label="MIN(Display Sales)",
+        detail="Max Level",
         tooltip=["Category", "Sub-Category", "Max Level", "MIN(Display Sales)"],
     )
     editor.configure_subtotals(

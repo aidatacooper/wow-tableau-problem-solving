@@ -129,6 +129,7 @@ def verify_chart(root):
             wedge, = pane.xpath('./encodings/wedge-size/@column')
             assert wedge.endswith('.[sum:Sales:qk]')
     outer, gap, inner, labels = geometry
+    assert [float(layer["size"]) for layer in geometry] == [15, 14.3, 13.5, 2.4]
     assert all(float(before['size']) > float(after['size']) for before, after in zip(geometry, geometry[1:]))
     assert gap['mark-color'] == '#ffffff' and inner['stroke-color'] == '#ffffff' and inner['has-stroke'] == 'true'
     assert inner['mark-transparency'] == '179' and labels['mark-transparency'] == '0'
@@ -145,7 +146,7 @@ def verify_chart(root):
     label_refs = panes[4].xpath('./encodings/text/@column')
     assert {ref.split('].', 1)[1] for ref in label_refs} == {'[sum:Sales:qk]', pct_ref}
     amount, newline, share = panes[4].xpath('./customized-label//run')
-    assert amount.get('fontsize') == '11' and amount.text.endswith('.[sum:Sales:qk]>')
+    assert amount.get('fontsize') == '8' and amount.text.endswith('.[sum:Sales:qk]>')
     assert chr(10) in newline.text
     assert share.get('fontsize') == '9' and share.text.endswith('.' + pct_ref + '>')
     assert table.xpath('./style/style-rule[@element="cell"]/format[@attr="text-format"]/@value') == ['p0%']
