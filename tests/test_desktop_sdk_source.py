@@ -7,6 +7,7 @@ that makes the selection explicit and checkable.
 """
 
 import os
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -70,7 +71,10 @@ class SdkSourceTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             src = make_sdk(Path(tmp))
             with patch.dict(os.environ, {sdk_source.ENV_VAR: str(src)}, clear=False):
-                info = sdk_source.active_cwtwb()
+                # The resolver intentionally replaces the current SDK and updates sys.path.
+                # Keep the dummy package local to this test.
+                with patch.object(sys, "path", list(sys.path)), patch.dict(sys.modules):
+                    info = sdk_source.active_cwtwb()
                 self.assertEqual(info["selected_by"], sdk_source.ENV_VAR)
                 self.assertEqual(Path(info["sdk_root"]).resolve(), src.resolve())
 

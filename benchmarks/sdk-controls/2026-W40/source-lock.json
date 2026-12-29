@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-03",
+  "source_workbook": {
+    "filename": "2026_10_07_WW40_Weekly_Check_In_Dashboard.twbx",
+    "bytes": 436350,
+    "sha256": "4f10fe4782af0e3d2576d059b485c89395cb19f5c0bbe4c074139aa342f963d8",
+    "url": "https://public.tableau.com/views/2026_10_07_WW40_Weekly_Check_In_Dashboard/2026_10_07_WW40_Weekly_Check_In_Dashboard"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Orders (Sample - Superstore) (2).hyper",
+      "file": "inputs/Orders (Sample - Superstore) (2).hyper",
+      "bytes": 262144,
+      "sha256": "2d01e4e33e748949dd1e95bd32e5a57f4aad1ba35058c16cd7ff9671f18fccc9"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

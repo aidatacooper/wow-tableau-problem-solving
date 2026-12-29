@@ -14,6 +14,13 @@ visual difference changes the answer or makes the workbook unusable.
 “Training” in this repository means improving the case workflow, skills, and
 tools through evidence from real cases. It does not mean model fine-tuning.
 
+## Workbook SDK regression checks
+
+[Four data-locked rebuilds and a small generated example](benchmarks/sdk-controls/)
+cover native box plots, map viewport actions, animation, and phone layouts.
+Run `python benchmarks/sdk-controls/smoke.py` after installing the pinned
+requirements. The example generates its own two-table dataset.
+
 ## Rechecking 40 challenges
 
 [Review, Python builds and verification steps](benchmarks/strict-40/) ·
