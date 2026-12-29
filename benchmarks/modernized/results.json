@@ -1,12 +1,12 @@
 {
-  "sdk_commit": "76540a5ca80eca7605c4d3972f6820c34b007d2f",
+  "sdk_commit": "5fc8de7bb9ac62e64660c53d2a734f7cd79ca4f0",
   "counts": {
     "verified": 453,
-    "modernized": 47,
-    "xsd": 10,
+    "modernized": 50,
+    "supplemental": 7,
     "none": 1
   },
-  "cloud_views": 49,
+  "cloud_views": 52,
   "cases": {
     "2017-W43": {
       "change": "原生 WINDOW_SUM 替换 45 个预计算列。17 条产品线、45 种窗口、128,205 个值一致。Cloud 3 个窗口各 2,849 点。",
@@ -366,6 +366,52 @@
         "old_s": 1.43,
         "new_s": 1.289
       }
+    },
+    "2021-W47": {
+      "change": "对 4 个数字字段明确设置格式，绑定 ATTR(Year)。Cloud 逐一核对 100 场比赛和 102 个球队年度累计值。",
+      "old_sha256": "e1d36ecd1c04c583c86f7f53c1aadbc495d87ed3dd8cc5731b56f45ee88b52a4",
+      "workbook_sha256": "e5b9a6aba57aa8917e551d48b0dd1a3a8e9a81487e7113ce9283f1511b5c8a30",
+      "previous_bytes": 11197,
+      "bytes": 11292,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "b49ce65e8e34b1f34b8c152a8e56e45910f873e81b636491b4d7e54ad1a1b27b",
+          "csv": "2e1980a78c7c370f6eaa558e3b4ec3488c0c206039896592a0453f837cb402eb",
+          "repeat": "b49ce65e8e34b1f34b8c152a8e56e45910f873e81b636491b4d7e54ad1a1b27b"
+        }
+      ],
+      "extra": {
+        "team_years": 102,
+        "games": 100,
+        "exported_rows": 306
+      },
+      "timing": null
+    },
+    "2021-W48": {
+      "change": "去掉渐变条图层重复的提示字段，保留自定义提示。Cloud 核对 2,000 段渐变和四年总数。",
+      "old_sha256": "3980ad6e8e6cbb957d3ba19b0faf870df6482323c5bd4e876d87b5dcfeb1069f",
+      "workbook_sha256": "5f299f8b50b5341422e4bdc7ce59a6aa2eec66819639383ff89d34d0399263f9",
+      "previous_bytes": 62318,
+      "bytes": 61720,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "bf964194e3c8a6271e4e01a70cfe02d1a88486ff55e9bafc3866cf86b92effa5",
+          "csv": "f5ed508fb15f9638fee1d5ea34262ed14b9d8c1102186e8c03298d3ab93738f1",
+          "repeat": "bf964194e3c8a6271e4e01a70cfe02d1a88486ff55e9bafc3866cf86b92effa5"
+        }
+      ],
+      "extra": {
+        "segments": 2000,
+        "totals": {
+          "2019": 3,
+          "2020": 5,
+          "2021": 6,
+          "2018": 10
+        }
+      },
+      "timing": null
     },
     "2021-W52": {
       "change": "直接设置总计位置和非对称色阶，移除两次 JSON 转换。Cloud 核对 251 格。",
@@ -912,6 +958,28 @@
         "old_s": 1.202,
         "new_s": 1.206
       }
+    },
+    "2025-W01": {
+      "change": "给面积与折线层共用 4 条年度参考线。10,194 条订单明细按月汇总，Cloud 的四层导出一致，96 个值与复算相符。",
+      "old_sha256": "70848ff1a3477ba2dd451aa76231af9a9162666fbb4762a2a8815e03a69e0b99",
+      "workbook_sha256": "02e5132759bb3152e9fd71dc9c8f965517f417f31972b8258cc40d1abef9a537",
+      "previous_bytes": 55519,
+      "bytes": 54338,
+      "desktop": "LOADED",
+      "cloud": [
+        {
+          "png": "4d7bbe411b7ba560c469beccd28d157f3aabf0bd29639b899c664091558182bb",
+          "csv": "94ed4c12f2c1875f79fc582d4c9c7c6538ce549b1defa1f7fe45d400ddf43ea0",
+          "repeat": "4d7bbe411b7ba560c469beccd28d157f3aabf0bd29639b899c664091558182bb"
+        }
+      ],
+      "extra": {
+        "months": 48,
+        "metrics": 2,
+        "values": 96,
+        "max_abs_error": 3.3333333333333e-10
+      },
+      "timing": null
     },
     "2025-W05": {
       "change": "空间 COLLECT、参数依赖和几何明细。恢复华盛顿州 295 学区地图。6 条空间兼容警告。",

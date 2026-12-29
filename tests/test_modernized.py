@@ -20,8 +20,8 @@ class ModernizedTests(unittest.TestCase):
         self.assertEqual(len({row["case"] for row in rows}), len(rows))
         selected = {row["case"] for row in rows if row["result"] == "modernized"}
         self.assertEqual(set(index["cases"]), selected)
-        self.assertEqual(len(selected), 47)
-        self.assertEqual(sum(len(c["cloud"]) for c in index["cases"].values()), 49)
+        self.assertEqual(len(selected), 50)
+        self.assertEqual(sum(len(c["cloud"]) for c in index["cases"].values()), 52)
         for row in rows:
             if row["result"] != "none":
                 self.assertRegex(row["baseline_sha256"], "^[a-f0-9]{64}$")
@@ -40,6 +40,32 @@ class ModernizedTests(unittest.TestCase):
             for name in [*lock["sources"], *lock["files"]]:
                 self.assertNotIn(Path(name).suffix.lower(), (".twb", ".twbx"))
                 self.assertTrue((folder / name).resolve().is_relative_to(folder.resolve()))
+
+    def test_rebuild_ledger_and_supplemental_evidence(self):
+        with (ROOT / "coverage.csv").open(encoding="utf8", newline="") as f:
+            expected = {r["case"]: r["result"] for r in csv.DictReader(f) if r["result"] != "none"}
+        with (ROOT / "rebuilds.csv").open(encoding="utf8", newline="") as f:
+            rows = list(csv.DictReader(f))
+        self.assertEqual(len(rows), 510)
+        self.assertEqual({r["case"]: r["result"] for r in rows}, expected)
+        extra = json.loads((ROOT / "supplemental.json").read_bytes())
+        self.assertEqual(len(extra), 7)
+        self.assertEqual(set(extra), {k for k, v in expected.items() if v == "supplemental"})
+        pin = json.loads((ROOT / "results.json").read_bytes())["sdk_commit"]
+        self.assertRegex(pin, r"^[a-f0-9]{40}$")
+        for r in rows:
+            k = r["case"]
+            for key in ("builder_sha256", "verifier_sha256", "local_twbx_sha256"):
+                self.assertRegex(r[key], r"^[a-f0-9]{64}$")
+            if k in extra:
+                self.assertTrue(extra[k]["passed"])
+                self.assertEqual(extra[k]["artifact"], r["local_twbx_sha256"])
+                self.assertEqual(extra[k]["verifier_after"], r["verifier_sha256"])
+            if r["result"] == "modernized":
+                lock = json.loads((ROOT / "cases" / k / "replay.json").read_bytes())
+                self.assertEqual(r["sdk_commit"], pin)
+                self.assertEqual(r["builder_sha256"], lock["sources"]["build_replication.py"])
+                self.assertEqual(r["verifier_sha256"], lock["sources"]["verify_replication.py"])
 
     def test_no_escape_or_unverified_data(self):
         module = runpy.run_path(str(ROOT / "replay.py"))

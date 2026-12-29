@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "build_replication.py": "d2874a5b2c104dad07bbaa4478adc7da4cceebf9a87dc0a78a84b033c0db5f46",
+    "verify_replication.py": "dc07ac18044e2cf23e124d3211ce0e8f743ad80806945c082d51148348b4f88c",
+    "inputs/source-lock.json": "f0d370927252aa304604497b368e79896420e2ed2bb433edbe04618bd6069818"
+  },
+  "files": {
+    "inputs/assets/christmas-ornament.png": "d8f24087b816b054f316f38b538c1c8158fc724a7c79e67f3071e870c7aceb90",
+    "inputs/assets/christmas-tree.png": "0e33dd8779eb358967b118e53e9a707791a3fadb1de87dc9f13ffc0c7cc9e245",
+    "inputs/assets/star.png": "7b30fad4ff7f62a6b762a6c2740b549ca7dcae1d6a41dfd1165eb9bd7016d51b",
+    "inputs/calendar.hyper": "74c40212aa0173fbefa24403c6a9cf8652c74ff03098c9cc4d05e127a10a059f",
+    "inputs/federated_04jakgc1k2a0xz1dyckmx0.hyper": "3391a31672f8605f02718cd12d294277db1ac3623d51a9701ca1c103dfff57d5",
+    "inputs/federated_0647kt40xit7hq0zxnps10.hyper": "fbda1e195100e8152df4102142326aaee48bccae26da5b6ab137f4d5095c3efe",
+    "inputs/gradient.csv": "621be5937e60d4960616549dcf6ff049808f8a5f13aa9366d49e85e67540294d",
+    "inputs/gradient.hyper": "1d29ba8aa143ba5fc2170e4c22358a3c89324f78a81d881f7157aa3040ce52a7"
+  }
+}
