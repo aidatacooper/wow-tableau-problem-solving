@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-11-30",
+  "source_workbook": {
+    "filename": "2022_06_29_WW26_Dynamic_Relative_Date_Filter.twbx",
+    "bytes": 160026,
+    "sha256": "d15d12625541132639aeea40cec4a37848a860c9e7e76557590c4ea0fef0d2e6",
+    "url": "https://public.tableau.com/views/2022_06_29_WW26_Dynamic_Relative_Date_Filter/2022_06_29_WW26_Dynamic_Relative_Date_Filter"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/Sample _ Superstore.hyper",
+      "file": "inputs/Sample _ Superstore.hyper",
+      "bytes": 393216,
+      "sha256": "fca918fbd2bd89979c885bc4c01fdc6922bbce8241096a36f13686e230f16049"
+    },
+    {
+      "archive_path": "Data/Extracts/federated_1kok2zv06r68s61cj032r0.hyper",
+      "file": "inputs/federated_1kok2zv06r68s61cj032r0.hyper",
+      "bytes": 65536,
+      "sha256": "a184105affcecb2bbcb788b49dca5319632153cde619119159185f08c314fcec"
+    },
+    {
+      "archive_path": "Data/Extracts/federated_0hg1wr00pm4u99121eqho1.hyper",
+      "file": "inputs/federated_0hg1wr00pm4u99121eqho1.hyper",
+      "bytes": 65536,
+      "sha256": "086520b254d1da11909457a95aa3cdb7346529faa4b6e9f656907c225814695b"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

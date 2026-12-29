@@ -1,0 +1,12 @@
+{
+  "sources": {
+    "build_replication.py": "70fbd38f9d3969a7b19e44cccc2c785223544e6777c3cc0a45fc16d6fe0bd0d8",
+    "verify_replication.py": "53aa8bde75f169a772a423b7ebbda83ba931ca560284a6e10e4cdb27a894cc63",
+    "inputs/source-lock.json": "c7bdc1be9d817388c855d2c7f45f3eab43e9b4484f8fea7799b409053b0dd46c"
+  },
+  "files": {
+    "inputs/federated_0hg1wr00pm4u99121eqho1.hyper": "086520b254d1da11909457a95aa3cdb7346529faa4b6e9f656907c225814695b",
+    "inputs/federated_1kok2zv06r68s61cj032r0.hyper": "a184105affcecb2bbcb788b49dca5319632153cde619119159185f08c314fcec",
+    "inputs/Sample _ Superstore.hyper": "fca918fbd2bd89979c885bc4c01fdc6922bbce8241096a36f13686e230f16049"
+  }
+}

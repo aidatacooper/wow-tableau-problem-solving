@@ -1,0 +1,12 @@
+{
+  "sources": {
+    "build_replication.py": "ed5a6a8e61e430e1d9b8a168085fe83944e8f25fa8815e3b524b328de13b1218",
+    "verify_replication.py": "823355f27df06759b8c8429ae4bd23852bb533893b52c520afc8f0068a2e5bb3",
+    "inputs/source-lock.json": "04d914db30d4e1c08cdbd1089d8a856184596f4820822cf9f78a2fa2c37c5127",
+    "recalculate.py": "536991c57531f9949ab482d8f4799021b27cc505b8d8833c9b168a19a45f4886"
+  },
+  "files": {
+    "inputs/Orders (Sample - Superstore).hyper": "e44c13ad98f1459addb3f7037854ad45682c7085ffe52467e97de0b663c5b05c",
+    "evidence/recalculated-by-key.csv": "6133a4e7a6dc4710d2710be4bff9942de9f91bb7ebbd1ba599d4f9594cef9fd7"
+  }
+}

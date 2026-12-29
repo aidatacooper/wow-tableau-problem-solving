@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-02",
+  "source_workbook": {
+    "filename": "2024_03_06_WW10_Hospital_Wait_Times.twbx",
+    "bytes": 213027,
+    "sha256": "de57d1e5d6efcc59f5438704d63394e66d3864be24efb45464d90fa89470f6f0",
+    "url": "https://public.tableau.com/views/2024_03_06_WW10_Hospital_Wait_Times/2024_03_06_WW10_Hospital_Wait_Times"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Hospital ER (prepped).hyper",
+      "file": "inputs/Hospital ER (prepped).hyper",
+      "bytes": 524288,
+      "sha256": "19818ef329092adef5235f16e307b66fc488f94d3b81fb0480d50682bd826176"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

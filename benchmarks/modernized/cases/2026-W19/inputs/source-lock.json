@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-03",
+  "source_workbook": {
+    "filename": "2026_05_13_WW19_Customer_Spend_Insights.twbx",
+    "bytes": 113875,
+    "sha256": "7214a47c33c36929d24c3b8abdde8394a7de989384baece87e3a23d815dc9606",
+    "url": "https://public.tableau.com/views/2026_05_13_WW19_Customer_Spend_Insights/2026_05_13_WW19_Customer_Spend_Insights"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_17bqoej1p6snlw12b6m1a0.hyper",
+      "file": "inputs/federated_17bqoej1p6snlw12b6m1a0.hyper",
+      "bytes": 393216,
+      "sha256": "040e179e4f95ed5beeae627247a2b0eda90088885d60b77f36b44ea8e516e0e3"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

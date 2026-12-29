@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-03",
+  "source_workbook": {
+    "filename": "2025_01_10_Scatter_Zoom_Reset.twbx",
+    "bytes": 419742,
+    "sha256": "539a493a7290e457f6970a0634e56de525647725ab8caa5076209fdeecc43680",
+    "url": "https://public.tableau.com/views/2025_01_10_Scatter_Zoom_Reset/2025_10_01_WW40_Scatter_Zoom_Reset"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Orders (Sample - Superstore).hyper",
+      "file": "inputs/Orders (Sample - Superstore).hyper",
+      "bytes": 393216,
+      "sha256": "0b4581a2c05a17bfd306cc6d6253a4d2e1be5779c116e07c747cb4db6b1f3e14"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

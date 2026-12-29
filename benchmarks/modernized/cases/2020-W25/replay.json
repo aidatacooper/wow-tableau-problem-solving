@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "build_replication.py": "353b3e600e6b06bf967a6bb97513a99f1f31dafd250abe4f23ed857c94e1d919",
+    "verify_replication.py": "e6a0712014f1cfcdf528919a153fd3a9e007e692df1055f3c2b460c7ad30941b",
+    "inputs/source-lock.json": "fe2bcf4f08d2125a61f6a1c391b70a0151bf88e74448992481559eae5b8a4ebb"
+  },
+  "files": {
+    "inputs/shapes/Crust-150x150.png": "9079e4a889f9592277aaf264f4111e256a38058e3603a46368462b8a6adec5ae",
+    "inputs/shapes/Sauce-150x150.png": "62a739644e998e545ce8487cefe23058ba4c55a368b997b489de9dabe203435d",
+    "inputs/shapes/Size-150x150.png": "262500ba2f3623c85b2d44e88f90ef2f4446e0341885d1dc3ce9811ae53391a0",
+    "inputs/shapes/Toppings-150x150.png": "4bb3995bf1287934f0e3e8397aa9bf519735f0aa04cd744e39e1d463c188779b",
+    "inputs/Sheet1 (2020_06_17_WW25_Pizza Toppings).hyper": "4c7fbf2ad79e6eb105bdb62a8c8cc29aaf9f0238994c0c545836276cbdc0edff"
+  }
+}

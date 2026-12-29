@@ -1,0 +1,13 @@
+{
+  "sources": {
+    "build_replication.py": "044a13310e99990e1b917d695fa5d58f2a80311beeb720a799f82ed07acf7716",
+    "verify_replication.py": "f01cf6a929e9c111150dee7c0f7a38ed66c28a58bc96254403a26f0c4d264f26",
+    "inputs/source-lock.json": "363c4e840f0e69d3be569fe4f6acf8a456b78672a5c208d60b0c57206a1542c2"
+  },
+  "files": {
+    "inputs/manufacturers.csv": "e6f88ed6ad0b39311ed8cea391fac694a2651e66a9f47427651103de3cafe7f0",
+    "inputs/Sample - Superstore.hyper": "d24d0a0a2d3f2f115d51e075d71cc291c82b7791f19a5ae3187388ca622579da",
+    "evidence/cloud-author-dd22a702f0d7/receipt.json": "ce091c5c3b2b76b1c3f82dfadd71d913f4a5fd2052070b7b095eee5b6eab8334",
+    "evidence/cloud-author-dd22a702f0d7/sheet-1.csv": "374fc468d294502654c3796ba364cd03e8002c06e70495f6201d2c02183b1fe2"
+  }
+}

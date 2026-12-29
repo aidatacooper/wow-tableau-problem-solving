@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-02",
+  "source_workbook": {
+    "filename": "2025_04_02_WW14_Profit_Ratio_Bubble_Chart.twbx",
+    "bytes": 181082,
+    "sha256": "349edbdd95a004f1f1f993c66a36db93ea456c760a89d0afa4901a83fbb59bdf",
+    "url": "https://public.tableau.com/views/2025_04_02_WW14_Profit_Ratio_Bubble_Chart/2025_04_02_WW14_Profit_Ratio_Bubble_Chart"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Orders (Sample - Superstore).hyper",
+      "file": "inputs/Orders (Sample - Superstore).hyper",
+      "bytes": 524288,
+      "sha256": "e44c13ad98f1459addb3f7037854ad45682c7085ffe52467e97de0b663c5b05c"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-01",
+  "source_workbook": {
+    "filename": "2022_12_07_WW49_Pie_Chart_Map_Layers.twbx",
+    "bytes": 49855,
+    "sha256": "8b7a2bd1af26404f66c3cb8572b87565f869bb1c06d01e480483a99f3a82dd7e",
+    "url": "https://public.tableau.com/views/2022_12_07_WW49_Pie_Chart_Map_Layers/2022_12_07_WW49_Pie_Chart_Map_Layers"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/TableauTemp/TEMP_10dal6z0avel4017obl6a08o3uh8.hyper",
+      "file": "inputs/TEMP_10dal6z0avel4017obl6a08o3uh8.hyper",
+      "bytes": 196608,
+      "sha256": "c2a479f6aec5c100548538bbf515a6fb369db035d7b5acb3810f277bfe235abd"
+    }
+  ],
+  "source_workbook_used_by_builder": false,
+  "article": {
+    "url": "https://donnacoles.home.blog/2022/12/09/can-you-make-a-pie-chart/",
+    "path": "posts/2022-12-09-Can_you_make_a_pie_chart.html",
+    "sha256": "807d30ee4a846d5e668716c244dcfde88bf8ef9178a726e9df0579071e1a3033"
+  }
+}

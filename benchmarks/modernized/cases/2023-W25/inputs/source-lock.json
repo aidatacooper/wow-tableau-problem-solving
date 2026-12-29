@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-01",
+  "source_workbook": {
+    "filename": "2023_06_21_WW25_Percent_Diff_Date_Range.twbx",
+    "bytes": 172645,
+    "sha256": "c4662dae9ab24ca807b96228ff9e14b4e3a340a8e12126216f7e9f7e160a2821",
+    "url": "https://public.tableau.com/views/2023_06_21_WW25_Percent_Diff_Date_Range/2023_06_21_WW25_Percent_Diff_Date_Range"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/Sample _ Superstore.hyper",
+      "file": "inputs/Sample _ Superstore.hyper",
+      "bytes": 393216,
+      "sha256": "2e77873c4a87eff31337690e74636ab45bd9a6440b8b93ca58401abf4fc6c695"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

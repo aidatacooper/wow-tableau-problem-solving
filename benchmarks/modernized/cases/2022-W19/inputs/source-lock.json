@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-11-29",
+  "source_workbook": {
+    "filename": "2022_05_11_WW19_DashboardFormat.twbx",
+    "bytes": 275069,
+    "sha256": "74963f188681dc9e2fb90c9afee2c3f04c7b79668466767cd56d90234ac2f984",
+    "url": "https://public.tableau.com/views/2022_05_11_WW19_DashboardFormat/2022_05_11_WW19_Dashboard_Format"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_15xa4hu0gze1wl1g2y0ma0.hyper",
+      "file": "inputs/federated_15xa4hu0gze1wl1g2y0ma0.hyper",
+      "bytes": 589824,
+      "sha256": "2101399b394c0a9d073ee69a9fa5a56bf689ed0965d2fb0eda1bbb633ddee227"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

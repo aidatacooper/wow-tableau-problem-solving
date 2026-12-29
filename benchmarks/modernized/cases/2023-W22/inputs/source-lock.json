@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-01",
+  "source_workbook": {
+    "filename": "2023_05_31_Filter_Highlight.twbx",
+    "bytes": 369279,
+    "sha256": "83c1e93240285f83abff77c3b0d180a689f8e37228f124c5adcf0fb1b328a9d8",
+    "url": "https://public.tableau.com/views/2023_05_31_Filter_Highlight/2023_05_31_WW22_Filter_Highlight"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Data sources/Orders (Sample - Superstore).hyper",
+      "file": "inputs/Orders (Sample - Superstore).hyper",
+      "bytes": 458752,
+      "sha256": "0396de52b676d822fb0082649026d5e6fd0e68c4348d9813572aaf723721d14f"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

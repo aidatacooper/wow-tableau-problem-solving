@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-02",
+  "source_workbook": {
+    "filename": "2025_01_29_WW05_Spatial_Parameters.twbx",
+    "bytes": 87309133,
+    "sha256": "66afae5524c1e30bdbba485dc2847b5ddca2bfc9deb89436db118f42f78f926a",
+    "url": "https://public.tableau.com/views/2025_01_29_WW05_Spatial_Parameters/2025_01_29_WW05_Spatial_Parameters"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/School_District_Characteristics_-_Current.hyper",
+      "file": "inputs/School_District_Characteristics_-_Current.hyper",
+      "bytes": 104005632,
+      "sha256": "d614af1b9781e5f018d143d2c899b98c9b13333b21f4c62fe80478d80e06051f"
+    },
+    {
+      "archive_path": "Data/Datasources/School_Neighborhood_Poverty_Estimates%2C_2020-21.hyper",
+      "file": "inputs/School_Neighborhood_Poverty_Estimates%2C_2020-21.hyper",
+      "bytes": 4980736,
+      "sha256": "9b61604c727e0b85ae771a1e0f6646c88bcb2574bb7971bc97d5a0d13816d822"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-01",
+  "source_workbook": {
+    "filename": "2024_02_07_WW06_Top_Bottom_Variance.twbx",
+    "bytes": 71587,
+    "sha256": "f63805334998c69ea7ac4c808b91e85fe7da7df47a3d7186ee6ede835dc6b35a",
+    "url": "https://public.tableau.com/views/2024_02_07_WW06_Top_Bottom_Variance/2024_02_07_WW06_Top_Bottom_Variance_Rank"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Orders (Sample - Superstore).hyper",
+      "file": "inputs/Orders (Sample - Superstore).hyper",
+      "bytes": 262144,
+      "sha256": "9b3b7eb8e0f585d915e8b663fac8ff638f53dd432a5a25ee51d889bc2f6795d0"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

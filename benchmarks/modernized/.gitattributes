@@ -1,0 +1,3 @@
+cases/**/*.py text eol=lf
+cases/**/inputs/source-lock.json -text diff whitespace=cr-at-eol
+cases/**/input-hashes.json -text diff whitespace=cr-at-eol

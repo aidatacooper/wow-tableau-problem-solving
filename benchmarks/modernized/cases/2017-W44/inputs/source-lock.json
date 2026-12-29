@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2017-W44.twbx",
+    "bytes": 427914,
+    "sha256": "bfad4fe28025377b84c5b84245bc42a982c64c58ddc4d8fbdcea44cbb5de501a",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayCustomerCohorts/CustomerCohorts"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1sk1wzn1qt1uh114r64y11.hyper",
+      "file": "inputs/federated_1sk1wzn1qt1uh114r64y11.hyper",
+      "bytes": 655360,
+      "sha256": "54e95e370a6c091bbc155b8635e308cc13e12d3448739ed4ed7d187fe16abe64"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

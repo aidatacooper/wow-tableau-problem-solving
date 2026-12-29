@@ -14,6 +14,14 @@ visual difference changes the answer or makes the workbook unusable.
 “Training” in this repository means improving the case workflow, skills, and
 tools through evidence from real cases. It does not mean model fine-tuning.
 
+## Replaying historical solutions
+
+[Review 511 challenges and run 47 modernized cases](benchmarks/modernized/).
+Of 510 available Python builders, 500 produced a package that passed its
+local checks. Ten passed schema validation with case-level gaps. Compare
+package sizes and build times before replacing a working solution.
+The historical catalogue retains its original acceptance ratings.
+
 ## Workbook SDK regression checks
 
 [Four data-locked rebuilds and a small generated example](benchmarks/sdk-controls/)

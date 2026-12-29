@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-11-30",
+  "source_workbook": {
+    "filename": "2022_10_12_WW41_YoY_Comparison.twbx",
+    "bytes": 151832,
+    "sha256": "f0f4135cf09cdd4c2b1db142ec4d0877a80c9c3dfc90760595252d0eff978f5b",
+    "url": "https://public.tableau.com/views/2022_10_12_WW41_YoY_Comparison/2022_10_12_WW41_YoY_Comparison"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/Sample _ Superstore.hyper",
+      "file": "inputs/Sample _ Superstore.hyper",
+      "bytes": 393216,
+      "sha256": "2b24a4ffc0f684bbae1b373ac90f1408a3185157a39c4a568674d51d12279d4c"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

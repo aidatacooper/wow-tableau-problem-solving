@@ -1,0 +1,11 @@
+{
+  "sources": {
+    "build_replication.py": "29e620f162504d45bf4456272745b144cc85a28069d680c8c7a82a8edc6a9153",
+    "verify_replication.py": "f03794d802a51d38e8b4194a82fe3edb0302df5d9f6ca124f732ec410cf1317a",
+    "inputs/source-lock.json": "7f79352b15b5864d0d2fa73756407a9d79ad5c65a013b527ea5e55f41adfa4ba"
+  },
+  "files": {
+    "inputs/dc-grocery-clean.hyper": "a1b518b6f161138da78191bda1289b738abf72862ab9ab9627a4294a4934d337",
+    "inputs/Orders (Sample - Superstore).hyper": "c079e360ff7ee2a8859a6e4ade2457da7a7b357de505c611292c076a43357120"
+  }
+}

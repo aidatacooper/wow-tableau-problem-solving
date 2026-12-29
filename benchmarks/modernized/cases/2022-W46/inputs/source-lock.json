@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-01",
+  "source_workbook": {
+    "filename": "2022_11_16_WOW46_HexMaps.twbx",
+    "bytes": 330812,
+    "sha256": "ae135949e14b6b7832b3849c380f12ad765b8e02e268afbc65a3473ba3d6b59e",
+    "url": "https://public.tableau.com/views/2022_11_16_WOW46_HexMaps/2022_11_16_WOW46_HexMaps"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1iz0ue61dariw41chpwv80.hyper",
+      "file": "inputs/federated_1iz0ue61dariw41chpwv80.hyper",
+      "bytes": 393216,
+      "sha256": "81c12dbc62beb138c58b36fc0bc67c3bca1dd3c4ef4b5583a3f5f9d74d3dcde0"
+    }
+  ],
+  "source_workbook_used_by_builder": false,
+  "article": {
+    "url": "https://donnacoles.home.blog/2022/11/17/lets-build-a-map/",
+    "path": "posts/2022-11-17-Let’s_Build_a_Map!.html",
+    "sha256": "d2ab760a01408d2390a7a0e51c50eab6fb9844549a6fddb65ddfb1c418c4c537"
+  }
+}

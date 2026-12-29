@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-02",
+  "source_workbook": {
+    "filename": "2024_07_03_WW27_Date_Filtering.twbx",
+    "bytes": 332636,
+    "sha256": "d96a9e2f5faca4791d312fff4227c55b201fb0c18ccb95c8bc0209e04b438552",
+    "url": "https://public.tableau.com/views/2024_07_03_WW27_Date_Filtering/2024_07_03_WW27_Date_Filtering"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0hbsc641u4byb812c11nb1.hyper",
+      "file": "inputs/federated_0hbsc641u4byb812c11nb1.hyper",
+      "bytes": 196608,
+      "sha256": "ea8d52e43ef71abf16da1ffd87bff01454af541c40893f779a4b98a63ec3d80b"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}
