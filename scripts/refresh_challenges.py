@@ -39,8 +39,49 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
+def audit_status(row):
+    """Require a complete, hash-bound review before promoting a challenge."""
+    def digest(value):
+        return isinstance(value, str) and bool(re.fullmatch(r"[0-9a-f]{64}", value))
+
+    cloud = row.get("cloud")
+    images = row.get("screenshots_sha256")
+    if (
+        row.get("scope") != "full"
+        or row.get("functional") != "pass"
+        or row.get("xsd") != "pass"
+        or row.get("desktop") != "LOADED"
+        or not digest(row.get("workbook_sha256"))
+        or not isinstance(cloud, list) or not cloud
+        or not isinstance(images, dict) or not images
+        or not all(digest(value) for value in images.values())
+    ):
+        return "partial"
+    for view in cloud:
+        if (
+            not isinstance(view, dict)
+            or not digest(view.get("png"))
+            or not digest(view.get("csv"))
+            or view.get("repeat") != view["png"]
+        ):
+            return "partial"
+    return "accepted"
+
+
+def reviewed_cases():
+    rows = read(ROOT / "benchmarks/strict-40/index.json")
+    by_id = {}
+    for row in rows:
+        cid = row["case_id"]
+        if cid in by_id:
+            raise ValueError(f"Duplicate reviewed case {cid}")
+        by_id[cid] = row
+    return by_id
+
+
 def evidence(extra=()):
     """Keep the independent acceptance scopes intact. Never infer a pass from a file."""
+    reviewed = reviewed_cases()
     archive = {p["file"]: p["link"] for p in read(ROOT / "index.json")["posts"]}
     for path in [ROOT / "usage/case-index.json", *extra]:
         for case in read(path)["cases"]:
@@ -54,7 +95,19 @@ def evidence(extra=()):
                     state = "partial"
             if state not in ("verified", "historical", "blocked"):
                 state = "partial"
-            yield case["case_id"], src.get("challenge") or {}, state, blog
+            cid = case["case_id"]
+            if cid not in reviewed:
+                yield cid, src.get("challenge") or {}, state, blog
+            else:
+                # Preserve the blog link for the Donna join on this same case.
+                reviewed[cid]["blog"] = blog or reviewed[cid].get("blog")
+    for cid, row in reviewed.items():
+        yield (
+            cid,
+            {"url": row["challenge"], "wordpress_post_id": row["wordpress_post_id"]},
+            audit_status(row),
+            row.get("blog"),
+        )
     for cid, row in read(ROOT / "benchmarks/wow-133/index.json").items():
         checked = row["review"] == "passed" and row.get("reviewed_twbx_sha256")
         status = "accepted" if checked else "excluded" if row["review"] == "excluded" else "partial"

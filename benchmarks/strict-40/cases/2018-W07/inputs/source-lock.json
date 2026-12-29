@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2018-W07.twbx",
+    "bytes": 344806,
+    "sha256": "a066ab2a42d7bd7876805e096a7d9d042eaa93b03954cb4c99341cafc59a1c03",
+    "url": "https://public.tableau.com/views/MAXandMINSalesbyMonth/MAXandMINSalesbyMonth"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/TableauTemp/TEMP_1or5t8b0cz6fs417n2hk31lo0r87.hyper",
+      "file": "inputs/TEMP_1or5t8b0cz6fs417n2hk31lo0r87.hyper",
+      "bytes": 851968,
+      "sha256": "24efb646095697d9619982edd12e75d29743998636183d9f60ac59fd0dd5c3ec"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

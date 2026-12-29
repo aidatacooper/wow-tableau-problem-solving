@@ -114,3 +114,40 @@ class Challenges(unittest.TestCase):
         path = catalog.SNAPSHOT / "challenges.csv"
         for ref in ["23328", cases[23328]["official"], cases[23328]["donna"]]:
             self.assertEqual(from_catalogue(ref, path)["post_id"], "23328")
+
+
+class ReviewEvidenceTests(unittest.TestCase):
+    def test_review_requires_all_artifacts_and_full_scope(self):
+        row = next(x for x in catalog.reviewed_cases().values() if x["scope"] == "full")
+        self.assertEqual(catalog.audit_status(row), "accepted")
+        for key in ("workbook_sha256", "screenshots_sha256", "desktop", "cloud",
+                    "functional", "xsd", "scope"):
+            with self.subTest(key=key):
+                self.assertEqual(catalog.audit_status({**row, key: None}), "partial")
+        view = row["cloud"][0]
+        for change in ({"repeat": "abcd"}, {"csv": None}, {"png": None}):
+            self.assertEqual(
+                catalog.audit_status({**row, "cloud": [{**view, **change}]}), "partial"
+            )
+
+    def test_batch_is_bound_to_official_articles_and_checked_sources(self):
+        import hashlib
+
+        reviews = catalog.reviewed_cases()
+        self.assertEqual(len(reviews), 40)
+        self.assertEqual(len({r["wordpress_post_id"] for r in reviews.values()}), 40)
+        current = list(catalog.evidence())
+        self.assertEqual(sum(r["batch"] == "rebuild" for r in reviews.values()), 25)
+        for cid, row in reviews.items():
+            with self.subTest(key=row["key"]):
+                expected = "partial" if row["key"] == "2021-W43" else "accepted"
+                self.assertEqual(catalog.audit_status(row), expected)
+                matches = [(ref, state) for name, ref, state, _ in current if name == cid]
+                self.assertEqual(len(matches), 1)
+                self.assertEqual(matches[0][0]["wordpress_post_id"], row["wordpress_post_id"])
+                self.assertEqual(matches[0][1], expected)
+                if row["batch"] == "rebuild":
+                    folder = catalog.ROOT / "benchmarks/strict-40/cases" / row["key"]
+                    for name, digest in row["source_sha256"].items():
+                        data = (folder / name).read_bytes().replace(b"\r\n", b"\n")
+                        self.assertEqual(hashlib.sha256(data).hexdigest(), digest)

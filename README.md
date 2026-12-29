@@ -14,6 +14,17 @@ visual difference changes the answer or makes the workbook unusable.
 “Training” in this repository means improving the case workflow, skills, and
 tools through evidence from real cases. It does not mean model fine-tuning.
 
+## Rechecking 40 challenges
+
+[Review, Python builds and verification steps](benchmarks/strict-40/) ·
+[Per-case results](benchmarks/strict-40/index.json)
+
+The review covers 15 earlier passes and 25 rebuilt workbooks. 39 met the
+original requirements. The 2021 W43 workbook passed the functional checks
+with the Tableau Public web-authoring requirement waived. Its original
+challenge status stays partial. The catalogue joins the results by official
+article ID whenever it refreshes.
+
 ## Tableau challenge catalogue
 
 [Latest catalogue](https://github.com/aidatacooper/wow-tableau-problem-solving/tree/challenge-catalogue) · [Backlog](https://github.com/aidatacooper/wow-tableau-problem-solving/blob/challenge-catalogue/backlog.csv) · [Refresh history](https://github.com/aidatacooper/wow-tableau-problem-solving/actions/workflows/refresh-challenges.yml) · [双数据源说明](challenges)

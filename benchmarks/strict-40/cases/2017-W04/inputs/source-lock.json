@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2017-W04.twbx",
+    "bytes": 41622,
+    "sha256": "49d18580e3d6898f006670b07eb32ea3fd7be6af73f55a06c9e5d94423d73f5e",
+    "url": "https://public.tableau.com/views/WorkoutWednesdayWeek4/Commonbaselinechart"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_0kdltf81tpxlgd1apd6x60.hyper",
+      "file": "inputs/federated_0kdltf81tpxlgd1apd6x60.hyper",
+      "bytes": 131072,
+      "sha256": "405b7afd6cdb4361328e870894fef88fb53fb02c7fc0db1e22f470b2ec271468"
+    },
+    {
+      "archive_path": "Data/Extracts/dataengine_0gac9sq1c33qdx1b5rj8b.hyper",
+      "file": "inputs/dataengine_0gac9sq1c33qdx1b5rj8b.hyper",
+      "bytes": 131072,
+      "sha256": "8a963c5a968c6fc2c9ba3eed29092ced825125d540ad01e2e57fef4411faf04f"
+    }
+  ],
+  "source_workbook_used_by_builder": false,
+  "corroborating_workbook": {
+    "filename": "2017-W05.twbx",
+    "bytes": 61513,
+    "sha256": "88d18edd2edfe32a9fe9227893bb48e509359cf48091bf14b87f08c492d3dbad",
+    "url": "https://public.tableau.com/views/DistributionBandswithMedians/NFL"
+  }
+}

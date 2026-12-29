@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-12",
+  "source_workbook": {
+    "filename": "2017-W02.twbx",
+    "bytes": 431355,
+    "sha256": "b6e427e08d4664726b439ed0e93c470ff834576c31aad2a99af7d5419de4c239",
+    "url": "https://public.tableau.com/views/2_shownothing/SalesReport"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1w6ljwc08g03ib1egeuj41.hyper",
+      "file": "inputs/federated_1w6ljwc08g03ib1egeuj41.hyper",
+      "bytes": 655360,
+      "sha256": "16ebcbf3a10bc5760a4721c20dd708a942a01c7a61e720fa1f01040e45dff75a"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

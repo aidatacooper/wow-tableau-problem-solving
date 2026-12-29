@@ -13,6 +13,7 @@ on:
       - "challenges/mappings.json"
       - "usage/case-index.json"
       - "benchmarks/wow-133/index.json"
+      - "benchmarks/strict-40/**"
       - "benchmarks/*/acceptance.json"
 
 concurrency:

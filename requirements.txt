@@ -1,4 +1,4 @@
-cwtwb @ git+https://github.com/aidatacooper/cwtwb.git@81362658fa1856ce98e86033b05e9f77c6bdad47
+cwtwb @ git+https://github.com/aidatacooper/cwtwb.git@0e9050dd309fcbe95b5d87ea5a88b80ed3c87d3d
 # Required by use_hyper schema introspection for independent case builds.
 tableauhyperapi==0.0.26700
 # Used by reproducible Cloud capture scripts; credentials stay in process environment.
