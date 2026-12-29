@@ -66,7 +66,7 @@ def make_extract(destination):
 def tooltip(editor, sheet, fields, pane_index=0):
     runs = []
     for index, (label, field) in enumerate(fields):
-        runs.extend(({'text': ('Æ\n' if index else '') + label, 'fontcolor': '#666666'}, {'field': field, 'bold': True}))
+        runs.extend(({'text': ('\n' if index else '') + label, 'fontcolor': '#666666'}, {'field': field, 'bold': True}))
     editor.configure_custom_tooltip(sheet, runs, pane_index=pane_index)
 
 
@@ -93,9 +93,10 @@ def sheets(editor):
                   ('Grid column: ', 'AVG(Tile Column)'), ('Grid row: ', 'AVG(Tile Row)')]
     order_filter = [{'column': GRAIN, 'values': ['Order']}]
     common = {'detail': STATE, 'color': RATIO}
-    tile = {**common, 'mark_type': 'Polygon', 'path': 'Tile Path',
+    grid_tip = [field for _, field in map_fields[2:]]
+    tile = {**common, 'tooltip': grid_tip, 'mark_type': 'Polygon', 'path': 'Tile Path',
             'mark_style': {'has-stroke': 'false', 'mark-transparency': '178'}}
-    outline = {**common, 'mark_type': 'Multipolygon', 'geometry': 'Geometry (generated)',
+    outline = {**common, 'tooltip': grid_tip, 'mark_type': 'Multipolygon', 'geometry': 'Geometry (generated)',
                'mark_style': {'size': '4.3', 'has-stroke': 'true', 'mark-transparency': '105'}}
     color = {'field': RATIO, 'palette': 'orange-blue diverging', 'center': 0}
     clean = {'hide_gridlines': True, 'hide_borders': True, 'hide_table_dividers': True}
@@ -118,7 +119,8 @@ def sheets(editor):
     scatter_fields = [('State: ', STATE), ('Sales: ', 'SUM(Sales Amount)'),
                       ('Profit: ', 'SUM(Profit Amount)'), ('Profit Ratio: ', RATIO)]
     editor.configure_layered_chart(SCATTER, columns=[SALES], rows=[PROFIT], panes=[
-        {**common, 'mark_type': 'Circle', 'mark_style': {'size': '1.25', 'mark-transparency': '190'}},
+        {**common, 'tooltip': [field for _, field in scatter_fields[1:3]],
+         'mark_type': 'Circle', 'mark_style': {'size': '1.25', 'mark-transparency': '190'}},
     ], filters=order_filter)
     tooltip(editor, SCATTER, scatter_fields)
     editor.configure_worksheet_style(SCATTER, **clean, background_color=BACKGROUND, color_style=color,
@@ -127,7 +129,7 @@ def sheets(editor):
                                                                fixed_axis(PROFIT, 'rows', -32000, 85000)]})
 
     editor.configure_chart(TREND, mark_type='Line', columns=[MONTH], rows=[SALES],
-                           tooltip=["MIN(Order Month)"], filters=order_filter)
+                           tooltip=["MIN(Order Month)", "SUM(Sales Amount)"], filters=order_filter)
     tooltip(editor, TREND, [('Order Month: ', 'MIN(Order Month)'), ('Sales: ', 'SUM(Sales Amount)')])
     editor.configure_worksheet_style(TREND, **clean, hide_zeroline=True, background_color='#00000000',
                                      pane_mark_style={'mark-color': '#898989'},

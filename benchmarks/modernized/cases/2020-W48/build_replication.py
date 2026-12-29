@@ -43,7 +43,24 @@ def build():
         e.add_calculated_field(
             name, formula, datatype=dtype, role=role, field_type=kind
         )
+    # The source is a time of day anchored to 1899. Keep the original
+    # date pills on each mark, but show a locale-independent 24-hour clock.
+    for part in ("Start", "End"):
+        field = f"[{part} time]"
+        e.add_calculated_field(
+            part + " clock",
+            f"RIGHT('0'+STR(DATEPART('hour',{field})),2)+':'"
+            f"+RIGHT('0'+STR(DATEPART('minute',{field})),2)",
+            datatype="string", role="dimension", field_type="nominal",
+        )
     e.add_worksheet("Viz")
+    # Both the narrow coloured bar and the duration bar must carry the
+    # fields used by the custom tooltip. Keep the original time on MIN.
+    hover_fields = [
+        "ATTR(Session Title)", "ATTR(Session Description)", "MIN(Start time)",
+        "MIN(End time)", "AVG(Duration (mins))", "ATTR(Location)",
+        "ATTR(Start clock)", "ATTR(End clock)",
+    ]
     e.configure_layered_chart(
         "Viz",
         columns=["EXACTDATE(Start time)"],
@@ -53,7 +70,7 @@ def build():
             {
                 "mark_type": "Bar",
                 "axis": "# of Turkeys",
-                "tooltip": ["MIN(Start time)"],
+                "tooltip": hover_fields,
                 "color": "Location",
                 "color_map": {
                     "Recording": "#664e3c",
@@ -66,7 +83,7 @@ def build():
             {
                 "mark_type": "Bar",
                 "axis": "# of Turkeys",
-                "tooltip": ["MIN(Start time)"],
+                "tooltip": hover_fields,
                 "size": "AVG(Duration Proportion of Day)",
                 "mark_sizing": {
                     "mark_sizing_setting": "marks-scaling-on",
@@ -82,12 +99,12 @@ def build():
         {"field": "ATTR(Session Title)", "bold": True, "fontsize": 12},
         {"text": "\n"},
         {"field": "ATTR(Session Description)", "bold": True},
-        {"text": "\n\n"},
+        {"text": "  ·  "},
         {"field": "# of Turkeys", "bold": True, "fontsize": 12},
         {"text": " Turkeys Attended\n"},
-        {"field": "MIN(Start time)", "bold": True},
+        {"field": "ATTR(Start clock)", "bold": True},
         {"text": " - "},
-        {"field": "ATTR(End time)", "bold": True},
+        {"field": "ATTR(End clock)", "bold": True},
         {"text": " ["},
         {"field": "AVG(Duration (mins))", "bold": True},
         {"text": " mins]\n"},
@@ -142,6 +159,8 @@ def build():
             ],
         },
         label_formats=[
+            {"field": "MIN(Start time)", "text-format": "*h:nn AMPM"},
+            {"field": "MIN(End time)", "text-format": "*h:nn AMPM"},
             {
                 "field": "EXACTDATE(Start time)",
                 "text-format": "*h:nn AMPM",

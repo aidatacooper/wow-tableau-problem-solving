@@ -100,6 +100,10 @@ def check(root,rows,raw):
         assert p.find('encodings/tooltip') is not None
         assert p.find('encodings/tooltip').get('column')==ref('attr:Game Tooltip:nk')
     assert circle.find('encodings/color').get('column')==ref('sum:'+ids['Score Difference']+':qk')
+    season = columns['[' + ids['Season'] + ']']
+    assert season.find('calculation').get('formula') == 'STR([Year])'
+    season_ref = ref('attr:' + ids['Season'] + ':nk')
+    assert season_ref in refs(etree.tostring(area.find('customized-tooltip')).decode())
     assert not area.findall('encodings/lod')
     # Every custom-tooltip token is queried in that pane or is already on a shelf.
     for p in panes:

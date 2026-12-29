@@ -49,6 +49,9 @@ def verify():
 
 def check(root, fields, formulas, query):
     table = root.find("worksheets/worksheet[@name='Table']/table")
+    widths = table.findall("style/style-rule[@element='header']/format[@attr='width']")
+    assert any("Customer Name" in x.get("field", "") and int(x.get("value")) >= 160
+               for x in widths), [x.attrib for x in widths]
     sort, = table.findall("view/manual-sort")
     assert sort.get("column").endswith(".[:Measure Names]")
     order = [json.loads(b.text) for b in sort.findall("dictionary/bucket")]

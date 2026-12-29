@@ -62,6 +62,20 @@ def check(root, fields, formulas, query):
     sort, = selector.findall("manual-sort")
     assert fields["Month Label"].get("name")[1:-1] in sort.get("column")
     assert selector.find("shelf-sorts") is None
+    # Month Label is text. The action needs the full month-start date
+    # on the selector mark, not the month number or just a datasource field.
+    assert formulas["Order Date Month"] == "DATE(DATETRUNC('month',[Order Date]))"
+    date_column = fields["Order Date Month"]
+    assert date_column.get("datatype") == fields["Date"].get("datatype") == "date"
+    dep, = [d for d in selector.findall("datasource-dependencies") if d.get("datasource") != "Parameters"]
+    pill, = [n for n in dep.findall("column-instance") if n.get("column") == date_column.get("name")]
+    assert (pill.get("derivation"), pill.get("type")) == ("None", "quantitative")
+    assert pill.get("name") == f"[none:{date_column.get('name')[1:-1]}:qk]"
+    ref = f"[{dep.get('datasource')}].{pill.get('name')}"
+    mark, = root.findall("worksheets/worksheet[@name='Date Selector']/table/panes/pane/encodings/lod")
+    assert mark.get("column") == ref
+    action, = root.findall("actions/edit-parameter-action[@caption='Set Date']")
+    assert action.find("params/param[@name='source-field']").get("value") == ref
     expected = {
         "Set Date": ("Date Selector", "Order Date Month", "Date"),
         "Pick Time Range": ("Pick Time Selector", "Pick Time Range", "Time Range"),
@@ -95,6 +109,31 @@ def check(root, fields, formulas, query):
     )[0]
     assert abs(sum(s for _, _, s in rows[2:11]) - current) < 1e-6
     assert abs(sum(s for _, _, s in rows[11:20]) - prior) < 1e-6
+    # For every selectable month and non-YTD window, compare the date
+    # boundaries against independently bucketed, descending monthly totals.
+    windows = query("""
+        WITH calendar AS (
+            SELECT DISTINCT DATE_TRUNC('month',"Order Date")::date AS chosen
+            FROM "Extract"."Extract"
+        )
+        SELECT chosen, n,
+            SUM(CASE WHEN "Order Date" >= chosen - (n - 1) * INTERVAL '1 month'
+                THEN "Sales" ELSE 0 END),
+            SUM(CASE WHEN "Order Date" < chosen - (n - 1) * INTERVAL '1 month'
+                THEN "Sales" ELSE 0 END)
+        FROM calendar CROSS JOIN (VALUES(3),(6),(9),(12)) AS spans(n)
+            JOIN "Extract"."Extract" ON "Order Date" < chosen + INTERVAL '1 month'
+            AND "Order Date" >= chosen - (2 * n - 1) * INTERVAL '1 month'
+        GROUP BY chosen, n""")
+    assert len(windows) == 48 * 4
+    for chosen, n, recent, preceding in windows:
+        assert chosen.day == 1
+        index = months.index(f"{month_name[chosen.month]} {chosen.year}")
+        assert abs(recent - sum(row[2] for row in rows[index:index+n])) < 1e-6
+        assert abs(preceding - sum(row[2] for row in rows[index+n:index+2*n])) < 1e-6
+    dec3, = [(round(recent, 2), round(preceding, 2)) for chosen, n, recent, preceding in windows
+             if (chosen.year, chosen.month, n) == (2019, 12, 3)]
+    print("PASS: 192 end-month/period comparisons; 2019-12 three-month sales", dec3)
     print(f"PASS: 48 months, two parameter actions, 9-month sales {current:.2f} vs {prior:.2f}")
 
 

@@ -42,6 +42,9 @@ def build():
     for field in ('Cumulative Differential', 'Year', 'Home Score', 'Visiting Score'):
         e.set_field_format(field,'0')
     e.set_field_format('Result','*"Win";"Loss";"Tie"')
+    # Integer ATTR formatting in Cloud can add a thousands separator to a year.
+    e.add_calculated_field('Season', 'STR([Year])', datatype='string',
+                           role='dimension', field_type='nominal')
     headers=['Home Team','Total Games','W-L-T','Win %']
     e.add_worksheet('Game Results')
     e.configure_layered_chart('Game Results',columns=['YEARTRUNC(Game Date)'],
@@ -54,7 +57,7 @@ def build():
              'color':'SUM(Score Difference)','tooltip':['Game Tooltip'],
              'mark_sizing_off':True,'mark_style':{'size':'1.42'}},
             {'axis':'SUM(Cumulative Differential)','mark_type':'Area',
-             'tooltip':['Home Team','ATTR(Year)','SUM(Cumulative Differential)'],
+             'tooltip':['Home Team','ATTR(Season)','SUM(Cumulative Differential)'],
              'mark_style':{'mark-color':'#3d78a8'}}])
     e.configure_worksheet_style('Game Results',axis_style={'encodings':[
         {'field':'SUM(Result)','class':'1','scope':'rows','fold':True,'synchronized':True}],
@@ -63,7 +66,7 @@ def build():
     for pane in (0,1):
         e.configure_custom_tooltip('Game Results',[{'field':'ATTR(Game Tooltip)'}],pane_index=pane)
     e.configure_custom_tooltip('Game Results',[{'field':'Home Team'},{'text':' — '},
-        {'field':'ATTR(Year)'},{'text':': cumulative wins minus losses '},
+        {'field':'ATTR(Season)'},{'text':': cumulative wins minus losses '},
         {'field':'SUM(Cumulative Differential)'}],pane_index=2)
     e.add_dashboard('Thanksgiving NFL Games',width=1200,height=800,
         layout={'type':'container','direction':'vertical','children':[

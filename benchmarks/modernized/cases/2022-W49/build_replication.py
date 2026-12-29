@@ -17,12 +17,12 @@ DATA = 'Segment Sales'
 COLORS = {'Consumer': '#f5b800', 'Corporate': '#4461a1', 'Home Office': '#df5f50'}
 CHALLENGE_URL = 'https://www.workout-wednesday.com/wow2022w49/'
 WHITE = '#ffffff'
-# 固定 500 点画布上的 Tableau 标记尺寸。按同一比例放大三层，保留环宽比例。
-OUTER_SIZE = 33.30
-WHITE_SIZE = 32.23
-INNER_SIZE = 31.23
-# 标签由扇区中线及文字框共同定位，单独增加透明饼的半径约 25 点。
-LABEL_SIZE = 9.35
+# Cloud limits pie radii on the standalone map. Keep the white spacer
+# and inner pie below the cap so the outer wedges remain selectable.
+OUTER_SIZE = 15.0
+WHITE_SIZE = 14.3
+INNER_SIZE = 13.5
+LABEL_SIZE = 2.4
 
 
 def zone(kind, x, y, width, height, **options):
@@ -69,7 +69,7 @@ def add_map_and_data(editor):
         {'field': 'Segment', 'fontsize': 9, 'fontcolor': '#222222'},
     ], pane_index=1)
     editor.configure_custom_label(CHART, [
-        {'field': 'SUM(Sales)', 'fontsize': 11, 'fontcolor': '#222222'},
+        {'field': 'SUM(Sales)', 'fontsize': 8, 'fontcolor': '#222222'},
         {'text': '\n'}, {'field': '[Pct]', 'fontsize': 9, 'fontcolor': '#222222'},
     ], pane_index=4)
     for pane in (1, 3):

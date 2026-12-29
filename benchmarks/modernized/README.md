@@ -1,7 +1,7 @@
 # Replaying old solutions with current cwtwb
 
 [Review all 511 challenges](coverage.csv) · [50 case directories](cases/) ·
-[Measured results](results.json) · [Replay script](replay.py)
+[Measured results](results.json) · [Browser checks](browser.csv) · [Replay script](replay.py)
 
 The audit identified 510 Python builders. Each produced a package that passed
 the XML schema check, including the migrated candidates. The table covers
@@ -65,16 +65,60 @@ Historical acceptance ratings and original files are preserved.
 | [2025-W01](cases/2025-W01/) | Share four year boundaries across area and line layers | The four exported layers agreed. Both series matched independent calculations for 48 months within 1e-9. |
 
 37 of 50 packages are smaller. The combined size rose from 92,880,285 to
-96,813,431 bytes. The Washington school map accounts for 4,376,133 extra
+96,814,104 bytes. The Washington school map accounts for 4,376,133 extra
 bytes. Use the per-case results when choosing between versions.
 
 For the 19 cases with paired timings, the old and new scripts each ran
 three times in alternating order with the same interpreter and local SDK
 within each pair. Times include Python startup and writing the workbook,
 excluding input staging and verification. The sum of case medians went
-from 26.721 s to 25.115 s. Thirteen improved. Results reflect a shared
+from 27.667 s to 25.997 s. Twelve improved. Results reflect a shared
 Windows machine under load. They do not measure Tableau rendering or
 query latency. Blank timings indicate no matched pair.
+
+## What worked in Tableau Cloud
+
+The [browser ledger](browser.csv) records the paths exercised on all 50
+packages. It covers the 52 dashboards and the standalone Map worksheet
+in 2022-W49. Customer names, private Cloud links, data extracts and
+screenshots stay out of the ledger. These are sampled interactions.
+Historical case ratings are unchanged.
+
+Eight packages changed after the first browser run. Each was rebuilt,
+opened in Desktop and exported from Cloud again before browser retesting.
+
+| Case | Why the browser check mattered | Observed after the fix |
+|---|---|---|
+| [2019-W35](cases/2019-W35/) | The drill action could sum a level across many records. | Collapsing to three categories and reopening the nine Office Supplies subcategories worked. |
+| [2019-W41](cases/2019-W41/) | A selection narrowed the customer column on reset. | The name and headers stayed readable after clearing. Four exported measures agreed for 720 customers. |
+| [2019-W42](cases/2019-W42/) | A highlighted month could leave the line chart unchanged. | Choosing December updated both the title and the three-month trend to October–December. |
+| [2020-W48](cases/2020-W48/) | Both bars needed the tooltip fields, and source timestamps included a date in 1899. | Lunch displayed 11:45–12:15 and 292 attendees. Both layers agreed across 17 sessions. |
+| [2021-W47](cases/2021-W47/) | Numeric year formatting added a thousands separator. | The two cumulative tooltips displayed 2020 with differentials of 7 and −3. |
+| [2021-W52](cases/2021-W52/) | A subtotal tooltip rendered a percentage as $0. | January showed 33% for Furniture, $11,285 for Chairs and $94,925 in total. |
+| [2022-W46](cases/2022-W46/) | The map, scatter plot and trend needed distinct mark details. | California showed $457,687.63 in sales and $76,381.39 in profit. December showed $85,175.03. |
+| [2022-W49](cases/2022-W49/) | The standalone map had overlapping labels and an inaccessible outer ring. | The inner pie and outer ring both showed the same three rounded segment shares. The dashboard PNG was unchanged. |
+
+The recorded sample includes 411 screenshots and 305 interactions.
+The action count excludes page loads, cursor moves away and passive
+captures. Three actual downloads in 2022-W19 are counted separately.
+The image was 1100 × 850, the PDF had one page and the PowerPoint file
+had two slides. On the 2025-W05 school map, zooming out from the two
+nearby Odessa schools revealed roads on the dark basemap.
+
+### Check a private evidence archive
+
+If you have the matching archive, run this command from the repository root.
+
+```sh
+python benchmarks/modernized/verify_browser.py path/to/archive.zip
+```
+
+The check compares the packaged workbooks, Cloud PNG and CSV exports,
+frame manifests, screenshots and downloads against the public digests.
+It works offline. The per-case manifests record selected actions in order
+and include additional starting frames for separate sessions. Observations
+are in Chinese. File integrity checks cannot assess visual fidelity or
+replay the actions on a live site.
 
 ## Reproduce the 50 cases
 
@@ -114,7 +158,6 @@ actually tested in Desktop and Cloud. Fresh archives may differ because
 of generated identifiers, timestamps and compression.
 
 The local verifier checks business logic and workbook structure. API
-exports cover selected parameter changes. Browser clicks, hovering,
-external URL image loading and actual downloads were not re-certified
-in this pass. The 2021-W43 online authoring exercise remains excluded.
+exports cover selected parameter changes.
+The 2021-W43 online authoring exercise remains excluded.
 No archived solution has been promoted on the basis of a successful build.

@@ -46,6 +46,22 @@ def build() -> Path:
         table_calc={"ordering-type": "Rows"},
     )
 
+    # Keep a single numeric measure on both Text and Color.  Tableau ignores
+    # the subtotal cell format in automatic tooltips, turning -0.33 into $0.
+    # This nominal string formats the same result without changing the grain.
+    editor.add_calculated_field(
+        "Value Label",
+        """IF [Custom Measure] < 0 THEN
+            STR(INT(ROUND(-100 * [Custom Measure]))) + '%'
+        ELSE
+            '$' + IF ROUND([Custom Measure]) >= 1000 THEN
+                STR(INT(ROUND([Custom Measure]) / 1000)) + ',' +
+                RIGHT(STR(INT(ROUND([Custom Measure]))), 3)
+            ELSE STR(INT(ROUND([Custom Measure]))) END
+        END""",
+        datatype="string", role="dimension", field_type="nominal",
+        table_calc={"ordering-type": "Rows"},
+    )
     editor.add_worksheet(SHEET)
     editor.configure_chart(
         SHEET,
@@ -54,6 +70,7 @@ def build() -> Path:
         rows=["Category", "Sub-Category"],
         color="Custom Measure",
         label="Custom Measure",
+        tooltip=["AGG(Value Label)"],
         # Both table calculations are addressed by Category, so a subtotal
         # row's partition is the three Category marks of that month and
         # TOTAL(SUM(Sales)) resolves to the month's grand total.
@@ -61,8 +78,22 @@ def build() -> Path:
             "Custom Measure": [
                 {"ordering-field": "Category", "ordering-type": "Field"},
                 {"field": "Size", "ordering-field": "Category", "ordering-type": "Field"},
-            ]
+            ],
+            "AGG(Value Label)": [
+                {"ordering-field": "Category", "ordering-type": "Field"},
+                {"field": "Custom Measure", "ordering-field": "Category", "ordering-type": "Field"},
+                {"field": "Size", "ordering-field": "Category", "ordering-type": "Field"},
+            ],
         },
+    )
+    editor.configure_custom_tooltip(
+        SHEET,
+        [
+            {"field": "MONTH(Order Date)", "bold": True},
+            {"text": "\nCategory: "}, {"field": "Category"},
+            {"text": "\nSub-Category: "}, {"field": "Sub-Category"},
+            {"text": "\nValue: "}, {"field": "AGG(Value Label)", "bold": True},
+        ],
     )
     editor.set_worksheet_rich_title(
         SHEET, [{"text": "Can you build a table with one measure?", "fontalignment": 1}]

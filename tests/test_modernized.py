@@ -67,6 +67,49 @@ class ModernizedTests(unittest.TestCase):
                 self.assertEqual(r["builder_sha256"], lock["sources"]["build_replication.py"])
                 self.assertEqual(r["verifier_sha256"], lock["sources"]["verify_replication.py"])
 
+    def test_browser_evidence_coverage(self):
+        results = json.loads((ROOT / "results.json").read_bytes())["cases"]
+        with (ROOT / "browser.csv").open(encoding="utf8", newline="") as f:
+            rows = list(csv.DictReader(f))
+        self.assertEqual(len(rows), len(results))
+        self.assertEqual({r["case"] for r in rows}, set(results))
+        for row in rows:
+            case = row["case"]
+            self.assertEqual(row["workbook_sha256"], results[case]["workbook_sha256"])
+            self.assertRegex(row["manifest_sha256"], "^[a-f0-9]{64}$")
+            self.assertEqual(int(row["views"]), len(results[case]["cloud"]) + (case == "2022-W49"))
+            self.assertGreaterEqual(int(row["actions"]), int(row["views"]))
+            self.assertGreater(int(row["frames"]), int(row["actions"]))
+            self.assertEqual(int(row["downloads"]), 3 if case == "2022-W19" else 0)
+            self.assertTrue(row["observed"].strip())
+        self.assertEqual(sum(r["revised"] == "yes" for r in rows), 8)
+        self.assertEqual(sum(int(r["frames"]) for r in rows), 411)
+        self.assertEqual(sum(int(r["actions"]) for r in rows), 305)
+
+    def test_browser_evidence_rejects_stale_assets(self):
+        import io
+        import zipfile
+
+        check = runpy.run_path(str(ROOT / "verify_browser.py"))["check_browser"]
+        frame = {"id": "a", "view": "main", "action": ["hover"], "png": sha256(b"image").hexdigest()}
+        manifest = json.dumps({"case": "demo", "workbook_sha256": "a" * 64,
+                               "featured": "a", "frames": [frame], "downloads": []}).encode()
+        row = dict(case="demo", workbook_sha256="a" * 64, manifest_sha256=sha256(manifest).hexdigest(),
+                   frames="1", views="1", actions="1", downloads="0")
+        for image in (b"image", b"other"):
+            with zipfile.ZipFile(io.BytesIO(), "w") as archive:
+                archive.writestr("Browser/demo/manifest.json", manifest)
+                archive.writestr("Browser/demo/a.png", image)
+                if image == b"image":
+                    check(archive, row)
+                else:
+                    with self.assertRaisesRegex(ValueError, "a.png"):
+                        check(archive, row)
+                with self.assertRaisesRegex(ValueError, "Wrong package"):
+                    check(archive, dict(row, workbook_sha256="b" * 64))
+                with self.assertRaisesRegex(ValueError, "manifest.json"):
+                    check(archive, dict(row, manifest_sha256="c" * 64))
+
     def test_no_escape_or_unverified_data(self):
         module = runpy.run_path(str(ROOT / "replay.py"))
         with TemporaryDirectory() as tmp:
