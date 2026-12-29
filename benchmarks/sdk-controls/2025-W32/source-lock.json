@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-12-03",
+  "source_workbook": {
+    "filename": "2025_08_06_WW32_Dynamic_Spatial_Parameters.twbx",
+    "bytes": 93582870,
+    "sha256": "cfc523ddff459f15954f2cbc996344aff82693180f9b1fccc4f4bd92ce201794",
+    "url": "https://public.tableau.com/views/2025_08_06_WW32_Dynamic_Spatial_Parameters/2025_08_06_WW32_Dynamic_Spatial_Parameters"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Extracts/federated_1jy237q0fmuo2e1brj1mk1.hyper",
+      "file": "inputs/federated_1jy237q0fmuo2e1brj1mk1.hyper",
+      "bytes": 4980736,
+      "sha256": "6445bea0e8583e4377ac43e97733650e5c906b1a89441c62b611e60f385f16b1"
+    },
+    {
+      "archive_path": "Data/Extracts/federated_1ysmmh31abw6uq11c29c80.hyper",
+      "file": "inputs/federated_1ysmmh31abw6uq11c29c80.hyper",
+      "bytes": 111804416,
+      "sha256": "97836ad5daec6b79f23fdec4705f50c59b880c10bf1c1ab68cf4dee070fd1bd8"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

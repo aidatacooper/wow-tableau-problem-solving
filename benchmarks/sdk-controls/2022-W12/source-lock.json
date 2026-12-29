@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "prepared_on": "2026-11-27",
+  "source_workbook": {
+    "filename": "2022_03_23_WW12_BoxPlot_Jitter.twbx",
+    "bytes": 38176,
+    "sha256": "163453a7bb5430a0b83426bac5a02bd523876c40a654f325af81785b9207383a",
+    "url": "https://public.tableau.com/views/2022_03_23_WW12_BoxPlot_Jitter/2022_03_23_WW12_BoxPlot_Jitter"
+  },
+  "extracted_data": [
+    {
+      "archive_path": "Data/Datasources/Sheet1+ (Multiple Connections).hyper",
+      "file": "inputs/Sheet1+ (Multiple Connections).hyper",
+      "bytes": 131072,
+      "sha256": "c318ef0a854bec9547942763cfeb19a9ec9bfa2626ae57c3f928df2e8bc767dc"
+    }
+  ],
+  "source_workbook_used_by_builder": false
+}

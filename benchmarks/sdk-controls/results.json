@@ -1,0 +1,64 @@
+{
+  "sdk": "3e15754bae310fb29b1c4fc14438d515b26f9d64",
+  "verified_source_tree": "f08c2030ecea6e6e9b1a8c6d71a8711622471d85",
+  "desktop_version": "2026.3",
+  "desktop_scope": "open only",
+  "cloud_retested": false,
+  "cases": {
+    "2022-W12": {
+      "challenge": "https://www.workout-wednesday.com/2022w12tab/",
+      "workbook_sha256": "99e7155c0c1dfc3cac8d6e6f28b4428de2ab0dec7b3a64bce8ca471bda9119ec",
+      "desktop": "LOADED",
+      "local_verifier": "pass",
+      "scripts": {
+        "build_replication.py": "d82180b18f612a2572ac1c7e76b5b0af05d1c179b19c1e4456856f99d81f94fb",
+        "prepare_players.py": "92e1e752d016a188a2cd96edac5c61cace943dcfd17d3d91a66c05c4f98d647b",
+        "verify_replication.py": "4be0d8acefe8d800accef5950a81dceb88587e490d2b7f6e88a165a25619cfbe"
+      },
+      "input_sha256": [
+        "c318ef0a854bec9547942763cfeb19a9ec9bfa2626ae57c3f928df2e8bc767dc"
+      ]
+    },
+    "2025-W32": {
+      "challenge": "https://www.workout-wednesday.com/2025w32tab/",
+      "workbook_sha256": "acc1b2a41ddc7d5d75cae2f2516106582d0e9227a91636bb722a65b36ec97510",
+      "desktop": "LOADED",
+      "local_verifier": "pass",
+      "scripts": {
+        "build_replication.py": "88844e8c2c7e8aa454501353b617bb8152cd36c48e85d5b61dd0082a37ee9b43",
+        "verify_replication.py": "651f59961db75182e876674a8f513faf65062579bfca5312f7aa5ae369c569a7"
+      },
+      "input_sha256": [
+        "6445bea0e8583e4377ac43e97733650e5c906b1a89441c62b611e60f385f16b1",
+        "97836ad5daec6b79f23fdec4705f50c59b880c10bf1c1ab68cf4dee070fd1bd8"
+      ],
+      "schema_note": "Feature-prefixed elements have compatibility warnings. Normalized graph checked separately."
+    },
+    "2026-W10": {
+      "challenge": "https://www.workout-wednesday.com/2026w10tab/",
+      "workbook_sha256": "17fe3ae564bea66fe36253b5875321062d953a78ce290fd31145b672af580d29",
+      "desktop": "LOADED",
+      "local_verifier": "pass",
+      "scripts": {
+        "build_replication.py": "acbdaf84d1221d362ffd5298f1868621847a039bc0a46a4eaa3395c6b7b1ec9e",
+        "verify_replication.py": "9329c31edfcfca7e5e6ff76594fa8807306725173a8d69f4458c83518de33254"
+      },
+      "input_sha256": [
+        "1107303cfbcfbb2678ee15d1c7a0e644571f51a65670079bfacb5ae605b5c378"
+      ]
+    },
+    "2026-W40": {
+      "challenge": "https://www.workout-wednesday.com/2026w40tab/",
+      "workbook_sha256": "9d5c5fafc384d244c00280df1d5686412c26619b435638710f0d2aec335feee9",
+      "desktop": "LOADED",
+      "local_verifier": "pass",
+      "scripts": {
+        "build_replication.py": "1a1fc2676ba0f53f5936674f5dabb3c011a2c72e2264a86d5185c61f401840be",
+        "verify_replication.py": "87c0a478bcf731d60b360045bf88e2af96d49deb50185f17b8bffedbbab07fcb"
+      },
+      "input_sha256": [
+        "2d01e4e33e748949dd1e95bd32e5a57f4aad1ba35058c16cd7ff9671f18fccc9"
+      ]
+    }
+  }
+}
