@@ -1,0 +1,52 @@
+{
+  "2019-W34": {
+    "case": "2019-W34",
+    "commit": "5fc8de7bb9ac62e64660c53d2a734f7cd79ca4f0",
+    "builder": "8beeb1666523efa126db03dc5aba45e4310cda4e66bbd4efb9d29894cfa3f595",
+    "verifier": "6f746732d1b817a3b52eee2da1b0be93d8e8aa730a530499844f5899d7d86b8a",
+    "sha256": "644f94e0ce4d1704dfd3f077cfafd658a1c19346d7a3e377a242272758c4f065",
+    "schema_errors": 0,
+    "initial_workbooks": 0
+  },
+  "2019-W51": {
+    "case": "2019-W51",
+    "commit": "5fc8de7bb9ac62e64660c53d2a734f7cd79ca4f0",
+    "builder": "04619342383b3ae441dddcb1901b4f4be69f4cf859fa242ac887dde006a6d2e0",
+    "verifier": "a6ad4480a530e6c02aa1b7d0392142f6e2931f9d60c4babd911f0748e96634a7",
+    "sha256": "107f3a4958848477609cca96130a966d670d468e64781ed4f4247238c78a57c3",
+    "schema_errors": 0,
+    "initial_workbooks": 0,
+    "differences": [
+      [
+        "/states/default/sales",
+        2297200.8603000008,
+        2297200.8603,
+        9.313225746154785e-10
+      ],
+      [
+        "/states/year-2019/sales",
+        733215.2552000002,
+        733215.2552,
+        2.3283064365386963e-10
+      ],
+      [
+        "/states/california/sales",
+        457687.63150000013,
+        457687.6315,
+        1.1641532182693481e-10
+      ]
+    ],
+    "unchanged_exit": 1
+  },
+  "2021-W46": {
+    "case": "2021-W46",
+    "commit": "5fc8de7bb9ac62e64660c53d2a734f7cd79ca4f0",
+    "builder": "4edf5069136dad6b864180c6c7676934f34ca53694d759629c0f0f780e2db780",
+    "verifier": "3da47676c2b0de0fbae9b13db77bcd3779ce9c6063993c54e35278f3561dc2a9",
+    "sha256": "636b0ce5e025b9f28cf183508ab8b301d804b5213b1fdc75ca6b9a7e39be1b95",
+    "schema_errors": 0,
+    "initial_workbooks": 0,
+    "sdk_pin_before": "cac8820f26e703c3858253adfa21efd989eb8a78",
+    "sdk_pin_after": "5fc8de7bb9ac62e64660c53d2a734f7cd79ca4f0"
+  }
+}

@@ -1,6 +1,6 @@
 # Replaying old solutions with current cwtwb
 
-[Review all 511 challenges](coverage.csv) · [50 case directories](cases/) ·
+[Review all 511 challenges](coverage.csv) · [54 case directories](cases/) ·
 [Measured results](results.json) · [Browser checks](browser.csv) · [Replay script](replay.py)
 
 The audit identified 510 Python builders. Each produced a package that passed
@@ -120,7 +120,11 @@ and include additional starting frames for separate sessions. Observations
 are in Chinese. File integrity checks cannot assess visual fidelity or
 replay the actions on a live site.
 
-## Reproduce the 50 cases
+## Reproduce the examples
+
+The [351-case follow-up](history/) pins one SDK revision and adds four
+native constant-line examples. Name those cases explicitly to run them.
+Omitting case names still runs the original 50.
 
 Use Python 3.12. Start at the repository root.
 
@@ -128,6 +132,7 @@ Use Python 3.12. Start at the repository root.
 python -m pip install -r requirements.txt -r benchmarks/modernized/requirements.txt
 python benchmarks/modernized/replay.py data results 2017-W43 2024-W16 --jobs 2
 python benchmarks/modernized/replay.py data all-results --jobs 4
+python benchmarks/modernized/replay.py data line-results 2017-W23 2019-W39 2020-W01 2025-W02 --jobs 2
 ```
 
 For each case, place your legally obtained local files under

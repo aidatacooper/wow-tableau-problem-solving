@@ -16,6 +16,12 @@ tools through evidence from real cases. It does not mean model fine-tuning.
 
 ## Replaying historical solutions
 
+[351 historical builds on one SDK revision](benchmarks/modernized/history/)
+covers 292 accepted or verified catalogue entries plus 59 historical or
+local records. [Four new examples](benchmarks/modernized/history/#native-constant-lines)
+replace 14 calculation fields with native reference lines. Their local
+checks, Cloud exports and browser observations are recorded separately.
+
 [Review 511 challenges and run 50 modernized cases](benchmarks/modernized/).
 The review covers 510 Python builders and one extension exercise. Of the
 510 packages, 503 passed the main local checks. Seven passed supplemental

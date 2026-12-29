@@ -1,0 +1,11 @@
+{
+  "sources": {
+    "build_replication.py": "0927eb29bf2cb5899e89c28e5515f1c5664356183924859a688149ab3b97125a",
+    "verify_replication.py": "6bafe4d87b65caa9c17010fa3674659a8a081baea4e5e05cea901f6829c99599",
+    "inputs/source-lock.json": "9b8038273554858afa7e0c185a73168ddffdfcc63b46f2f35893542ed190597f"
+  },
+  "files": {
+    "inputs/original.hyper": "ff0da1ba8ba6b8d913a07df405a07ede91f34374bb07380bebb12410daafef1e",
+    "inputs/source.tde": "480aa4b0af4ab89c317d18589f43c3f8400c55a400ae84b453d274c8be652f73"
+  }
+}

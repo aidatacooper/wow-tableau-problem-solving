@@ -87,13 +87,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("data", type=Path, help="Root containing CASE/inputs and any listed reference files")
     parser.add_argument("destination", type=Path, help="Folder for new packages")
-    parser.add_argument("cases", nargs="*", help="Case codes, or omit to run the entire set")
+    parser.add_argument("cases", nargs="*", help="Case codes, or omit for the original 50 cases")
     parser.add_argument("--jobs", type=int, default=1, choices=range(1, 9))
     args = parser.parse_args()
     if not __debug__:
         parser.error("Run without -O so case assertions execute")
     catalogue = {p.parent.name for p in (ROOT / "cases").glob("*/replay.json")}
-    cases = args.cases or sorted(catalogue)
+    # Keep the original no-argument data requirements stable.
+    original = json.loads((ROOT / "results.json").read_bytes())["cases"]
+    cases = args.cases or sorted(original)
     if not cases or not set(cases) <= catalogue or len(set(cases)) != len(cases):
         parser.error("Select distinct case codes from the catalogue")
     failed = []

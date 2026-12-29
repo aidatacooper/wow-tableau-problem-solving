@@ -1,0 +1,34 @@
+{
+ "challenge": "https://www.vizwiz.com/2017/06/ww23.html",
+ "source_workbook": {
+  "sha256": "fded2a579c94216edeea3df90bf35b01e3f4e82320cc3c1162f5cb5e86f255f5",
+  "bytes": 225401,
+  "filename": "1723.twbx",
+  "url": "https://public.tableau.com/views/NationalParkServiceVisitors/NationalParks"
+ },
+ "extracted_data": [
+  {
+   "file": "inputs/original.hyper",
+   "sha256": "ff0da1ba8ba6b8d913a07df405a07ede91f34374bb07380bebb12410daafef1e",
+   "bytes": 458752
+  },
+  {
+   "file": "inputs/source.tde",
+   "sha256": "480aa4b0af4ab89c317d18589f43c3f8400c55a400ae84b453d274c8be652f73",
+   "bytes": 411946
+  }
+ ],
+ "tde_detail": {
+  "original": "Data/Workout Wednesday/National Park Visitors by Year.tde",
+  "reader": "Tableau 2024.2.23",
+  "legacyReader": "0e36aa33ea66518c5cb604acb610a964398f783d373216e8d174a65f9714c596",
+  "source": "480aa4b0af4ab89c317d18589f43c3f8400c55a400ae84b453d274c8be652f73",
+  "rows": 20883,
+  "columns": 9,
+  "exceptAll": [
+   0,
+   0
+  ],
+  "hyper": "ff0da1ba8ba6b8d913a07df405a07ede91f34374bb07380bebb12410daafef1e"
+ }
+}
